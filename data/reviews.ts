@@ -24,8 +24,28 @@ import type { Review, ReviewStats } from '@/types/review';
  */
 export const reviews: ReadonlyArray<Review> = [
   // ---- GOOGLE REVIEWS ----
-  // 8 of 64 public Google reviews. Add more by pasting verbatim into
+  // 10 of 68 public Google reviews. Add more by pasting verbatim into
   // this array; keep date in YYYY-MM-DD form.
+  {
+    id: "google-lisa-w-2026-09",
+    source: "google",
+    authorName: "Lisa W.",
+    rating: 5,
+    text: "I went to organize filters to replace my current ones. I asked Adam does he come to the home to replace. Adam said yes he can do it for me the next day. True to his word Adam came round yesterday, replaced he filters, advise if any problems give him a call and he will come back and fix it. Thank you Adam, you have my future business.",
+    // Approximate date inferred from Google relative age on 2026-12-11.
+    date: "2026-09-04",
+    featured: true,
+  },
+  {
+    id: "google-kon-s-2026-08",
+    source: "google",
+    authorName: "Kon S.",
+    rating: 5,
+    text: "Great service and great prices.\n\nI recently purchased a new 20\" three-stage whole-house filtration system and replacement RO filters from Enviro Aqua. The prices were the best I found, but what really stood out was the advice and service.\n\nThey were very helpful, answered all my questions and gave me honest advice on which filters suited my needs rather than just trying to sell me the most expensive option.\n\nVery happy with everything. Highly recommend Enviro Aqua.",
+    // Approximate date inferred from Google relative age on 2026-12-11.
+    date: "2026-08-14",
+    featured: true,
+  },
   {
     id: 'google-justin-jm-2025-02',
     source: 'google',
@@ -199,15 +219,15 @@ export const reviews: ReadonlyArray<Review> = [
 ];
 
 export const reviewStats: ReviewStats = {
-  // Real platform totals: 64 public Google reviews + 10 public
-  // Facebook recommendations = 74. Used for visible on-page numbers
+  // Real platform totals: 68 public Google reviews + 10 public
+  // Facebook recommendations = 78. Used for visible on-page numbers
   // only - see the file header for why these are NOT fed into
   // structured-data aggregateRating.
-  total: 74,
-  totalGoogle: 64,
+  total: 78,
+  totalGoogle: 68,
   totalFacebook: 10,
   averageRating: 5.0,
   recommendRate: 1.0,
-  // 8 Google + 10 Facebook entries actually present in this file.
-  reviewsShownLocally: 18,
+  // 10 Google + 10 Facebook entries actually present in this file.
+  reviewsShownLocally: 20,
 };
