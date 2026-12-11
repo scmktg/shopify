@@ -100,7 +100,8 @@ export function ProductDetail({
   const boughtTogether = content.upsells?.boughtTogether ?? [];
   const moreSource = content.upsells?.moreInCategory ?? 'auto';
   const showFourStageAlternative =
-    product.handle === SOLD_OUT_THREE_STAGE_UV_HANDLE;
+    product.handle === SOLD_OUT_THREE_STAGE_UV_HANDLE &&
+    !product.variants.some((variant) => variant.availableForSale);
   const requiresShippingQuote = product.handle === SHIPPING_QUOTE_ONLY_HANDLE;
   const isSquareBubbler = product.handle === 'commercial-water-bubbler-filtered-stainless-steel-watermark-certified-square-des';
   const isHdpeBubbler = product.handle === 'commercial-rust-free-filtered-cold-water-bubbler-wm';
