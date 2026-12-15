@@ -174,24 +174,12 @@ function isGone(pathname: string): boolean {
   return false;
 }
 
-// Cookie name kept in sync with lib/admin/auth.ts. Middleware only
-// checks for the cookie's presence — full HMAC verification happens
-// in the page/server-action layer (middleware can't import Node crypto
-// in every runtime).
-const ADMIN_SESSION_COOKIE = 'ea_admin_session';
-
-function isAdminRoute(pathname: string): boolean {
-  return pathname === '/admin' || pathname.startsWith('/admin/');
-}
-
+// Retired admin and quote routes are unavailable in every deployment.
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
-
-  // Pause the quotation portal on the live storefront until freight rules are finalised.
-  // Keep preview deployments available for testing; preserve all saved quote records.
-  if (process.env.VERCEL_ENV === 'production' &&
-      (pathname === '/quotes' || pathname.startsWith('/quotes/') ||
-       pathname === '/api/quotes' || pathname.startsWith('/api/quotes/'))) {
+  if (['/admin', '/quotes', '/api/quotes', '/api/webhooks/shopify/quote-orders'].some(
+    (prefix) => pathname === prefix || pathname.startsWith(prefix + '/'),
+  )) {
     return new NextResponse(null, {
       status: 404,
       headers: { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' },
@@ -208,22 +196,6 @@ export function middleware(request: NextRequest) {
   const legacyQueryRedirect = stripLegacyWooCommerceQuery(request);
   if (legacyQueryRedirect) return legacyQueryRedirect;
 
-  // Gate admin pages: unauthenticated traffic gets bounced to /admin/login.
-  // The login page itself, and any auth-related sub-routes, stay reachable.
-  if (isAdminRoute(pathname) && pathname !== '/admin/login') {
-    const hasSession = Boolean(request.cookies.get(ADMIN_SESSION_COOKIE)?.value);
-    if (!hasSession) {
-      const loginUrl = request.nextUrl.clone();
-      loginUrl.pathname = '/admin/login';
-      loginUrl.search = '';
-      return NextResponse.redirect(loginUrl);
-    }
-  }
-
-  // Expose pathname to the root layout so it can suppress storefront
-  // chrome (header/footer/cart) on admin routes. Must be set on the
-  // forwarded request headers — server components read it via
-  // `headers()`, which mirrors request headers, not response headers.
   const requestHeaders = new Headers(request.headers);
   requestHeaders.set('x-pathname', pathname);
   // Only Vercel's known AU country signal opts into bannerless Australian measurement.
@@ -233,5 +205,5 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ['/((?!_next/static|_next/image|favicon.ico|api/).*)', '/api/quotes/:path*'],
+  matcher: ['/((?!_next/static|_next/image|favicon.ico|api/).*)', '/api/quotes/:path*', '/api/webhooks/shopify/quote-orders/:path*'],
 };
