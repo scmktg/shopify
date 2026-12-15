@@ -4,6 +4,25 @@ import Link from 'next/link';
 import { PackageCheck, Truck } from 'lucide-react';
 import type { ShippingTier } from '@/types/product';
 import { useVariantSelection } from './VariantSelectionProvider';
+import { ShippingEstimator } from './ShippingEstimator';
+
+const CHEMICAL_FREIGHT_VARIANTS = new Set([
+  'gid://shopify/ProductVariant/67599961719105',
+  'gid://shopify/ProductVariant/51727046672705',
+  'gid://shopify/ProductVariant/67599961817409',
+  'gid://shopify/ProductVariant/51727049457985',
+  'gid://shopify/ProductVariant/51727049556289',
+  'gid://shopify/ProductVariant/67599709765953',
+  'gid://shopify/ProductVariant/67599710486849',
+  'gid://shopify/ProductVariant/67599710519617',
+  'gid://shopify/ProductVariant/67599710716225',
+  'gid://shopify/ProductVariant/67599711600961',
+  'gid://shopify/ProductVariant/67599711666497',
+  'gid://shopify/ProductVariant/67600069427521',
+  'gid://shopify/ProductVariant/67600069460289',
+  'gid://shopify/ProductVariant/67600069493057',
+  'gid://shopify/ProductVariant/67600069525825',
+]);
 
 interface ProductDeliveryInsightsProps {
   tier: ShippingTier;
@@ -15,9 +34,10 @@ interface ProductDeliveryInsightsProps {
 }
 
 export function ProductDeliveryInsights({
-  fountain = false, pickupOnly = false, quoteOnly = false,
+  tier, fountain = false, pickupOnly = false, quoteOnly = false,
 }: ProductDeliveryInsightsProps) {
   const { selectedVariant } = useVariantSelection();
+  const chemicalFreight = CHEMICAL_FREIGHT_VARIANTS.has(selectedVariant.id);
   const inStock = selectedVariant.availableForSale &&
     (selectedVariant.quantityAvailable == null || selectedVariant.quantityAvailable > 0);
 
@@ -54,6 +74,18 @@ export function ProductDeliveryInsights({
           </div>
         )}
       </div>
+
+      {chemicalFreight && !pickupOnly && !quoteOnly && (
+        <div className="border-t border-slate-100 px-3.5 py-3 sm:px-4">
+          <h2 className="text-[13px] font-semibold text-slate-950">Metropolitan delivery</h2>
+          <p className="mt-1 text-xs text-slate-600">Check your postcode for delivery pricing.</p>
+          <ShippingEstimator key={selectedVariant.id} variantId={selectedVariant.id} tier={tier} compact />
+          <h2 className="mt-3 text-[13px] font-semibold text-slate-950">Regional &amp; remote delivery</h2>
+          <p className="mt-1 text-xs text-slate-600">
+            Due to the size of this product, please <Link href="/contact/" className="font-semibold underline underline-offset-2">contact our team</Link> for a personalised freight quote before placing your order.
+          </p>
+        </div>
+      )}
 
       {(pickupOnly || quoteOnly) && (
         <div className="border-t border-slate-100 px-3.5 py-3 sm:px-4">
