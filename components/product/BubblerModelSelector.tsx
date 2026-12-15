@@ -35,21 +35,25 @@ export function BubblerModelSelector({ currentHandle }: { currentHandle: string 
         {MODELS.map((model) => {
           const destinationHandle = model.handle;
           const active = destinationHandle === currentHandle;
+          const unavailable = destinationHandle === 'commercial-stainless-steel-filtered-cold-water-bubbler-round-wm';
           const className = clsx(
             'flex min-w-0 flex-col items-center gap-1 rounded-md border px-1 py-2 text-center transition-colors',
-            active
-              ? 'border-neutral-900 bg-neutral-50 ring-1 ring-inset ring-neutral-900'
-              : 'border-neutral-200 bg-white hover:border-neutral-500 hover:bg-neutral-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900',
+            unavailable
+              ? clsx('border-neutral-200 bg-neutral-100 text-neutral-500', active ? 'ring-1 ring-inset ring-neutral-400' : 'hover:border-neutral-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-500')
+              : active
+                ? 'border-neutral-900 bg-neutral-50 ring-1 ring-inset ring-neutral-900'
+                : 'border-neutral-200 bg-white hover:border-neutral-500 hover:bg-neutral-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900',
           );
           const body = (
             <>
               <span className="flex h-8 w-full items-center justify-center">
-                <img src={model.image} alt="" width={36} height={36} loading="lazy" className="h-8 w-8 object-contain mix-blend-multiply" />
+                <img src={model.image} alt="" width={36} height={36} loading="lazy" className={clsx("h-8 w-8 object-contain mix-blend-multiply", unavailable && "grayscale opacity-40")} />
               </span>
-              <span className={clsx('text-[11px] font-medium leading-tight', active ? 'text-neutral-950' : 'text-neutral-700')}>
+              <span className={clsx('text-[11px] font-medium leading-tight', unavailable ? 'text-neutral-500' : active ? 'text-neutral-950' : 'text-neutral-700')}>
                 {model.label.split('  -  ')[0]}
                 <span className="block">{model.label.split('  -  ')[1]}</span>
               </span>
+              {unavailable && <span className="text-[10px] font-semibold leading-tight text-neutral-600">Not available</span>}
             </>
           );
           return active ? (
@@ -58,7 +62,7 @@ export function BubblerModelSelector({ currentHandle }: { currentHandle: string 
             <Link
               key={model.handle}
               href={`/bubblers-and-coolers/bubblers/${destinationHandle}`}
-              aria-label={`View ${model.label} drinking fountain`}
+              aria-label={`View ${model.label} drinking fountain${unavailable ? ' (not available)' : ''}`}
               className={className}
             >
               {body}
