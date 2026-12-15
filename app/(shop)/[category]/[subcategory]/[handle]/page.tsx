@@ -110,14 +110,14 @@ export default async function ProductPage({ params, searchParams }: ProductPageP
     packageConfig && packageProduct && packageVariant
       ? {
           title: packageProduct.title,
-          href: `/${category}/${subcategory}/${packageConfig.packageHandle}`,
+          href: resolveProductPath(packageConfig.packageHandle),
           price: packageVariant.price,
           savings: { amount: packageConfig.discountAmount, currencyCode: packageVariant.price.currencyCode },
           available: packageVariant.availableForSale,
           tank: tankProduct ? { title: tankProduct.title, image: tankProduct.featuredImage ?? tankProduct.images[0] ?? null } : null,
           bund: bundProduct ? { title: bundProduct.title, image: bundProduct.featuredImage ?? bundProduct.images[0] ?? null } : null,
           componentLink: componentProduct
-            ? { title: componentProduct.title, href: `/${category}/${subcategory}/${packageConfig.componentHandle}` }
+            ? { title: componentProduct.title, href: resolveProductPath(packageConfig.componentHandle) }
             : null,
         }
       : null;
@@ -176,6 +176,14 @@ export default async function ProductPage({ params, searchParams }: ProductPageP
       )}
     </>
   );
+}
+
+function resolveProductPath(handle: string): string {
+  const canonicalHandle = canonicalProductHandle(handle);
+  const entry = getProductContent(canonicalHandle);
+  if (!entry) return `/products/${encodeURIComponent(canonicalHandle)}/`;
+  const [category, subcategory] = entry.categories;
+  return `/${category}/${subcategory}/${canonicalHandle}/`;
 }
 
 function resolveFamilyPaths(handles: ReadonlyArray<string>): ReadonlyMap<string, string> {
