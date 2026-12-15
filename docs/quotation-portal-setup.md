@@ -1,3 +1,5 @@
+> **Retired:** The quotation portal, APIs and quote-order webhook have been removed from the storefront. The instructions below are historical only; do not provision or re-enable the feature. Existing quote records and SQL schema are preserved for controlled offline reconciliation. Disconnect the quote-only webhook and revoke its dedicated credentials after confirming outstanding quotes and historical deployments are handled.
+
 # Enviro Aqua — self-service quotations (PR #62)
 
 This feature remains **disabled until configured and verified**. Do not merge as a completed production release without completing all the steps below.

@@ -42,12 +42,6 @@ interface RootLayoutProps {
 }
 
 export default async function RootLayout({ children }: RootLayoutProps) {
-  // Admin pages (/admin/*) render their own chrome and must not carry
-  // the storefront header, promo banner, footer or cart drawer.
-  // Middleware writes the current pathname to `x-pathname` so we can
-  // make that decision server-side without leaking client routing.
-  const pathname = (await headers()).get('x-pathname') ?? '';
-  const isAdminRoute = pathname.startsWith('/admin');
   const consentRegion = (await headers()).get('x-ea-region') === 'au' ? 'au' : 'consent-required';
 
   return (
@@ -56,10 +50,6 @@ export default async function RootLayout({ children }: RootLayoutProps) {
         <meta name="msvalidate.01" content="6370CA947FCCBE20FF859D700690C9FC" />
       </head>
       <body className="flex flex-col min-h-screen">
-        {isAdminRoute ? (
-          children
-        ) : (
-          <>
             <Script
               src="https://static.zip.co/lib/js/zm-widget-js/dist/zip-widget.min.js"
               strategy="beforeInteractive"
@@ -90,8 +80,6 @@ export default async function RootLayout({ children }: RootLayoutProps) {
               <Footer />
               <CartDrawer />
             </CartProvider>
-          </>
-        )}
       </body>
     </html>
   );
