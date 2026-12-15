@@ -106,6 +106,8 @@ export function ProductDetail({
   const isSquareBubbler = product.handle === 'commercial-water-bubbler-filtered-stainless-steel-watermark-certified-square-des';
   const isHdpeBubbler = product.handle === 'commercial-rust-free-filtered-cold-water-bubbler-wm';
   const isRoundBubbler = product.handle === 'commercial-stainless-steel-filtered-cold-water-bubbler-round-wm';
+  // The round fountain is discontinued; retain its product page and model selector.
+  const isDiscontinuedRoundBubbler = isRoundBubbler;
   const isEditorialBubbler = isSquareBubbler || isHdpeBubbler;
   const isKitchenTap = shouldShowWaterMarkTapBadge(product.handle);
   const editorialTapFinish = THREE_WAY_TAP_FINISHES[product.handle];
@@ -196,7 +198,7 @@ export function ProductDetail({
             />
           )}
 
-          {!showFourStageAlternative && !requiresShippingQuote && (
+          {!showFourStageAlternative && !requiresShippingQuote && !isDiscontinuedRoundBubbler && (
             <VariantPurchaseControls
               fallbackPrice={product.priceRange.minVariantPrice}
               singleFinish={product.handle === BRUSHED_GOLD_RO_TAP_HANDLE ? 'Brushed Gold' : undefined}
@@ -206,6 +208,15 @@ export function ProductDetail({
               sleek={useRefinedPurchaseLayout}
               compactLayout={isBubbler}
             />
+          )}
+
+          {isDiscontinuedRoundBubbler && (
+            <div role="status" className="mt-5 rounded-lg border border-black/15 bg-black/[0.03] p-4">
+              <p className="text-sm font-semibold text-black">Not available</p>
+              <p className="mt-1 text-sm leading-6 text-black/70">
+                This model is no longer available. Please explore our other two drinking fountain models using the selector above.
+              </p>
+            </div>
           )}
 
           {requiresShippingQuote && (
@@ -322,16 +333,20 @@ export function ProductDetail({
           )}
 
 
-          <ProductDeliveryInsights
-            tier={product.metafields.shipping_tier ?? 'T1'}
-            bulky={isBubbler || product.metafields.shipping_tier === 'T6'}
-            fountain={isBubbler}
-            pickupOnly={product.metafields.shipping_tier === 'T7'}
-            quoteOnly={requiresShippingQuote}
-            productHandle={product.handle}
-          />
+          {!isDiscontinuedRoundBubbler && (
+            <>
+              <ProductDeliveryInsights
+                tier={product.metafields.shipping_tier ?? 'T1'}
+                bulky={isBubbler || product.metafields.shipping_tier === 'T6'}
+                fountain={isBubbler}
+                pickupOnly={product.metafields.shipping_tier === 'T7'}
+                quoteOnly={requiresShippingQuote}
+                productHandle={product.handle}
+              />
 
-          <VariantProductTrustBlock productId={product.id} className={useRefinedPurchaseLayout ? '!mt-4 text-xs text-neutral-500' : undefined} />
+              <VariantProductTrustBlock productId={product.id} className={useRefinedPurchaseLayout ? '!mt-4 text-xs text-neutral-500' : undefined} />
+            </>
+          )}
 
           {offersInstallPackage(content) && (
             <div className="mt-6 p-4 bg-brand-blue-light border border-brand-blue/30 rounded text-sm text-black">
@@ -458,7 +473,7 @@ export function ProductDetail({
       )}
       {subcategory === 'dosing-tanks' && <DosingTankComparison />}
 
-      {!showFourStageAlternative && !requiresShippingQuote && (
+      {!showFourStageAlternative && !requiresShippingQuote && !isDiscontinuedRoundBubbler && (
         <VariantBuyBanner
           fallbackPrice={product.priceRange.minVariantPrice}
           ctaLabel={content.ctas?.primary ?? undefined}
@@ -483,7 +498,7 @@ export function ProductDetail({
 
       <BrandTrustStrip category={category} subcategory={subcategory} />
 
-      {!showFourStageAlternative && !requiresShippingQuote && (
+      {!showFourStageAlternative && !requiresShippingQuote && !isDiscontinuedRoundBubbler && (
         <VariantMobileStickyBuyBar
           fallbackPrice={product.priceRange.minVariantPrice}
           title={product.title}
