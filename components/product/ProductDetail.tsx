@@ -191,17 +191,6 @@ export function ProductDetail({
               DRINKING WATER FOUNTAINS
             </p>
           )}
-          {isWholeHouseEditorial && (
-            isWarehouseRelocationOffer ? (
-              <div className="mb-5 flex min-h-14 items-center justify-center rounded-md bg-neutral-900 px-4 py-3.5 text-center text-white">
-                <p className="text-base font-semibold tracking-[0.025em] sm:text-lg">Warehouse Relocation Sale</p>
-              </div>
-            ) : (
-              <p className="mb-2 text-[10px] font-semibold uppercase tracking-[0.13em] text-neutral-500 sm:text-[11px]">
-                Whole house water filtration
-              </p>
-            )
-          )}
           <h1 className={useCompactPurchaseLayout
             ? "text-[1.65rem] font-semibold leading-[1.18] tracking-[-0.03em] text-neutral-900 sm:text-[1.9rem] lg:text-[2.05rem]"
             : useRefinedPurchaseLayout
@@ -241,6 +230,7 @@ export function ProductDetail({
               showDispatchCountdown={false}
               sleek={useRefinedPurchaseLayout}
               compactLayout={useCompactPurchaseLayout}
+              saleLabel={isWarehouseRelocationOffer ? 'Warehouse Relocation Sale' : undefined}
             />
           )}
 
