@@ -1,0 +1,90 @@
+import type { Metadata } from 'next';
+import Image from 'next/image';
+import Link from 'next/link';
+import { ArrowRight } from 'lucide-react';
+import { BUSINESS_INFO } from '@/content/business-info';
+import { JsonLdScript } from '@/lib/seo/JsonLdScript';
+import { breadcrumbSchema } from '@/lib/seo/jsonld';
+import { getProductByHandle } from '@/lib/shopify/queries/getProductByHandle';
+
+const PATH = '/warehouse-relocation';
+const HANDLE = 'wm-3-stages-20-x-4-5-triple-big-blue-whole-house-water-filter-system';
+const PRODUCT_PATH = '/water-filters/whole-house/' + HANDLE;
+const IMAGE_FALLBACK = 'https://cdn.shopify.com/s/files/1/0984/4693/4337/files/stainless-steel-whole-house-water-filter-front-view.png?v=1794258886';
+
+export const metadata: Metadata = {
+  title: 'Warehouse relocation',
+  description: 'Enviro Aqua is moving to a larger warehouse. Find out about our relocation, collection arrangements and warehouse relocation offer.',
+  alternates: { canonical: PATH },
+  // Keep the announcement out of search until the new address is confirmed.
+  robots: { index: false, follow: true },
+};
+
+export const dynamic = 'force-dynamic';
+
+export default async function WarehouseRelocationPage() {
+  const product = await getProductByHandle(HANDLE).catch(() => null);
+  const variant = product?.variants.find((item) => item.sku === 'EA-WF-WH-3S-03');
+  const offerActive = !!variant?.availableForSale &&
+    variant.price.currencyCode === 'AUD' &&
+    Number(variant.price.amount) === 999 &&
+    variant.compareAtPrice?.currencyCode === 'AUD' &&
+    Number(variant.compareAtPrice.amount) === 1299;
+  const image = product?.featuredImage?.url || IMAGE_FALLBACK;
+
+  return (
+    <>
+      <JsonLdScript data={breadcrumbSchema([
+        { name: 'Home', path: '/' },
+        { name: 'Warehouse relocation', path: PATH },
+      ])} />
+      <article className="mx-auto max-w-6xl px-4 pb-16 pt-10 sm:px-6 sm:pt-16 lg:px-8 lg:pt-20">
+        <header className="max-w-3xl">
+          <Link href="/about" className="text-sm font-medium text-neutral-600 hover:text-brand-blue">About Enviro Aqua</Link>
+          <h1 className="mt-5 text-[clamp(2.7rem,6vw,4.75rem)] font-semibold leading-[1.04] tracking-[-0.055em] text-neutral-900">
+            We're moving to a bigger warehouse.
+          </h1>
+          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-neutral-600 sm:text-xl">
+            As Enviro Aqua grows, so does our need for space. We're relocating to a larger warehouse to support our water filtration business and make room for more stock.
+          </p>
+        </header>
+
+        <section aria-labelledby="new-address" className="mt-12 grid gap-8 border-t border-neutral-200 pt-10 sm:mt-16 sm:grid-cols-2 sm:gap-12">
+          <div>
+            <h2 id="new-address" className="text-2xl font-semibold tracking-tight text-neutral-900 sm:text-3xl">Our new location</h2>
+            <p className="mt-4 text-lg leading-relaxed text-neutral-700">New address and opening details will be announced here.</p>
+            <p className="mt-3 text-base leading-relaxed text-neutral-600">Please contact our team before travelling for showroom visits or click &amp; collect during the relocation.</p>
+          </div>
+          <div>
+            <h2 className="text-2xl font-semibold tracking-tight text-neutral-900 sm:text-3xl">We're here to help</h2>
+            <p className="mt-4 text-base leading-relaxed text-neutral-600">For product advice, existing orders or collection arrangements, contact our team.</p>
+            <div className="mt-4 flex flex-col items-start gap-2">
+              <a className="text-lg font-semibold text-brand-blue hover:underline" href={`tel:${BUSINESS_INFO.phone.tel}`}>{BUSINESS_INFO.phone.display}</a>
+              <a className="break-all text-base font-medium text-brand-blue hover:underline" href={`mailto:${BUSINESS_INFO.email}`}>{BUSINESS_INFO.email}</a>
+            </div>
+          </div>
+        </section>
+
+        {offerActive && (
+          <section aria-labelledby="relocation-sale" className="mt-12 grid items-center gap-6 rounded-2xl bg-neutral-50 p-6 sm:mt-16 sm:grid-cols-[1fr_1.1fr] sm:gap-12 sm:p-10">
+            <Link href={PRODUCT_PATH} className="relative block aspect-square max-h-80 overflow-hidden rounded-xl bg-white">
+              <Image src={image} alt="Enviro Aqua stainless steel three-stage whole-house water filter" fill sizes="(min-width: 640px) 40vw, 90vw" className="object-contain p-4" />
+            </Link>
+            <div>
+              <h2 id="relocation-sale" className="text-3xl font-semibold tracking-[-0.04em] text-neutral-900 sm:text-4xl">Warehouse Relocation Sale</h2>
+              <p className="mt-4 text-base leading-relaxed text-neutral-600">To help move stock before our relocation is complete, we're offering our stainless steel three-stage whole-house water filter at a special price.</p>
+              <div className="mt-5 flex flex-wrap items-baseline gap-x-4 gap-y-1">
+                <span className="text-5xl font-semibold tracking-[-0.05em] text-neutral-900">$999</span>
+                <span className="text-base text-neutral-500">Normally <s>$1,299</s></span>
+              </div>
+              <p className="mt-2 text-sm font-semibold text-brand-blue">Save $300 until our move to the new warehouse is complete.</p>
+              <Link href={PRODUCT_PATH} className="mt-6 inline-flex items-center gap-2 rounded-md bg-brand-blue px-6 py-3 font-semibold text-white hover:bg-brand-blue-hover">
+                View the offer <ArrowRight size={18} aria-hidden="true" />
+              </Link>
+            </div>
+          </section>
+        )}
+      </article>
+    </>
+  );
+}
