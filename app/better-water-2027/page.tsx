@@ -193,7 +193,8 @@ export default async function BetterWater2027Page() {
         <div className="mx-auto grid max-w-7xl gap-6 px-4 py-12 sm:px-6 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:gap-12 lg:px-8">
           <div>
             <h2 id="relocation-title" className="text-3xl font-semibold tracking-[-0.04em] sm:text-4xl">We're making room.<br />You're getting more value.</h2>
-            <p className="mt-4 max-w-xl text-base leading-relaxed text-gray-600 sm:text-lg">As Enviro Aqua relocates to a larger warehouse, we're offering our stainless steel whole-house filtration system at a special price for the New Year.</p>
+            <p className="mt-4 max-w-xl text-base leading-relaxed text-gray-600 sm:text-lg">As Enviro Aqua relocates to a larger warehouse, we're offering our stainless steel whole-house filtration system at a special price until the move is complete.</p>
+            <Link href="/warehouse-relocation" className={TEXT_LINK + ' mt-4 text-sm'}>About our warehouse move <ArrowRight size={16} aria-hidden="true" /></Link>
           </div>
           <div className="border border-gray-200 p-6 sm:p-8">
             <h3 className="text-xl font-semibold">Need help with installation?</h3>
