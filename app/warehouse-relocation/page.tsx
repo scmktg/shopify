@@ -17,6 +17,9 @@ export const metadata: Metadata = {
   description: "Enviro Aqua is moving to 7/8 O'Hart Close, Charmhaven NSW 2263. Read our warehouse relocation announcement and find out when our new location will open.",
   alternates: { canonical: PATH },
   robots: { index: true, follow: true },
+  openGraph: {
+    images: [{ url: '/campaigns/charmhaven-warehouse.webp', width: 1600, height: 900, alt: 'Illustration of the new Enviro Aqua warehouse in Charmhaven' }],
+  },
 };
 
 export const dynamic = 'force-dynamic';
@@ -38,14 +41,28 @@ export default async function WarehouseRelocationPage() {
         { name: 'Warehouse relocation', path: PATH },
       ])} />
       <article className="mx-auto max-w-6xl px-4 pb-16 pt-10 sm:px-6 sm:pt-16 lg:px-8 lg:pt-20">
-        <header className="max-w-3xl">
-          <Link href="/about" className="text-sm font-medium text-neutral-600 hover:text-brand-blue">About Enviro Aqua</Link>
-          <h1 className="mt-5 text-[clamp(2.7rem,6vw,4.75rem)] font-semibold leading-[1.04] tracking-[-0.055em] text-neutral-900">
-            We're moving to a bigger warehouse in Charmhaven.
-          </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-neutral-600 sm:text-xl">
-            As Enviro Aqua grows, so does our need for space. We're relocating to a larger warehouse to support our water filtration business and make room for more stock.
-          </p>
+        <header className="grid items-center gap-7 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-10">
+          <div>
+            <Link href="/about" className="text-sm font-medium text-neutral-600 hover:text-brand-blue">About Enviro Aqua</Link>
+            <h1 className="mt-5 text-[clamp(2.7rem,5vw,4.25rem)] font-semibold leading-[1.04] tracking-[-0.055em] text-neutral-900">
+              We're moving to a bigger warehouse in Charmhaven.
+            </h1>
+            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-neutral-600 sm:text-xl">
+              As Enviro Aqua grows, so does our need for space. We're relocating to a larger warehouse to support our water filtration business and make room for more stock.
+            </p>
+          </div>
+          <figure className="min-w-0">
+            <Image
+              src="/campaigns/charmhaven-warehouse.webp"
+              alt="Architectural illustration of Enviro Aqua's new warehouse at 7/8 O'Hart Close, Charmhaven NSW"
+              width={1600}
+              height={900}
+              sizes="(min-width: 1152px) 600px, (min-width: 1024px) 52vw, 100vw"
+              priority
+              className="h-auto w-full object-contain"
+            />
+            <figcaption className="mt-2 text-right text-xs text-neutral-500">Illustration of our new warehouse.</figcaption>
+          </figure>
         </header>
 
         <section aria-labelledby="new-address" className="mt-12 grid gap-8 border-t border-neutral-200 pt-10 sm:mt-16 sm:grid-cols-2 sm:gap-12">
