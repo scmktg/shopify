@@ -68,9 +68,10 @@ export function VariantPurchaseControls({
             </span>
           </div>
           <p className="mt-2 text-sm leading-6 text-neutral-600">
-            <strong className="font-semibold text-brand-blue">Save {savings.amount}</strong>
-            {saleLabel === 'Warehouse Relocation Sale' && (
-              <>. Offer ends when our warehouse move is complete. <Link href="/warehouse-relocation" aria-label="Learn more about our warehouse move" className="font-medium text-brand-blue underline underline-offset-2 hover:text-brand-blue-hover">Learn more</Link></>
+            {saleLabel === 'Warehouse Relocation Sale' ? (
+              <>As we prepare to move to our new, larger warehouse in Charmhaven, we're offering <strong className="font-semibold text-brand-blue">{savings.amount} off this system</strong> to help reduce the stock we need to relocate. This special price is available until our move is complete. <Link href="/warehouse-relocation" className="font-medium text-brand-blue underline underline-offset-2 hover:text-brand-blue-hover">Learn more about our move</Link>.</>
+            ) : (
+              <strong className="font-semibold text-brand-blue">Save {savings.amount}</strong>
             )}
           </p>
           <ZipMessaging money={price} className="mt-3 [zoom:0.85]" />
