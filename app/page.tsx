@@ -14,6 +14,7 @@ import { faqPageSchema } from '@/lib/seo/jsonld';
 import { HomeReviewsSection } from '@/components/reviews/HomeReviewsSection';
 import { AnimatedThreeWayTapShowcase } from '@/components/home/AnimatedThreeWayTapShowcase';
 import type { Product, ProductCardData } from '@/types/product';
+import warehouseStyles from './warehouse-relocation/warehouse-hero.module.css';
 
 const FEATURED = {
   wholeHouse: 'wm-3-stages-20-x-4-5-triple-big-blue-whole-house-water-filter-system',
@@ -75,17 +76,26 @@ async function loadFeaturedProduct(handle: string): Promise<ProductCardData | nu
 }
 
 export default async function HomePage() {
-  const [wholeHouse, tapFinishes, underSink, premiumPair] =
+  const [wholeHouseProduct, tapFinishes, underSink, premiumPair] =
     await Promise.all([
-      loadFeaturedProduct(FEATURED.wholeHouse),
+      getProductByHandle(FEATURED.wholeHouse),
       Promise.all(TAP_FINISH_HANDLES.map(loadFeaturedProduct)),
       loadFeaturedProduct(FEATURED.underSink),
       loadFeaturedProduct(FEATURED.premiumPair),
     ]);
+  const wholeHouse = wholeHouseProduct ? toCardData(wholeHouseProduct) : null;
+  const saleVariant = wholeHouseProduct?.variants.find((variant) => variant.sku === 'EA-WF-WH-3S-03');
+  const relocationOfferActive = !!saleVariant?.availableForSale &&
+    saleVariant.price.currencyCode === 'AUD' &&
+    Number(saleVariant.price.amount) === 999 &&
+    saleVariant.compareAtPrice?.currencyCode === 'AUD' &&
+    Number(saleVariant.compareAtPrice.amount) === 1299;
 
   return (
     <>
       <Hero />
+
+      <WarehouseRelocationFeature offerActive={relocationOfferActive} />
 
       <WholeHouseShowcase product={wholeHouse} />
 
@@ -184,6 +194,57 @@ function Hero() {
             />
           </div>
         </div>
+      </div>
+    </section>
+  );
+}
+
+function WarehouseRelocationFeature({ offerActive }: { offerActive: boolean }) {
+  return (
+    <section aria-labelledby="homepage-relocation-title" className="overflow-hidden border-b border-neutral-200 bg-white">
+      <div className="mx-auto grid max-w-7xl items-center gap-6 px-4 py-10 sm:px-6 sm:py-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14 lg:px-8 lg:py-16">
+        <div className="mx-auto max-w-xl text-center lg:order-2 lg:mx-0 lg:text-left">
+          <h2 id="homepage-relocation-title" className="text-[clamp(2.1rem,4.3vw,3.6rem)] font-semibold leading-[1.05] tracking-[-0.045em] text-neutral-900">
+            We're moving to Charmhaven.
+          </h2>
+          <p className="mt-4 text-base leading-relaxed text-neutral-600 sm:text-lg">
+            We're growing and moving to a larger warehouse on the Central Coast. Our new location is opening soon.
+          </p>
+          {offerActive && (
+            <div className="mt-6 border-t border-neutral-200 pt-5">
+              <p className="text-sm font-semibold text-brand-blue">Warehouse Relocation Sale</p>
+              <p className="mt-2 text-base font-medium text-neutral-800">Stainless steel 3-stage whole-house water filter</p>
+              <div className="mt-2 flex flex-wrap items-baseline justify-center gap-x-3 gap-y-1 lg:justify-start">
+                <span className="text-4xl font-semibold leading-none tracking-[-0.05em] text-neutral-900 sm:text-5xl">$999</span>
+                <span className="text-base text-neutral-500">Normally <s>$1,299</s></span>
+              </div>
+              <p className="mt-2 text-sm leading-relaxed text-neutral-600"><strong className="font-semibold text-brand-blue">Save $300</strong> until our move is complete.</p>
+            </div>
+          )}
+          <div className="mt-6 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:flex-wrap sm:items-center lg:justify-start">
+            {offerActive && (
+              <Link href={getProductUrl(FEATURED.wholeHouse)} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-brand-blue px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-blue-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-blue">
+                Shop the $999 offer <ChevronRight size={18} aria-hidden="true" />
+              </Link>
+            )}
+            <Link href="/warehouse-relocation" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-neutral-300 px-6 py-3 text-sm font-semibold text-neutral-900 transition-colors hover:border-brand-blue hover:text-brand-blue focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-blue">
+              About our move <ChevronRight size={18} aria-hidden="true" />
+            </Link>
+          </div>
+        </div>
+        <figure className={`${warehouseStyles.warehouseVisual} lg:order-1`}>
+          <div className={warehouseStyles.atmosphere} aria-hidden="true" />
+          <div className={warehouseStyles.contours} aria-hidden="true" />
+          <div className={warehouseStyles.groundShadow} aria-hidden="true" />
+          <Image
+            src="/campaigns/charmhaven-warehouse.webp"
+            alt="Architectural illustration of Enviro Aqua's new warehouse in Charmhaven NSW"
+            width={1600}
+            height={900}
+            sizes="(min-width: 1280px) 610px, (min-width: 1024px) 50vw, 100vw"
+            className={warehouseStyles.building}
+          />
+        </figure>
       </div>
     </section>
   );
