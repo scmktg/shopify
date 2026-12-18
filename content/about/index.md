@@ -7,6 +7,8 @@ relatedLinks:
   - { label: "Help & buying guides", href: "/help/" }
 ---
 
+**We're moving to Charmhaven.** Our new warehouse is opening soon. Please check our [warehouse relocation announcement](/warehouse-relocation) for the new address and collection arrangements.
+
 Enviro Aqua is an Australian-owned water filtration specialist based in Wyong on the NSW Central Coast. We sell water filters, cartridges, and full filtration systems direct to homeowners, tradies, and businesses across Australia at wholesale prices.
 
 ## What we do
