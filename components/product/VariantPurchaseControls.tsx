@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import type { Money } from '@/types/product';
 import {
   AddToCartButton,
@@ -68,7 +69,9 @@ export function VariantPurchaseControls({
           </div>
           <p className="mt-2 text-sm leading-6 text-neutral-600">
             <strong className="font-semibold text-brand-blue">Save {savings.amount}</strong>
-            {saleLabel === 'Warehouse Relocation Sale' ? ' until our move to the new warehouse is complete.' : null}
+            {saleLabel === 'Warehouse Relocation Sale' && (
+              <> until our move to the new warehouse is complete. <Link href="/warehouse-relocation" className="font-medium text-brand-blue underline underline-offset-2 hover:text-brand-blue-hover">About our move</Link>.</>
+            )}
           </p>
           <ZipMessaging money={price} className="mt-3 [zoom:0.85]" />
         </div>
