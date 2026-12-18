@@ -212,13 +212,13 @@ function WarehouseRelocationFeature({ offerActive }: { offerActive: boolean }) {
           </p>
           {offerActive && (
             <div className="mt-6 border-t border-neutral-200 pt-5">
-              <p className="text-sm font-semibold text-brand-blue">Warehouse Relocation Sale</p>
+              <p className="inline-flex items-center rounded-full bg-brand-blue-light px-3 py-1.5 text-xs font-semibold leading-5 text-brand-blue sm:text-sm">Warehouse Relocation Sale</p>
               <p className="mt-2 text-base font-medium text-neutral-800">Stainless steel 3-stage whole-house water filter</p>
               <div className="mt-2 flex flex-wrap items-baseline justify-center gap-x-3 gap-y-1 lg:justify-start">
                 <span className="text-4xl font-semibold leading-none tracking-[-0.05em] text-neutral-900 sm:text-5xl">$999</span>
                 <span className="text-base text-neutral-500">Normally <s>$1,299</s></span>
               </div>
-              <p className="mt-2 text-sm leading-relaxed text-neutral-600"><strong className="font-semibold text-brand-blue">Save $300</strong> until our move is complete.</p>
+              <p className="mt-2 text-sm leading-relaxed text-neutral-600"><strong className="font-semibold text-brand-blue">Save $300</strong>. Offer ends when our warehouse move is complete.</p>
             </div>
           )}
           <div className="mt-6 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:flex-wrap sm:items-center lg:justify-start">

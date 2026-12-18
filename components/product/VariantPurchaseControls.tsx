@@ -58,7 +58,7 @@ export function VariantPurchaseControls({
     <>
       {saleLabel && savings && compareAt && selectedVariant.availableForSale ? (
         <div className="mt-5 border-t border-neutral-200 pt-5">
-          <p className="text-sm font-semibold tracking-tight text-neutral-700 sm:text-base">{saleLabel}</p>
+          <p className="inline-flex items-center rounded-full bg-brand-blue-light px-3 py-1.5 text-xs font-semibold leading-5 text-brand-blue sm:text-sm">{saleLabel}</p>
           <div className="mt-2 flex flex-wrap items-baseline gap-x-3 gap-y-1 sm:gap-x-4">
             <span className="text-[2.5rem] font-semibold leading-[1.05] tracking-[-0.045em] text-neutral-900 tabular-nums sm:text-[2.85rem]">
               {formatOfferPrice(price, hideWholeDollarCents)}
@@ -70,7 +70,7 @@ export function VariantPurchaseControls({
           <p className="mt-2 text-sm leading-6 text-neutral-600">
             <strong className="font-semibold text-brand-blue">Save {savings.amount}</strong>
             {saleLabel === 'Warehouse Relocation Sale' && (
-              <> until our move to the new warehouse is complete. <Link href="/warehouse-relocation" className="font-medium text-brand-blue underline underline-offset-2 hover:text-brand-blue-hover">About our move</Link>.</>
+              <>. Offer ends when our warehouse move is complete. <Link href="/warehouse-relocation" aria-label="Learn more about our warehouse move" className="font-medium text-brand-blue underline underline-offset-2 hover:text-brand-blue-hover">Learn more</Link></>
             )}
           </p>
           <ZipMessaging money={price} className="mt-3 [zoom:0.85]" />
