@@ -9,7 +9,7 @@ import { WatermarkBadge } from '@/components/product/WatermarkBadge';
 const HANDLE = 'wm-3-stages-20-x-4-5-triple-big-blue-whole-house-water-filter-system';
 const PRODUCT_PATH = '/water-filters/whole-house/' + HANDLE;
 const IMAGE_FALLBACK = 'https://cdn.shopify.com/s/files/1/0984/4693/4337/files/stainless-steel-whole-house-water-filter-front-view.png?v=1794258886';
-const OFFER_PRICE = 995;
+const OFFER_PRICE = 999;
 const PREVIEW_PREVIOUS_PRICE = 1299;
 const CTA_CLASS = 'inline-flex min-h-12 items-center justify-center gap-3 rounded-md bg-brand-blue px-6 py-3.5 text-base font-semibold text-white transition-colors hover:bg-brand-blue-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-blue';
 const TEXT_LINK = 'inline-flex items-center gap-2 font-semibold text-brand-blue hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-blue';
@@ -38,7 +38,7 @@ const benefits = [
 
 const FAQS = [
   { q: 'Does this filter water throughout my home?', a: 'The system is designed to be installed on the incoming cold-water main, before water is distributed through the home. Speak to your plumber about the best location and whether any outlets should be bypassed.' },
-  { q: 'Is installation included in the $995 price?', a: 'No. The offer is for the filtration equipment only. Arrange installation with a licensed plumber. Supply-and-install packages are available separately for eligible Sydney and Central Coast properties.' },
+  { q: 'Is installation included in the $999 price?', a: 'No. The offer is for the filtration equipment only. Arrange installation with a licensed plumber. Supply-and-install packages are available separately for eligible Sydney and Central Coast properties.' },
   { q: 'What kind of water supply is it designed for?', a: 'This system is intended for suitable treated mains or town water. If you use tank, bore or untreated water, contact our team so we can help identify an appropriate treatment system.' },
   { q: 'When should I replace the cartridges?', a: 'The recommended service interval is 6–12 months, depending on your incoming water quality, consumption and cartridge condition. The system accepts standard 20-inch by 4.5-inch Big Blue replacement cartridges.' },
   { q: 'How much is shipping?', a: 'Your delivery cost is calculated at checkout based on your postcode. Free click and collect is available from our Wyong showroom for eligible orders. See our shipping information for details.' },
@@ -50,14 +50,14 @@ export default async function BetterWater2027Page() {
   const product = await getProductByHandle(HANDLE).catch(() => null);
   const variant = product?.variants.find((item) => item.sku === 'EA-WF-WH-3S-03') ?? null;
   const currentPrice = variant?.price.currencyCode === 'AUD' ? Number(variant.price.amount) : null;
-  const offerActive = !!variant?.availableForSale && currentPrice === OFFER_PRICE;
+  const shopPrice = variant?.compareAtPrice?.currencyCode === 'AUD' ? Number(variant.compareAtPrice.amount) : null;
+  const offerActive = !!variant?.availableForSale && currentPrice === OFFER_PRICE && shopPrice === PREVIEW_PREVIOUS_PRICE;
   // Never advertise the proposed offer on production while the Shopify price or availability disagrees.
   if (!preview && !offerActive) notFound();
-  const shopPrice = variant?.compareAtPrice?.currencyCode === 'AUD' ? Number(variant.compareAtPrice.amount) : null;
   const previousPrice = offerActive && shopPrice && shopPrice > OFFER_PRICE ? shopPrice : preview && !offerActive ? PREVIEW_PREVIOUS_PRICE : null;
   const productImage = product?.featuredImage?.url || IMAGE_FALLBACK;
   const productImageAlt = 'Enviro Aqua stainless steel three-stage whole-house water filter with three pressure gauges';
-  const purchaseLabel = offerActive ? 'Shop the $995 offer' : 'View product details';
+  const purchaseLabel = offerActive ? 'Shop the $999 offer' : 'View product details';
   return (
     <div className="overflow-x-clip bg-white text-black">
       {preview && (

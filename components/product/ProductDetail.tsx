@@ -7,6 +7,7 @@ import { FamilySelector } from './FamilySelector';
 import { ProductOverview } from './ProductOverview';
 import { SquareBubblerDetails } from './SquareBubblerDetails';
 import { HdpeBubblerDetails } from './HdpeBubblerDetails';
+import { WholeHouseFilterDetails } from './WholeHouseFilterDetails';
 import { RoundBubblerTabs, FountainDetailSection } from './RoundBubblerTabs';
 import { ProductFeatures } from './ProductFeatures';
 import { HeadlineSpecs } from './HeadlineSpecs';
@@ -36,6 +37,7 @@ import { DosingTankComparison } from '@/components/category/DosingTankComparison
 import { shouldShowWaterMarkLeadFreeBadge, shouldShowWaterMarkTapBadge } from '@/lib/products/watermarkLeadFreeBadge';
 
 const INSTALL_PACKAGE_TAG = 'offer:install-package';
+const WHOLE_HOUSE_EDITORIAL_HANDLE = 'wm-3-stages-20-x-4-5-triple-big-blue-whole-house-water-filter-system';
 const SHIPPING_QUOTE_ONLY_HANDLE = 'commercial-reverses-osmosis-ro-500lph-water-treatment-machinery-equipment';
 const BRUSHED_GOLD_RO_TAP_HANDLE =
   'premium-ro-filter-tap-sus304-nsf-approved-in-black-nickel-and-gold';
@@ -112,7 +114,20 @@ export function ProductDetail({
   const isKitchenTap = shouldShowWaterMarkTapBadge(product.handle);
   const editorialTapFinish = THREE_WAY_TAP_FINISHES[product.handle];
   const isBubbler = subcategory === 'bubblers';
-  const useRefinedPurchaseLayout = isKitchenTap || isBubbler;
+  const isWholeHouseEditorial = product.handle === WHOLE_HOUSE_EDITORIAL_HANDLE;
+  const useCompactPurchaseLayout = isBubbler || isWholeHouseEditorial;
+  const useRefinedPurchaseLayout = isKitchenTap || useCompactPurchaseLayout;
+  const isNewYearOffer = isWholeHouseEditorial && product.variants.some((variant) =>
+    variant.sku === 'EA-WF-WH-3S-03' && variant.availableForSale &&
+    variant.price.currencyCode === 'AUD' && Number(variant.price.amount) === 999 &&
+    variant.compareAtPrice?.currencyCode === 'AUD' && Number(variant.compareAtPrice.amount) === 1299
+  );
+  // Retain legacy supplier graphics in Shopify, but prefer the current clean
+  // product photographs on this editorial product page.
+  const cleanWholeHouseImages = isWholeHouseEditorial
+    ? product.images.filter((image) => /stainless-steel-whole-house-water-filter-(front|side)-view/.test(image.url))
+    : [];
+  const galleryImages = cleanWholeHouseImages.length >= 2 ? cleanWholeHouseImages : product.images;
   // Use natural wrapping for a single customer-facing bubbler heading.
   const bubblerDisplayTitle = ({
     'commercial-stainless-steel-filtered-cold-water-bubbler-round-wm': 'Stainless Steel Water Fountain with Bubbler | 20 L/hr',
@@ -143,10 +158,10 @@ export function ProductDetail({
         </Link>
       </nav></div>
 
-      <div className={isBubbler ? 'grid grid-cols-1 items-start gap-6 md:grid-cols-2 md:gap-8 lg:gap-10' : useRefinedPurchaseLayout ? 'grid grid-cols-1 items-start gap-7 md:grid-cols-2 md:gap-12 lg:gap-16' : 'grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-start'}>
+      <div className={useCompactPurchaseLayout ? 'grid grid-cols-1 items-start gap-6 md:grid-cols-2 md:gap-8 lg:gap-10' : useRefinedPurchaseLayout ? 'grid grid-cols-1 items-start gap-7 md:grid-cols-2 md:gap-12 lg:gap-16' : 'grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-start'}>
         <div>
           <VariantProductGallery
-            images={product.images}
+            images={galleryImages}
             videos={subcategory === 'bubblers' ? product.videos : []}
             cinematicVideoOverlay={subcategory === 'bubblers'}
             showChilledFilteredBadges={isBubbler}
@@ -157,15 +172,15 @@ export function ProductDetail({
             watermarkLeadFree
             watermarkPosition={isKitchenTap || isBubbler ? 'right' : 'left'}
           />
-          {isBubbler && content.compliance?.watermark?.status === 'certified' && (
+          {useCompactPurchaseLayout && content.compliance?.watermark?.status === 'certified' && (
             <WaterMarkCertificationBanner
               licenceNumber={content.compliance.watermark.licenceNumber}
-              leadFree={isLeadFree(content) || shouldShowWaterMarkLeadFreeBadge(product.handle, content)}
+              leadFree={!isWholeHouseEditorial && (isLeadFree(content) || shouldShowWaterMarkLeadFreeBadge(product.handle, content))}
             />
           )}
         </div>
 
-        <div className={isBubbler ? "min-w-0 md:pt-0" : useRefinedPurchaseLayout ? "md:sticky md:top-24 md:pt-1" : "md:sticky md:top-24"}>
+        <div className={useCompactPurchaseLayout ? "min-w-0 md:pt-0" : useRefinedPurchaseLayout ? "md:sticky md:top-24 md:pt-1" : "md:sticky md:top-24"}>
           {isKitchenTap && (
             <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.15em] text-neutral-500">
               HOT, COLD &amp; FILTERED <span aria-hidden="true" className="mx-1 text-neutral-300">·</span> ALL IN ONE TAP
@@ -176,7 +191,12 @@ export function ProductDetail({
               DRINKING WATER FOUNTAINS
             </p>
           )}
-          <h1 className={isBubbler
+          {isWholeHouseEditorial && (
+            <p className="mb-2 text-[10px] font-semibold uppercase tracking-[0.13em] text-neutral-500 sm:text-[11px]">
+              {isNewYearOffer ? 'Warehouse relocation sale · Better water for 2027' : 'Whole house water filtration'}
+            </p>
+          )}
+          <h1 className={useCompactPurchaseLayout
             ? "text-[1.65rem] font-semibold leading-[1.18] tracking-[-0.03em] text-neutral-900 sm:text-[1.9rem] lg:text-[2.05rem]"
             : useRefinedPurchaseLayout
               ? "max-w-[24ch] text-[1.9rem] font-semibold leading-[1.15] tracking-[-0.035em] text-neutral-900 sm:text-[2.25rem] lg:text-[2.55rem]"
@@ -185,8 +205,16 @@ export function ProductDetail({
               ? product.title.replace(/\s*\|\s*WaterMark\s*\+\s*WELS\s*$/i, '')
               : isBubbler
                 ? bubblerDisplayTitle
-                : product.title}
+                : isWholeHouseEditorial
+                  ? 'Stainless Steel 3-Stage Whole House Water Filter'
+                  : product.title}
           </h1>
+
+          {isWholeHouseEditorial && (
+            <p className="mt-4 max-w-lg text-sm leading-6 text-black/65 sm:text-base">
+              {content.shortDescription}
+            </p>
+          )}
 
           {isBubbler && <BubblerModelSelector currentHandle={product.handle} />}
           {content.family && familyPaths && !isBubbler && (
@@ -203,11 +231,17 @@ export function ProductDetail({
               fallbackPrice={product.priceRange.minVariantPrice}
               singleFinish={product.handle === BRUSHED_GOLD_RO_TAP_HANDLE ? 'Brushed Gold' : undefined}
               ctaLabel={content.ctas?.primary ?? undefined}
-              hideWholeDollarCents={subcategory === 'bubblers'}
+              hideWholeDollarCents={useCompactPurchaseLayout}
               showDispatchCountdown={false}
               sleek={useRefinedPurchaseLayout}
-              compactLayout={isBubbler}
+              compactLayout={useCompactPurchaseLayout}
             />
+          )}
+
+          {isWholeHouseEditorial && (
+            <p className="mt-3 text-xs leading-5 text-black/60">
+              Equipment only, including GST. Delivery calculated at checkout; licensed plumbing installation is arranged separately.
+            </p>
           )}
 
           {isDiscontinuedRoundBubbler && (
@@ -321,7 +355,7 @@ export function ProductDetail({
             </div>
           )}
 
-          {!isKitchenTap && !isBubbler && (
+          {!isKitchenTap && !isBubbler && (!isWholeHouseEditorial || content.compliance?.watermark?.status !== 'certified') && (
             <div className="mt-4">
               <CertificationSlot content={content} />
             </div>
@@ -368,13 +402,13 @@ export function ProductDetail({
       {editorialTapFinish && (
         <ThreeWayTapSalesSections content={content} finish={editorialTapFinish} finishShowcase={<ThreeWayTapFinishEditorial />} />
       )}
-      {(isEditorialBubbler || isRoundBubbler) && (
+      {(isEditorialBubbler || isRoundBubbler || isWholeHouseEditorial) && (
         <nav aria-label="Jump to product information" className="hidden md:block sticky top-20 z-20 mt-12 border-y border-black/10 bg-white/95 backdrop-blur md:mt-16">
           <div className="mx-auto flex max-w-5xl items-center justify-start gap-6 overflow-x-auto px-1 py-1 sm:justify-center sm:gap-12">
             {[
-              ['Description', 'fountain-description'],
-              ['Specifications', 'fountain-specifications'],
-              ...(content.faq?.length ? [['FAQs', 'fountain-faqs']] : []),
+              ['Description', isWholeHouseEditorial ? 'whole-house-description' : 'fountain-description'],
+              ['Specifications', isWholeHouseEditorial ? 'whole-house-specifications' : 'fountain-specifications'],
+              ...(content.faq?.length ? [['FAQs', isWholeHouseEditorial ? 'whole-house-faqs' : 'fountain-faqs']] : []),
             ].map(([label, id]) => (
               <a key={id} href={`#${id}`} className="shrink-0 whitespace-nowrap border-b-2 border-transparent px-1 py-3 text-sm font-semibold text-black/70 transition-colors hover:border-brand-blue hover:text-brand-blue focus-visible:outline-2 focus-visible:outline-brand-blue">
                 {label}
@@ -384,7 +418,9 @@ export function ProductDetail({
         </nav>
       )}
       {(isEditorialBubbler || isRoundBubbler) && <div className="mt-8 md:mt-0" />}
-      {isSquareBubbler ? (
+      {isWholeHouseEditorial ? (
+        <WholeHouseFilterDetails content={content} images={galleryImages} />
+      ) : isSquareBubbler ? (
         <SquareBubblerDetails content={content} />
       ) : isHdpeBubbler ? (
         <HdpeBubblerDetails content={content} />
@@ -451,7 +487,7 @@ export function ProductDetail({
           </FountainDetailSection>
         </div>
       )}
-      {!isEditorialBubbler && !isRoundBubbler && content.faq && content.faq.length > 0 && (
+      {!isEditorialBubbler && !isRoundBubbler && !isWholeHouseEditorial && content.faq && content.faq.length > 0 && (
           <section className="scroll-mt-40 mt-10 border-t border-gray-200 pt-10">
             <div className="grid grid-cols-1 md:grid-cols-[1fr_1.6fr] gap-8 md:gap-12">
               <div>
@@ -477,10 +513,12 @@ export function ProductDetail({
         <VariantBuyBanner
           fallbackPrice={product.priceRange.minVariantPrice}
           ctaLabel={content.ctas?.primary ?? undefined}
-          minimal={isEditorialBubbler || Boolean(editorialTapFinish)}
-          heading={Boolean(editorialTapFinish) ? "Complete your kitchen with one sleek tap." : undefined}
+          minimal={isEditorialBubbler || isWholeHouseEditorial || Boolean(editorialTapFinish)}
+          heading={isWholeHouseEditorial ? "Bring better water to your home." : Boolean(editorialTapFinish) ? "Complete your kitchen with one sleek tap." : undefined}
         />
       )}
+
+      {isWholeHouseEditorial && <PdpReviewsSlot productHandle={product.handle} />}
 
       {boughtTogether.length > 0 && (
         <BoughtTogether handles={boughtTogether} />
@@ -494,7 +532,7 @@ export function ProductDetail({
         subcategoryLabel={subcategoryLabel}
       />
 
-      <PdpReviewsSlot productHandle={product.handle} />
+      {!isWholeHouseEditorial && <PdpReviewsSlot productHandle={product.handle} />}
 
       <BrandTrustStrip category={category} subcategory={subcategory} />
 

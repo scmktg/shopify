@@ -48,7 +48,7 @@ export function VariantPurchaseControls({
 
   const price = selectedVariant.price ?? fallbackPrice;
   const compareAt = selectedVariant.compareAtPrice;
-  const savings = computeSavings(price, compareAt);
+  const savings = computeSavings(price, compareAt, hideWholeDollarCents);
 
   return (
     <>
@@ -197,6 +197,7 @@ function normaliseOptionName(name: string): string {
 function computeSavings(
   current: Money,
   compareAt: Money | null,
+  hideWholeDollarCents = false,
 ): { amount: string; percent: number } | null {
   if (!compareAt || compareAt.currencyCode !== current.currencyCode) return null;
   const currentValue = Number.parseFloat(current.amount);
@@ -209,6 +210,7 @@ function computeSavings(
   const formatted = new Intl.NumberFormat('en-AU', {
     style: 'currency',
     currency: current.currencyCode,
+    ...(hideWholeDollarCents && Number.isInteger(diff) ? { minimumFractionDigits: 0, maximumFractionDigits: 0 } : {}),
   }).format(diff);
   return {
     amount: formatted,
