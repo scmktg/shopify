@@ -6,6 +6,7 @@ import { BUSINESS_INFO } from '@/content/business-info';
 import { JsonLdScript } from '@/lib/seo/JsonLdScript';
 import { breadcrumbSchema } from '@/lib/seo/jsonld';
 import { getProductByHandle } from '@/lib/shopify/queries/getProductByHandle';
+import styles from './warehouse-hero.module.css';
 
 const PATH = '/warehouse-relocation';
 const HANDLE = 'wm-3-stages-20-x-4-5-triple-big-blue-whole-house-water-filter-system';
@@ -51,7 +52,10 @@ export default async function WarehouseRelocationPage() {
               As Enviro Aqua grows, so does our need for space. We're relocating to a larger warehouse to support our water filtration business and make room for more stock.
             </p>
           </div>
-          <figure className="min-w-0">
+          <figure className={styles.warehouseVisual}>
+            <div className={styles.atmosphere} aria-hidden="true" />
+            <div className={styles.contours} aria-hidden="true" />
+            <div className={styles.groundShadow} aria-hidden="true" />
             <Image
               src="/campaigns/charmhaven-warehouse.webp"
               alt="Architectural illustration of Enviro Aqua's new warehouse at 7/8 O'Hart Close, Charmhaven NSW"
@@ -59,9 +63,8 @@ export default async function WarehouseRelocationPage() {
               height={900}
               sizes="(min-width: 1152px) 600px, (min-width: 1024px) 52vw, 100vw"
               priority
-              className="h-auto w-full object-contain"
+              className={styles.building}
             />
-            <figcaption className="mt-2 text-right text-xs text-neutral-500">Illustration of our new warehouse.</figcaption>
           </figure>
         </header>
 
