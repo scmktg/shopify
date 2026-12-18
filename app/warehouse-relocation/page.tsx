@@ -13,11 +13,10 @@ const PRODUCT_PATH = '/water-filters/whole-house/' + HANDLE;
 const IMAGE_FALLBACK = 'https://cdn.shopify.com/s/files/1/0984/4693/4337/files/stainless-steel-whole-house-water-filter-front-view.png?v=1794258886';
 
 export const metadata: Metadata = {
-  title: 'Warehouse relocation',
-  description: 'Enviro Aqua is moving to a larger warehouse. Find out about our relocation, collection arrangements and warehouse relocation offer.',
+  title: 'Warehouse relocation to Charmhaven NSW',
+  description: "Enviro Aqua is moving to 7/8 O'Hart Close, Charmhaven NSW 2263. Read our warehouse relocation announcement and find out when our new location will open.",
   alternates: { canonical: PATH },
-  // Keep the announcement out of search until the new address is confirmed.
-  robots: { index: false, follow: true },
+  robots: { index: true, follow: true },
 };
 
 export const dynamic = 'force-dynamic';
@@ -42,7 +41,7 @@ export default async function WarehouseRelocationPage() {
         <header className="max-w-3xl">
           <Link href="/about" className="text-sm font-medium text-neutral-600 hover:text-brand-blue">About Enviro Aqua</Link>
           <h1 className="mt-5 text-[clamp(2.7rem,6vw,4.75rem)] font-semibold leading-[1.04] tracking-[-0.055em] text-neutral-900">
-            We're moving to a bigger warehouse.
+            We're moving to a bigger warehouse in Charmhaven.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-neutral-600 sm:text-xl">
             As Enviro Aqua grows, so does our need for space. We're relocating to a larger warehouse to support our water filtration business and make room for more stock.
@@ -52,7 +51,13 @@ export default async function WarehouseRelocationPage() {
         <section aria-labelledby="new-address" className="mt-12 grid gap-8 border-t border-neutral-200 pt-10 sm:mt-16 sm:grid-cols-2 sm:gap-12">
           <div>
             <h2 id="new-address" className="text-2xl font-semibold tracking-tight text-neutral-900 sm:text-3xl">Our new location</h2>
-            <p className="mt-4 text-lg leading-relaxed text-neutral-700">New address and opening details will be announced here.</p>
+            <p className="mt-4 text-lg leading-relaxed text-neutral-700">We look forward to welcoming you to our new location on the Central Coast.</p>
+            <address className="mt-5 text-xl font-semibold leading-snug tracking-tight text-neutral-900 not-italic sm:text-2xl">
+              7/8 O&apos;Hart Close<br />
+              Charmhaven NSW 2263
+            </address>
+            <p className="mt-4 text-sm font-semibold text-neutral-700">Opening date to be announced</p>
+            <p className="mt-2 text-base leading-relaxed text-neutral-600">We expect to complete our move before the second week of January 2027. We'll confirm the opening date for showroom visits and collections soon.</p>
             <p className="mt-3 text-base leading-relaxed text-neutral-600">Please contact our team before travelling for showroom visits or click &amp; collect during the relocation.</p>
           </div>
           <div>
