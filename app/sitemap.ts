@@ -18,6 +18,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${base}/about`, changeFrequency: 'monthly', priority: 0.5 },
     { url: `${base}/about/our-pricing`, changeFrequency: 'monthly', priority: 0.5 },
     { url: `${base}/contact`, changeFrequency: 'monthly', priority: 0.4 },
+    { url: `${base}/warehouse-relocation`, changeFrequency: 'weekly', priority: 0.7 },
     { url: `${base}/shipping`, changeFrequency: 'monthly', priority: 0.4 },
     { url: `${base}/returns`, changeFrequency: 'monthly', priority: 0.4 },
     { url: `${base}/privacy`, changeFrequency: 'yearly', priority: 0.3 },
