@@ -66,6 +66,12 @@ export default function ContactPage() {
           </p>
         </section>
 
+        <aside className="mt-8 rounded-xl border border-neutral-200 bg-neutral-50 px-5 py-4">
+          <p className="font-semibold text-neutral-900">We're moving to Charmhaven.</p>
+          <p className="mt-1 text-sm leading-relaxed text-neutral-600">Our new warehouse is opening soon. Please contact us before visiting during the move.</p>
+          <Link href="/warehouse-relocation" className="mt-2 inline-block text-sm font-semibold text-brand-blue hover:underline">Read our relocation announcement</Link>
+        </aside>
+
         {/* CONTACT METHOD CARDS */}
         <section className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
           <div className="border border-gray-200 rounded-lg p-6 flex flex-col">
