@@ -62,13 +62,14 @@ export function VariantPurchaseControls({
             <span className="text-[2.5rem] font-semibold leading-[1.05] tracking-[-0.045em] text-neutral-900 tabular-nums sm:text-[2.85rem]">
               {formatOfferPrice(price, hideWholeDollarCents)}
             </span>
-            <s className="text-base font-normal text-neutral-500 line-through sm:text-lg">
-              {formatOfferPrice(compareAt, hideWholeDollarCents)}
-            </s>
-            <span className="text-sm font-semibold text-brand-blue">
-              Save {savings.amount}
+            <span className="text-base font-normal text-neutral-500 sm:text-lg">
+              Normally <s className="line-through">{formatOfferPrice(compareAt, hideWholeDollarCents)}</s>
             </span>
           </div>
+          <p className="mt-2 text-sm leading-6 text-neutral-600">
+            <strong className="font-semibold text-brand-blue">Save {savings.amount}</strong>
+            {saleLabel === 'Warehouse Relocation Sale' ? ' until our move to the new warehouse is complete.' : null}
+          </p>
           <ZipMessaging money={price} className="mt-3 [zoom:0.85]" />
         </div>
       ) : (
