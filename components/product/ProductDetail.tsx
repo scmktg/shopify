@@ -117,7 +117,7 @@ export function ProductDetail({
   const isWholeHouseEditorial = product.handle === WHOLE_HOUSE_EDITORIAL_HANDLE;
   const useCompactPurchaseLayout = isBubbler || isWholeHouseEditorial;
   const useRefinedPurchaseLayout = isKitchenTap || useCompactPurchaseLayout;
-  const isNewYearOffer = isWholeHouseEditorial && product.variants.some((variant) =>
+  const isWarehouseRelocationOffer = isWholeHouseEditorial && product.variants.some((variant) =>
     variant.sku === 'EA-WF-WH-3S-03' && variant.availableForSale &&
     variant.price.currencyCode === 'AUD' && Number(variant.price.amount) === 999 &&
     variant.compareAtPrice?.currencyCode === 'AUD' && Number(variant.compareAtPrice.amount) === 1299
@@ -192,9 +192,15 @@ export function ProductDetail({
             </p>
           )}
           {isWholeHouseEditorial && (
-            <p className="mb-2 text-[10px] font-semibold uppercase tracking-[0.13em] text-neutral-500 sm:text-[11px]">
-              {isNewYearOffer ? 'Warehouse relocation sale · Better water for 2027' : 'Whole house water filtration'}
-            </p>
+            isWarehouseRelocationOffer ? (
+              <div className="mb-5 flex min-h-14 items-center justify-center rounded-md bg-neutral-900 px-4 py-3.5 text-center text-white">
+                <p className="text-base font-semibold tracking-[0.025em] sm:text-lg">Warehouse Relocation Sale</p>
+              </div>
+            ) : (
+              <p className="mb-2 text-[10px] font-semibold uppercase tracking-[0.13em] text-neutral-500 sm:text-[11px]">
+                Whole house water filtration
+              </p>
+            )
           )}
           <h1 className={useCompactPurchaseLayout
             ? "text-[1.65rem] font-semibold leading-[1.18] tracking-[-0.03em] text-neutral-900 sm:text-[1.9rem] lg:text-[2.05rem]"
