@@ -238,12 +238,6 @@ export function ProductDetail({
             />
           )}
 
-          {isWholeHouseEditorial && (
-            <p className="mt-3 text-xs leading-5 text-black/60">
-              Equipment only, including GST. Delivery calculated at checkout; licensed plumbing installation is arranged separately.
-            </p>
-          )}
-
           {isDiscontinuedRoundBubbler && (
             <div role="status" className="mt-5 rounded-lg border border-black/15 bg-black/[0.03] p-4">
               <p className="text-sm font-semibold text-black">Not available</p>
@@ -398,7 +392,7 @@ export function ProductDetail({
         </div>
       </div>
 
-      {!isEditorialBubbler && !isRoundBubbler && !editorialTapFinish && <HeadlineSpecs specs={content.headlineSpecs} />}
+      {!isEditorialBubbler && !isRoundBubbler && !isWholeHouseEditorial && !editorialTapFinish && <HeadlineSpecs specs={content.headlineSpecs} />}
       {editorialTapFinish && (
         <ThreeWayTapSalesSections content={content} finish={editorialTapFinish} finishShowcase={<ThreeWayTapFinishEditorial />} />
       )}
