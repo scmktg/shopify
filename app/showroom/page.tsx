@@ -46,6 +46,11 @@ export default function ShowroomPage() {
             <p className="text-sm font-semibold tracking-wider uppercase text-brand-blue">Showroom</p>
             <h1 className="mt-2 text-4xl md:text-5xl font-semibold text-black tracking-tight">Visit our Wyong showroom - Central Coast NSW</h1>
             <p className="mt-4 text-lg text-black/80 leading-snug">See whole-house systems, cartridges and water filtration products in person, talk through the right setup for your property, or collect an online order locally.</p>
+            <aside className="mt-6 rounded-xl border border-neutral-200 bg-neutral-50 px-5 py-4">
+              <p className="font-semibold text-neutral-900">We're moving to Charmhaven.</p>
+              <p className="mt-1 text-sm leading-relaxed text-neutral-600">Our new warehouse is opening soon. Please confirm visit or collection arrangements with our team.</p>
+              <Link href="/warehouse-relocation" className="mt-2 inline-block text-sm font-semibold text-brand-blue hover:underline">Read our relocation announcement</Link>
+            </aside>
             <dl className="mt-8 space-y-4">
               <div><dt className="text-xs font-semibold uppercase tracking-wide text-black/60">Address</dt><dd className="mt-1 text-xl font-semibold text-black">{BUSINESS_INFO.address.street}<br />{BUSINESS_INFO.address.locality} {BUSINESS_INFO.address.region} {BUSINESS_INFO.address.postalCode}</dd></div>
               <div><dt className="text-xs font-semibold uppercase tracking-wide text-black/60">Phone</dt><dd className="mt-1 text-xl font-semibold text-black"><a href={`tel:${BUSINESS_INFO.phone.tel}`} className="hover:text-brand-blue">{BUSINESS_INFO.phone.display}</a></dd></div>
