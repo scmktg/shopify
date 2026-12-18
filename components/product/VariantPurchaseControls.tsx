@@ -56,30 +56,20 @@ export function VariantPurchaseControls({
   return (
     <>
       {saleLabel && savings && compareAt && selectedVariant.availableForSale ? (
-        <div className="mt-5">
-          <div className="rounded-lg border border-brand-blue/15 bg-[#f7f6ff] px-4 py-4 sm:px-5">
-            <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
-              <p className="text-sm font-semibold tracking-tight text-brand-blue sm:text-base">{saleLabel}</p>
-              <span className="inline-flex rounded border border-brand-blue/15 bg-white px-2.5 py-1 text-xs font-semibold text-brand-blue">
-                Save {savings.amount} ({savings.percent}%)
-              </span>
-            </div>
-            <div className="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-1">
-              <PriceDisplay
-                money={price}
-                hideWholeDollarCents={hideWholeDollarCents}
-                className="text-[2.5rem] font-semibold leading-none tracking-[-0.05em] text-neutral-900 sm:text-[2.75rem]"
-              />
-              <s className="text-base font-medium text-neutral-500 line-through">
-                {new Intl.NumberFormat('en-AU', {
-                  style: 'currency',
-                  currency: compareAt.currencyCode,
-                  ...(hideWholeDollarCents && Number.isInteger(Number(compareAt.amount)) ? { minimumFractionDigits: 0, maximumFractionDigits: 0 } : {}),
-                }).format(Number(compareAt.amount))}
-              </s>
-            </div>
+        <div className="mt-5 border-t border-neutral-200 pt-5">
+          <p className="text-sm font-semibold tracking-tight text-neutral-700 sm:text-base">{saleLabel}</p>
+          <div className="mt-2 flex flex-wrap items-baseline gap-x-3 gap-y-1 sm:gap-x-4">
+            <span className="text-[2.5rem] font-semibold leading-[1.05] tracking-[-0.045em] text-neutral-900 tabular-nums sm:text-[2.85rem]">
+              {formatOfferPrice(price, hideWholeDollarCents)}
+            </span>
+            <s className="text-base font-normal text-neutral-500 line-through sm:text-lg">
+              {formatOfferPrice(compareAt, hideWholeDollarCents)}
+            </s>
+            <span className="text-sm font-semibold text-brand-blue">
+              Save {savings.amount}
+            </span>
           </div>
-          <ZipMessaging money={price} className="mt-2.5 [zoom:0.85]" />
+          <ZipMessaging money={price} className="mt-3 [zoom:0.85]" />
         </div>
       ) : (
         <div className={compactLayout ? "mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-t border-neutral-200 pt-4" : sleek ? "mt-6 flex flex-wrap items-center justify-between gap-x-5 gap-y-3 border-t border-neutral-200 pt-5" : "mt-4 flex items-baseline justify-between gap-4 flex-wrap"}>
@@ -223,6 +213,15 @@ function titleCaseVariantOption(value: string): string {
 function normaliseOptionName(name: string): string {
   if (name.toLowerCase() === 'color') return 'Colour';
   return name;
+}
+
+function formatOfferPrice(money: Money, hideWholeDollarCents: boolean): string {
+  const amount = Number(money.amount);
+  return new Intl.NumberFormat('en-AU', {
+    style: 'currency',
+    currency: money.currencyCode,
+    ...(hideWholeDollarCents && Number.isInteger(amount) ? { minimumFractionDigits: 0, maximumFractionDigits: 0 } : {}),
+  }).format(amount);
 }
 
 function computeSavings(
