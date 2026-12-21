@@ -479,7 +479,7 @@ export function AnimatedThreeWayTapShowcase({ products, mode = 'home' }: Props) 
               <h2 id="tap-finishes-product-title" className="mt-4 text-[clamp(2rem,4vw,3.7rem)] font-light leading-[1.1] tracking-tight">Find the perfect finish <span className="font-semibold">for your kitchen.</span></h2>
               <p className="mt-5 max-w-md text-base leading-7 text-white/65">
                 Every kitchen is unique and we have four beautiful finishes to complement your design.
-                All mixers are built from high quality brass, with WaterMark certification and a four star WELS rating.
+                All four finishes share a high-quality brass design. Check each product page for its WaterMark record and current WELS registration information.
               </p>
             </>
           ) : <><h2 id="three-way-tap-showcase-title" className="tracking-[-.055em] sm:tracking-[-.05em]">
