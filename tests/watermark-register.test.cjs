@@ -20,7 +20,10 @@ test('only confirmed certification is publicly displayed; review statuses are pr
     if (publicClaim) {
       assert.equal(projected.compliance.watermark.status, 'certified', handle);
       assert.equal(projected.compliance.watermark.licenceNumber, verified?.licence ?? null, handle);
-      assert(projected.compliance.note, handle);
+      if (record.wels?.status === 'expired') {
+        assert.equal(projected.compliance.note, null, handle);
+        assert(!projected.fullSpecs.some(row => /wels/i.test(row.label)), handle);
+      } else assert(projected.compliance.note, handle);
     } else {
       assert.equal(projected.compliance.watermark, null, handle);
       assert.equal(projected.compliance.note, null, handle);

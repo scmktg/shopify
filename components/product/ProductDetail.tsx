@@ -350,7 +350,7 @@ export function ProductDetail({
               <CertificationSlot content={content} />
             </div>
           )}
-          {(isBubbler || isKitchenTap) && content.compliance?.watermark?.status === 'certified' && content.compliance.watermark.licenceNumber && (
+          {(isBubbler || isKitchenTap) && content.compliance?.watermark?.status === 'certified' && content.compliance.watermark.licenceNumber && content.compliance.note && (
             <p className="mt-3 text-xs leading-relaxed text-black/65">{content.compliance.note}</p>
           )}
           {isBubbler && content.compliance?.watermark?.status !== 'certified' && (
