@@ -1,0 +1,2438 @@
+{
+  "commercial-rust-free-filtered-cold-water-bubbler-wm": {
+    "fullSpecs": [
+      {
+        "label": "Brand name",
+        "value": "Enviro Aqua"
+      },
+      {
+        "label": "Manufacturer model ID",
+        "value": "YL-600P"
+      },
+      {
+        "label": "Product type",
+        "value": "Chilled and filtered commercial water bubbler / drinking fountain with side tap"
+      },
+      {
+        "label": "Cooling capacity",
+        "value": "20 L/hr"
+      },
+      {
+        "label": "Chilled water temperature",
+        "value": "Approximately 8 to 12 °C"
+      },
+      {
+        "label": "Filtration",
+        "value": "PP sediment + activated carbon"
+      },
+      {
+        "label": "Cabinet material",
+        "value": "HDPE polymer"
+      },
+      {
+        "label": "Total height",
+        "value": "125 cm"
+      },
+      {
+        "label": "Unit height",
+        "value": "99.5 cm"
+      },
+      {
+        "label": "Width",
+        "value": "40 cm"
+      },
+      {
+        "label": "Depth",
+        "value": "40 cm"
+      },
+      {
+        "label": "Bubbler height",
+        "value": "8.5 cm"
+      },
+      {
+        "label": "Tap height above unit",
+        "value": "25.5 cm"
+      },
+      {
+        "label": "Cabinet properties",
+        "value": "Durable, non-metal construction"
+      },
+      {
+        "label": "Bottle / glass fill side tap",
+        "value": "Yes"
+      },
+      {
+        "label": "Recommended location",
+        "value": "Indoor commercial locations"
+      },
+      {
+        "label": "Water connection",
+        "value": "Mains-connected"
+      }
+    ]
+  },
+  "commercial-stainless-steel-filtered-cold-water-bubbler-round-wm": {
+    "fullSpecs": [
+      {
+        "label": "Brand name",
+        "value": "Enviro Aqua"
+      },
+      {
+        "label": "Manufacturer model ID",
+        "value": "YL-600R"
+      },
+      {
+        "label": "Product type",
+        "value": "Chilled and filtered commercial water bubbler / drinking fountain"
+      },
+      {
+        "label": "Cooling capacity",
+        "value": "20 L/hr"
+      },
+      {
+        "label": "Chilled water temperature",
+        "value": "Approximately 8 to 12 °C"
+      },
+      {
+        "label": "Filtration",
+        "value": "Integrated drinking-water cartridge"
+      },
+      {
+        "label": "Cabinet material",
+        "value": "SUS304 stainless steel"
+      },
+      {
+        "label": "Total height",
+        "value": "106.5 cm"
+      },
+      {
+        "label": "Unit height",
+        "value": "98 cm"
+      },
+      {
+        "label": "Width",
+        "value": "35 cm"
+      },
+      {
+        "label": "Depth",
+        "value": "35 cm"
+      },
+      {
+        "label": "Bubbler height",
+        "value": "8.5 cm"
+      },
+      {
+        "label": "Cabinet profile",
+        "value": "Cylindrical / round"
+      },
+      {
+        "label": "Bottle / glass fill side tap",
+        "value": "No"
+      },
+      {
+        "label": "Recommended location",
+        "value": "Indoor or sheltered commercial locations"
+      },
+      {
+        "label": "Water connection",
+        "value": "Mains-connected"
+      }
+    ]
+  },
+  "commercial-water-bubbler-filtered-stainless-steel-watermark-certified-square-des": {
+    "fullSpecs": [
+      {
+        "label": "Brand name",
+        "value": "Enviro Aqua"
+      },
+      {
+        "label": "Manufacturer model ID",
+        "value": "YL-600C"
+      },
+      {
+        "label": "Product type",
+        "value": "Chilled and filtered commercial water bubbler / drinking fountain with side tap"
+      },
+      {
+        "label": "Cooling capacity",
+        "value": "20 L/hr"
+      },
+      {
+        "label": "Refrigerant",
+        "value": "R290"
+      },
+      {
+        "label": "Power",
+        "value": "200W"
+      },
+      {
+        "label": "Voltage",
+        "value": "220V-240V/50Hz"
+      },
+      {
+        "label": "Chilled water temperature",
+        "value": "Approximately 8 to 12 °C"
+      },
+      {
+        "label": "Filtration",
+        "value": "Sediment + activated carbon"
+      },
+      {
+        "label": "Cabinet material",
+        "value": "SUS304 stainless steel"
+      },
+      {
+        "label": "Total height",
+        "value": "124.5 cm"
+      },
+      {
+        "label": "Unit height",
+        "value": "99 cm"
+      },
+      {
+        "label": "Width",
+        "value": "30 cm"
+      },
+      {
+        "label": "Depth",
+        "value": "30 cm"
+      },
+      {
+        "label": "Bubbler height",
+        "value": "8.5 cm"
+      },
+      {
+        "label": "Tap height above unit",
+        "value": "25.5 cm"
+      },
+      {
+        "label": "Bottle / glass fill side tap",
+        "value": "Yes"
+      },
+      {
+        "label": "Recommended location",
+        "value": "Indoor or sheltered commercial locations"
+      },
+      {
+        "label": "Water connection",
+        "value": "Mains-connected"
+      }
+    ]
+  },
+  "stainless-steel-under-counter-drinking-water-chiller-plus-stainless-steel-tap": {
+    "description": "An under-counter water chiller that delivers **5 L/hr of chilled drinking water** at 8°C through a dedicated stainless steel tap - installed under the kitchen sink, out of sight, with the tap mounted alongside the existing kitchen mixer or in its own bench hole. The bench stays clear and chilled water is available from the dedicated tap.\n\n## How It Works\n\nA hermetically sealed 140 W compressor circulates R134a refrigerant through an external copper coil evaporator wrapped around a 2.2 L stainless steel cold tank. The tank holds chilled water at a factory-preset thermostat (adjustable); when you draw water from the tap, fresh feed water enters the tank to be chilled on the next cycle. There's no boiler, no instant-cooling element, no proprietary cartridge - just continuous low-power cooling of a small holding tank.\n\nThe **2.2 L cold tank capacity** is right-sized for a household drinking-water tap: it holds roughly six glasses of chilled water on demand and recovers between draws while the rest of the kitchen carries on.\n\n## Build\n\n- **Cabinet:** all SUS304 stainless steel casing - UV-stable, salt-air resistant, won't rust at the welds\n- **Cold tank:** 2.2 L capacity in stainless steel\n- **Heat exchanger:** external copper coil evaporator insulated with expanded polystyrene\n- **Refrigerant:** R134a (55 g charge), hermetically sealed compressor with automatic overload protector\n- **Condenser:** wire-tube design with motor-fan cooling - runs quiet enough to install in an occupied kitchen cabinet\n- **Refrigerant control:** accurately calibrated capillary tube - no electronic expansion valve to fail\n- **Connections:** quick-type 1/4\" tubing fittings for inlet and outlet - matches standard under-sink RO and bench-top filter tubing\n- **Dimensions:** 41 cm (W) × 21 cm (D) × 29 cm (H)\n- **Weight:** 12 kg\n\n## What It Pairs With\n\nThe chiller sits naturally downstream of any filtration system - drop in a [under-sink RO system](/under-sink-water-filter-5-stage-reverse-osmosis-system/) feeding chilled, filtered drinking water at a dedicated tap. The 1/4\" fittings are the same format as the Enviro Aqua under-sink and bench-top filter range, so connection is direct without adaptors.\n\n## Service\n\n1 year manufacturer warranty. R134a charge is sealed at the factory; the unit has no consumable parts beyond the upstream filter cartridges if you pair it with a filtration system.",
+    "features": [
+      "5 L/hr chilled water at 8°C from a 2.2 L SUS304 cold tank",
+      "Hermetically sealed 140 W compressor with automatic overload protection",
+      "All SUS304 stainless steel cabinet - corrosion-proof and UV-stable",
+      "1/4\" quick-type tubing fittings - pairs with under-sink RO and bench-top filters",
+      "External copper coil evaporator, insulated with expanded polystyrene",
+      "Compact 41 × 21 × 29 cm footprint - fits under any kitchen sink",
+      "Includes dedicated stainless steel dispensing tap"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Model",
+        "value": "Under-sink water chiller"
+      },
+      {
+        "label": "Water options",
+        "value": "Cold"
+      },
+      {
+        "label": "Cold tank volume",
+        "value": "2.2 L"
+      },
+      {
+        "label": "Cold water capacity",
+        "value": "5 L/hr"
+      },
+      {
+        "label": "Water temperature",
+        "value": "8°C (46°F)"
+      },
+      {
+        "label": "Power consumption",
+        "value": "140 W"
+      },
+      {
+        "label": "Refrigerant",
+        "value": "R134a, 55 g charge"
+      },
+      {
+        "label": "Compressor",
+        "value": "Hermetically sealed with automatic overload protector"
+      },
+      {
+        "label": "Evaporator",
+        "value": "External copper coil"
+      },
+      {
+        "label": "Insulation",
+        "value": "Expanded polystyrene"
+      },
+      {
+        "label": "Condenser",
+        "value": "Wire-tube with motor-fan cooling"
+      },
+      {
+        "label": "Refrigerant control",
+        "value": "Accurately calibrated capillary tube"
+      },
+      {
+        "label": "Thermostat",
+        "value": "Adjustable, factory preset"
+      },
+      {
+        "label": "Cabinet",
+        "value": "All SUS304 stainless steel"
+      },
+      {
+        "label": "Fittings",
+        "value": "Quick-type 1/4\" tubing inlet and outlet"
+      },
+      {
+        "label": "Dimensions (W × D × H)",
+        "value": "41 × 21 × 29 cm (16\" × 8\" × 11\")"
+      },
+      {
+        "label": "Weight",
+        "value": "12 kg"
+      },
+      {
+        "label": "Warranty",
+        "value": "1 year manufacturer"
+      }
+    ]
+  },
+  "complete-bathroom-package-1b-matte-black-watermark-certified-wels-rated": {
+    "description": "A complete bathroom package in matte black - a professionally curated set of essentials designed to take a bathroom from bare walls to fully fitted in one purchase. The foundation tier - every fundamental bathroom fixture you need to complete a build, in one curated package.\n\n## Why a Curated Package\n\nA coordinated package helps simplify finish matching, purchasing and delivery:\n\n- **Consistent matte black finish** across every fixture - no colour-matching headaches\n- **Single-purchase pricing** at $999.99 delivers meaningful savings over piece-by-piece retail\n- **Single delivery, single receipt** - simplifies project tracking and warranty management\n\n## Package Inclusions\n\n- Basin Tap - sleek single-lever mixer, supplier-listed model (confirm current registration and supplied variant)\n- Shower Set - full-coverage rainfall head and hand shower, supplier-listed shower model (confirm exact configuration)\n- Rimless Toilet Suite - hygienic back-to-wall toilet with soft-close seat, supplier-listed model (confirm current registration and supplied variant)\n- Clothes Hook - minimalist wall-mount hook\n- Bath Towel Rail - extended size for full-sized towels\n- Hand Towel Rail - compact, sturdy\n- Basin Drain Plug - corrosion-resistant\n- Floor Drain Plug - flush-fitting, high flow rate\n- Toilet Roll Holder - precision-fit with anti-slip hook\n- Toilet Brush Holder - wall-mounted\n\n## Toilet Specifications\n\nThe rimless toilet suite included in this package is configured for either wall or floor exit plumbing:\n\n- **P-trap:** 180 mm centre height (wall exit)\n- **S-trap:** 100 / 250 mm centre offset (floor exit)\n- **Seat:** soft-close\n- **Flushing system:** rimless wash-down\n\nConfirm your existing waste outlet position before installation.\n\n## Where This Package Fits\n\n- **Package 1 (this product):** the essential foundation - tap, shower, toilet, drains, rails, hooks\n- **[Package 2](/complete-bathroom-package-2b-matte-black-watermark-certified-wels-rated/):** Package 1 plus LED mirror and wall-hung cabinet\n- **[Package 3](/complete-bathroom-package-3b-matte-black-watermark-certified-wels-rated/):** Package 2 with 600mm cabinet - compact bathrooms\n- **[Package 4](/complete-bathroom-package-4b-matte-black-watermark-certified-wels-rated/):** top tier with 1,200mm free-standing cabinet",
+    "shortDescription": "Complete bathroom package in matte black - essential tier. Basin tap, shower set, and rimless toilet suite, plus accessories.",
+    "features": [
+      "Essential tier - $999.99 bundle pricing",
+      "Consistent finish across every fixture in the package",
+      "Soft-close toilet seat included",
+      "Bath/hand towel rails, clothes hook, drain plugs, and toilet accessories included"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Package",
+        "value": "Complete Bathroom Package 1B"
+      },
+      {
+        "label": "Colour",
+        "value": "Matte Black"
+      },
+      {
+        "label": "Bundle price",
+        "value": "$999.99"
+      },
+      {
+        "label": "Tier",
+        "value": "Essential"
+      },
+      {
+        "label": "Basin tap - flow rate",
+        "value": "7.5 L/min"
+      },
+      {
+        "label": "Overhead shower - flow rate",
+        "value": "9 L/min"
+      },
+      {
+        "label": "Toilet - flush volume",
+        "value": "4.5 L full / 3 L half (dual flush)"
+      },
+      {
+        "label": "Toilet - flushing system",
+        "value": "Rimless"
+      },
+      {
+        "label": "Toilet - P-trap",
+        "value": "180 mm centre height (wall exit)"
+      },
+      {
+        "label": "Toilet - S-trap",
+        "value": "100 / 250 mm centre offset (floor exit)"
+      },
+      {
+        "label": "Toilet seat",
+        "value": "Soft-close"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Tier",
+        "value": "Essential"
+      },
+      {
+        "label": "Finish",
+        "value": "Matte Black"
+      }
+    ],
+    "seo": {
+      "title": "Complete Bathroom Package 1B - Matte Black",
+      "description": "Complete bathroom package in matte black, essential tier. Tap, shower, toilet."
+    }
+  },
+  "complete-bathroom-package-1c-polished-chrome-watermark-certified-wels-rated": {
+    "description": "A complete bathroom package in polished chrome - a professionally curated set of essentials designed to take a bathroom from bare walls to fully fitted in one purchase. The foundation tier - every fundamental bathroom fixture you need to complete a build, in one curated package.\n\n## Why a Curated Package\n\nA coordinated package helps simplify finish matching, purchasing and delivery:\n\n- **Consistent polished chrome finish** across every fixture - no colour-matching headaches\n- **Single-purchase pricing** at $999.99 delivers meaningful savings over piece-by-piece retail\n- **Single delivery, single receipt** - simplifies project tracking and warranty management\n\n## Package Inclusions\n\n- Basin Tap - sleek single-lever mixer, supplier-listed model (confirm current registration and supplied variant)\n- Shower Set - full-coverage rainfall head and hand shower, supplier-listed shower model (confirm exact configuration)\n- Rimless Toilet Suite - hygienic back-to-wall toilet with soft-close seat, supplier-listed model (confirm current registration and supplied variant)\n- Clothes Hook - minimalist wall-mount hook\n- Bath Towel Rail - extended size for full-sized towels\n- Hand Towel Rail - compact, sturdy\n- Basin Drain Plug - corrosion-resistant\n- Floor Drain Plug - flush-fitting, high flow rate\n- Toilet Roll Holder - precision-fit with anti-slip hook\n- Toilet Brush Holder - wall-mounted\n\n## Toilet Specifications\n\nThe rimless toilet suite included in this package is configured for either wall or floor exit plumbing:\n\n- **P-trap:** 180 mm centre height (wall exit)\n- **S-trap:** 100 / 250 mm centre offset (floor exit)\n- **Seat:** soft-close\n- **Flushing system:** rimless wash-down\n\nConfirm your existing waste outlet position before installation.\n\n## Where This Package Fits\n\n- **Package 1 (this product):** the essential foundation - tap, shower, toilet, drains, rails, hooks\n- **[Package 2](/complete-bathroom-package-2c-polished-chrome-watermark-certified-wels-rated/):** Package 1 plus LED mirror and wall-hung cabinet\n- **[Package 3](/complete-bathroom-package-3c-polished-chrome-watermark-certified-wels-rated/):** Package 2 with 600mm cabinet - compact bathrooms\n- **[Package 4](/complete-bathroom-package-4c-polished-chrome-watermark-certified-wels-rated/):** top tier with 1,200mm free-standing cabinet",
+    "shortDescription": "Complete bathroom package in polished chrome - essential tier. Basin tap, shower set, and rimless toilet suite, plus accessories.",
+    "features": [
+      "Essential tier - $999.99 bundle pricing",
+      "Consistent finish across every fixture in the package",
+      "Soft-close toilet seat included",
+      "Bath/hand towel rails, clothes hook, drain plugs, and toilet accessories included"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Package",
+        "value": "Complete Bathroom Package 1C"
+      },
+      {
+        "label": "Colour",
+        "value": "Polished Chrome"
+      },
+      {
+        "label": "Bundle price",
+        "value": "$999.99"
+      },
+      {
+        "label": "Tier",
+        "value": "Essential"
+      },
+      {
+        "label": "Basin tap - flow rate",
+        "value": "7.5 L/min"
+      },
+      {
+        "label": "Overhead shower - flow rate",
+        "value": "9 L/min"
+      },
+      {
+        "label": "Toilet - flush volume",
+        "value": "4.5 L full / 3 L half (dual flush)"
+      },
+      {
+        "label": "Toilet - flushing system",
+        "value": "Rimless"
+      },
+      {
+        "label": "Toilet - P-trap",
+        "value": "180 mm centre height (wall exit)"
+      },
+      {
+        "label": "Toilet - S-trap",
+        "value": "100 / 250 mm centre offset (floor exit)"
+      },
+      {
+        "label": "Toilet seat",
+        "value": "Soft-close"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Tier",
+        "value": "Essential"
+      },
+      {
+        "label": "Finish",
+        "value": "Polished Chrome"
+      }
+    ],
+    "seo": {
+      "title": "Complete Bathroom Package 1C - Polished Chrome",
+      "description": "Complete bathroom package in polished chrome, essential tier. Tap, shower, toilet."
+    }
+  },
+  "complete-bathroom-package-1g-brushed-gold-watermark-certified-wels-rated": {
+    "description": "A complete bathroom package in brushed gold - a professionally curated set of essentials designed to take a bathroom from bare walls to fully fitted in one purchase. The foundation tier - every fundamental bathroom fixture you need to complete a build, in one curated package.\n\n## Why a Curated Package\n\nA coordinated package helps simplify finish matching, purchasing and delivery:\n\n- **Consistent brushed gold finish** across every fixture - no colour-matching headaches\n- **Single-purchase pricing** at $1,199.99 delivers meaningful savings over piece-by-piece retail\n- **Single delivery, single receipt** - simplifies project tracking and warranty management\n\n## Package Inclusions\n\n- Basin Tap - sleek single-lever mixer, supplier-listed model (confirm current registration and supplied variant)\n- Shower Set - full-coverage rainfall head and hand shower, supplier-listed shower model (confirm exact configuration)\n- Rimless Toilet Suite - hygienic back-to-wall toilet with soft-close seat, supplier-listed model (confirm current registration and supplied variant)\n- Clothes Hook - minimalist wall-mount hook\n- Bath Towel Rail - extended size for full-sized towels\n- Hand Towel Rail - compact, sturdy\n- Basin Drain Plug - corrosion-resistant\n- Floor Drain Plug - flush-fitting, high flow rate\n- Toilet Roll Holder - precision-fit with anti-slip hook\n- Toilet Brush Holder - wall-mounted\n\n## Toilet Specifications\n\nThe rimless toilet suite included in this package is configured for either wall or floor exit plumbing:\n\n- **P-trap:** 180 mm centre height (wall exit)\n- **S-trap:** 100 / 250 mm centre offset (floor exit)\n- **Seat:** soft-close\n- **Flushing system:** rimless wash-down\n\nConfirm your existing waste outlet position before installation.\n\n## Where This Package Fits\n\n- **Package 1 (this product):** the essential foundation - tap, shower, toilet, drains, rails, hooks\n- **[Package 2](/complete-bathroom-package-2g-brushed-gold-watermark-certified-wels-rated/):** Package 1 plus LED mirror and wall-hung cabinet\n- **[Package 3](/complete-bathroom-package-3g-brushed-gold-watermark-certified-wels-rated/):** Package 2 with 600mm cabinet - compact bathrooms\n- **[Package 4](/complete-bathroom-package-4g-brushed-gold-watermark-certified-wels-rated/):** top tier with 1,200mm free-standing cabinet",
+    "shortDescription": "Complete bathroom package in brushed gold - essential tier. Basin tap, shower set, and rimless toilet suite, plus accessories.",
+    "features": [
+      "Essential tier - $1,199.99 bundle pricing",
+      "Consistent finish across every fixture in the package",
+      "Soft-close toilet seat included",
+      "Bath/hand towel rails, clothes hook, drain plugs, and toilet accessories included"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Package",
+        "value": "Complete Bathroom Package 1G"
+      },
+      {
+        "label": "Colour",
+        "value": "Brushed Gold"
+      },
+      {
+        "label": "Bundle price",
+        "value": "$1,199.99"
+      },
+      {
+        "label": "Tier",
+        "value": "Essential"
+      },
+      {
+        "label": "Basin tap - flow rate",
+        "value": "7.5 L/min"
+      },
+      {
+        "label": "Overhead shower - flow rate",
+        "value": "9 L/min"
+      },
+      {
+        "label": "Toilet - flush volume",
+        "value": "4.5 L full / 3 L half (dual flush)"
+      },
+      {
+        "label": "Toilet - flushing system",
+        "value": "Rimless"
+      },
+      {
+        "label": "Toilet - P-trap",
+        "value": "180 mm centre height (wall exit)"
+      },
+      {
+        "label": "Toilet - S-trap",
+        "value": "100 / 250 mm centre offset (floor exit)"
+      },
+      {
+        "label": "Toilet seat",
+        "value": "Soft-close"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Tier",
+        "value": "Essential"
+      },
+      {
+        "label": "Finish",
+        "value": "Brushed Gold"
+      }
+    ],
+    "seo": {
+      "title": "Complete Bathroom Package 1G - Brushed Gold",
+      "description": "Complete bathroom package in brushed gold, essential tier. Tap, shower, toilet."
+    }
+  },
+  "complete-bathroom-package-2b-matte-black-watermark-certified-wels-rated": {
+    "description": "A complete bathroom package in matte black - a professionally curated set of essentials designed to take a bathroom from bare walls to fully fitted in one purchase. The foundation package plus an led smart mirror and a wall-hung pvc vanity cabinet - the complete bathroom in one purchase.\n\n## Why a Curated Package\n\nA coordinated package helps simplify finish matching, purchasing and delivery:\n\n- **Consistent matte black finish** across every fixture - no colour-matching headaches\n- **Single-purchase pricing** at $1,599.99 delivers meaningful savings over piece-by-piece retail\n- **Single delivery, single receipt** - simplifies project tracking and warranty management\n\n## Package Inclusions\n\n- Basin Tap - sleek single-lever mixer, supplier-listed model (confirm current registration and supplied variant)\n- Shower Set - full-coverage rainfall head and hand shower, supplier-listed shower model (confirm exact configuration)\n- Rimless Toilet Suite - hygienic back-to-wall toilet with soft-close seat, supplier-listed model (confirm current registration and supplied variant)\n- Clothes Hook - minimalist wall-mount hook\n- Bath Towel Rail - extended size for full-sized towels\n- Hand Towel Rail - compact, sturdy\n- Basin Drain Plug - corrosion-resistant\n- Floor Drain Plug - flush-fitting, high flow rate\n- Toilet Roll Holder - precision-fit with anti-slip hook\n- Toilet Brush Holder - wall-mounted\n- LED Smart Mirror - three colour temperature settings\n- Wall Hung Cabinet - PVC, soft-close drawers\n\n## Toilet Specifications\n\nThe rimless toilet suite included in this package is configured for either wall or floor exit plumbing:\n\n- **P-trap:** 180 mm centre height (wall exit)\n- **S-trap:** 100 / 250 mm centre offset (floor exit)\n- **Seat:** soft-close\n- **Flushing system:** rimless wash-down\n\nConfirm your existing waste outlet position before installation.\n\n## Where This Package Fits\n\n- **[Package 1](/complete-bathroom-package-1b-matte-black-watermark-certified-wels-rated/):** essentials only - no mirror or cabinet\n- **Package 2 (this product):** essentials + LED mirror + wall-hung cabinet\n- **[Package 3](/complete-bathroom-package-3b-matte-black-watermark-certified-wels-rated/):** Package 2 with 600mm cabinet specifically\n- **[Package 4](/complete-bathroom-package-4b-matte-black-watermark-certified-wels-rated/):** top tier with 1,200mm free-standing cabinet",
+    "shortDescription": "Complete bathroom package in matte black - with led mirror & cabinet tier. Basin tap, shower set, and rimless toilet suite, plus accessories.",
+    "features": [
+      "With LED Mirror & Cabinet tier - $1,599.99 bundle pricing",
+      "Consistent finish across every fixture in the package",
+      "Soft-close toilet seat included",
+      "Bath/hand towel rails, clothes hook, drain plugs, and toilet accessories included"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Package",
+        "value": "Complete Bathroom Package 2B"
+      },
+      {
+        "label": "Colour",
+        "value": "Matte Black"
+      },
+      {
+        "label": "Bundle price",
+        "value": "$1,599.99"
+      },
+      {
+        "label": "Tier",
+        "value": "With LED Mirror & Cabinet"
+      },
+      {
+        "label": "Basin tap - flow rate",
+        "value": "7.5 L/min"
+      },
+      {
+        "label": "Overhead shower - flow rate",
+        "value": "9 L/min"
+      },
+      {
+        "label": "Toilet - flush volume",
+        "value": "4.5 L full / 3 L half (dual flush)"
+      },
+      {
+        "label": "Toilet - flushing system",
+        "value": "Rimless"
+      },
+      {
+        "label": "Toilet - P-trap",
+        "value": "180 mm centre height (wall exit)"
+      },
+      {
+        "label": "Toilet - S-trap",
+        "value": "100 / 250 mm centre offset (floor exit)"
+      },
+      {
+        "label": "Toilet seat",
+        "value": "Soft-close"
+      },
+      {
+        "label": "Included extras",
+        "value": "LED smart mirror (three colour temperature settings) and wall-hung PVC cabinet with soft-close drawers"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Tier",
+        "value": "With LED Mirror & Cabinet"
+      },
+      {
+        "label": "Finish",
+        "value": "Matte Black"
+      }
+    ],
+    "seo": {
+      "title": "Complete Bathroom Package 2B - Matte Black",
+      "description": "Complete bathroom package in matte black, with led mirror & cabinet tier. Tap, shower, toilet."
+    }
+  },
+  "complete-bathroom-package-2c-polished-chrome-watermark-certified-wels-rated": {
+    "description": "A complete bathroom package in polished chrome - a professionally curated set of essentials designed to take a bathroom from bare walls to fully fitted in one purchase. The foundation package plus an led smart mirror and a wall-hung pvc vanity cabinet - the complete bathroom in one purchase.\n\n## Why a Curated Package\n\nA coordinated package helps simplify finish matching, purchasing and delivery:\n\n- **Consistent polished chrome finish** across every fixture - no colour-matching headaches\n- **Single-purchase pricing** at $1,599.99 delivers meaningful savings over piece-by-piece retail\n- **Single delivery, single receipt** - simplifies project tracking and warranty management\n\n## Package Inclusions\n\n- Basin Tap - sleek single-lever mixer, supplier-listed model (confirm current registration and supplied variant)\n- Shower Set - full-coverage rainfall head and hand shower, supplier-listed shower model (confirm exact configuration)\n- Rimless Toilet Suite - hygienic back-to-wall toilet with soft-close seat, supplier-listed model (confirm current registration and supplied variant)\n- Clothes Hook - minimalist wall-mount hook\n- Bath Towel Rail - extended size for full-sized towels\n- Hand Towel Rail - compact, sturdy\n- Basin Drain Plug - corrosion-resistant\n- Floor Drain Plug - flush-fitting, high flow rate\n- Toilet Roll Holder - precision-fit with anti-slip hook\n- Toilet Brush Holder - wall-mounted\n- LED Smart Mirror - three colour temperature settings\n- Wall Hung Cabinet - PVC, soft-close drawers\n\n## Toilet Specifications\n\nThe rimless toilet suite included in this package is configured for either wall or floor exit plumbing:\n\n- **P-trap:** 180 mm centre height (wall exit)\n- **S-trap:** 100 / 250 mm centre offset (floor exit)\n- **Seat:** soft-close\n- **Flushing system:** rimless wash-down\n\nConfirm your existing waste outlet position before installation.\n\n## Where This Package Fits\n\n- **[Package 1](/complete-bathroom-package-1c-polished-chrome-watermark-certified-wels-rated/):** essentials only - no mirror or cabinet\n- **Package 2 (this product):** essentials + LED mirror + wall-hung cabinet\n- **[Package 3](/complete-bathroom-package-3c-polished-chrome-watermark-certified-wels-rated/):** Package 2 with 600mm cabinet specifically\n- **[Package 4](/complete-bathroom-package-4c-polished-chrome-watermark-certified-wels-rated/):** top tier with 1,200mm free-standing cabinet",
+    "shortDescription": "Complete bathroom package in polished chrome - with led mirror & cabinet tier. Basin tap, shower set, and rimless toilet suite, plus accessories.",
+    "features": [
+      "With LED Mirror & Cabinet tier - $1,599.99 bundle pricing",
+      "Consistent finish across every fixture in the package",
+      "Soft-close toilet seat included",
+      "Bath/hand towel rails, clothes hook, drain plugs, and toilet accessories included"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Package",
+        "value": "Complete Bathroom Package 2C"
+      },
+      {
+        "label": "Colour",
+        "value": "Polished Chrome"
+      },
+      {
+        "label": "Bundle price",
+        "value": "$1,599.99"
+      },
+      {
+        "label": "Tier",
+        "value": "With LED Mirror & Cabinet"
+      },
+      {
+        "label": "Basin tap - flow rate",
+        "value": "7.5 L/min"
+      },
+      {
+        "label": "Overhead shower - flow rate",
+        "value": "9 L/min"
+      },
+      {
+        "label": "Toilet - flush volume",
+        "value": "4.5 L full / 3 L half (dual flush)"
+      },
+      {
+        "label": "Toilet - flushing system",
+        "value": "Rimless"
+      },
+      {
+        "label": "Toilet - P-trap",
+        "value": "180 mm centre height (wall exit)"
+      },
+      {
+        "label": "Toilet - S-trap",
+        "value": "100 / 250 mm centre offset (floor exit)"
+      },
+      {
+        "label": "Toilet seat",
+        "value": "Soft-close"
+      },
+      {
+        "label": "Included extras",
+        "value": "LED smart mirror (three colour temperature settings) and wall-hung PVC cabinet with soft-close drawers"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Tier",
+        "value": "With LED Mirror & Cabinet"
+      },
+      {
+        "label": "Finish",
+        "value": "Polished Chrome"
+      }
+    ],
+    "seo": {
+      "title": "Complete Bathroom Package 2C - Polished Chrome",
+      "description": "Complete bathroom package in polished chrome, with led mirror & cabinet tier. Tap, shower, toilet."
+    }
+  },
+  "complete-bathroom-package-2g-brushed-gold-watermark-certified-wels-rated": {
+    "description": "A complete bathroom package in brushed gold - a professionally curated set of essentials designed to take a bathroom from bare walls to fully fitted in one purchase. The foundation package plus an led smart mirror and a wall-hung pvc vanity cabinet - the complete bathroom in one purchase.\n\n## Why a Curated Package\n\nA coordinated package helps simplify finish matching, purchasing and delivery:\n\n- **Consistent brushed gold finish** across every fixture - no colour-matching headaches\n- **Single-purchase pricing** at $1,799.99 delivers meaningful savings over piece-by-piece retail\n- **Single delivery, single receipt** - simplifies project tracking and warranty management\n\n## Package Inclusions\n\n- Basin Tap - sleek single-lever mixer, supplier-listed model (confirm current registration and supplied variant)\n- Shower Set - full-coverage rainfall head and hand shower, supplier-listed shower model (confirm exact configuration)\n- Rimless Toilet Suite - hygienic back-to-wall toilet with soft-close seat, supplier-listed model (confirm current registration and supplied variant)\n- Clothes Hook - minimalist wall-mount hook\n- Bath Towel Rail - extended size for full-sized towels\n- Hand Towel Rail - compact, sturdy\n- Basin Drain Plug - corrosion-resistant\n- Floor Drain Plug - flush-fitting, high flow rate\n- Toilet Roll Holder - precision-fit with anti-slip hook\n- Toilet Brush Holder - wall-mounted\n- LED Smart Mirror - three colour temperature settings\n- Wall Hung Cabinet - PVC, soft-close drawers\n\n## Toilet Specifications\n\nThe rimless toilet suite included in this package is configured for either wall or floor exit plumbing:\n\n- **P-trap:** 180 mm centre height (wall exit)\n- **S-trap:** 100 / 250 mm centre offset (floor exit)\n- **Seat:** soft-close\n- **Flushing system:** rimless wash-down\n\nConfirm your existing waste outlet position before installation.\n\n## Where This Package Fits\n\n- **[Package 1](/complete-bathroom-package-1g-brushed-gold-watermark-certified-wels-rated/):** essentials only - no mirror or cabinet\n- **Package 2 (this product):** essentials + LED mirror + wall-hung cabinet\n- **[Package 3](/complete-bathroom-package-3g-brushed-gold-watermark-certified-wels-rated/):** Package 2 with 600mm cabinet specifically\n- **[Package 4](/complete-bathroom-package-4g-brushed-gold-watermark-certified-wels-rated/):** top tier with 1,200mm free-standing cabinet",
+    "shortDescription": "Complete bathroom package in brushed gold - with led mirror & cabinet tier. Basin tap, shower set, and rimless toilet suite, plus accessories.",
+    "features": [
+      "With LED Mirror & Cabinet tier - $1,799.99 bundle pricing",
+      "Consistent finish across every fixture in the package",
+      "Soft-close toilet seat included",
+      "Bath/hand towel rails, clothes hook, drain plugs, and toilet accessories included"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Package",
+        "value": "Complete Bathroom Package 2G"
+      },
+      {
+        "label": "Colour",
+        "value": "Brushed Gold"
+      },
+      {
+        "label": "Bundle price",
+        "value": "$1,799.99"
+      },
+      {
+        "label": "Tier",
+        "value": "With LED Mirror & Cabinet"
+      },
+      {
+        "label": "Basin tap - flow rate",
+        "value": "7.5 L/min"
+      },
+      {
+        "label": "Overhead shower - flow rate",
+        "value": "9 L/min"
+      },
+      {
+        "label": "Toilet - flush volume",
+        "value": "4.5 L full / 3 L half (dual flush)"
+      },
+      {
+        "label": "Toilet - flushing system",
+        "value": "Rimless"
+      },
+      {
+        "label": "Toilet - P-trap",
+        "value": "180 mm centre height (wall exit)"
+      },
+      {
+        "label": "Toilet - S-trap",
+        "value": "100 / 250 mm centre offset (floor exit)"
+      },
+      {
+        "label": "Toilet seat",
+        "value": "Soft-close"
+      },
+      {
+        "label": "Included extras",
+        "value": "LED smart mirror (three colour temperature settings) and wall-hung PVC cabinet with soft-close drawers"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Tier",
+        "value": "With LED Mirror & Cabinet"
+      },
+      {
+        "label": "Finish",
+        "value": "Brushed Gold"
+      }
+    ],
+    "seo": {
+      "title": "Complete Bathroom Package 2G - Brushed Gold",
+      "description": "Complete bathroom package in brushed gold, with led mirror & cabinet tier. Tap, shower, toilet."
+    }
+  },
+  "complete-bathroom-package-3b-matte-black-watermark-certified-wels-rated": {
+    "description": "A complete bathroom package in matte black - a professionally curated set of essentials designed to take a bathroom from bare walls to fully fitted in one purchase. The foundation package plus an led smart mirror and a 600mm wall-hung pvc vanity cabinet - sized for compact bathrooms.\n\n## Why a Curated Package\n\nA coordinated package helps simplify finish matching, purchasing and delivery:\n\n- **Consistent matte black finish** across every fixture - no colour-matching headaches\n- **Single-purchase pricing** at $1,699.99 delivers meaningful savings over piece-by-piece retail\n- **Single delivery, single receipt** - simplifies project tracking and warranty management\n\n## Package Inclusions\n\n- Basin Tap - sleek single-lever mixer, supplier-listed model (confirm current registration and supplied variant)\n- Shower Set - full-coverage rainfall head and hand shower, supplier-listed shower model (confirm exact configuration)\n- Rimless Toilet Suite - hygienic back-to-wall toilet with soft-close seat, supplier-listed model (confirm current registration and supplied variant)\n- Clothes Hook - minimalist wall-mount hook\n- Bath Towel Rail - extended size for full-sized towels\n- Hand Towel Rail - compact, sturdy\n- Basin Drain Plug - corrosion-resistant\n- Floor Drain Plug - flush-fitting, high flow rate\n- Toilet Roll Holder - precision-fit with anti-slip hook\n- Toilet Brush Holder - wall-mounted\n- LED Smart Mirror - three colour temperature settings\n- Wall Hung Cabinet - PVC, 600 mm wide, soft-close drawers\n\n## Toilet Specifications\n\nThe rimless toilet suite included in this package is configured for either wall or floor exit plumbing:\n\n- **P-trap:** 180 mm centre height (wall exit)\n- **S-trap:** 100 / 250 mm centre offset (floor exit)\n- **Seat:** soft-close\n- **Flushing system:** rimless wash-down\n\nConfirm your existing waste outlet position before installation.\n\n## Where This Package Fits\n\n- **[Package 1](/complete-bathroom-package-1b-matte-black-watermark-certified-wels-rated/):** essentials only - no mirror or cabinet\n- **[Package 2](/complete-bathroom-package-2b-matte-black-watermark-certified-wels-rated/):** essentials + LED mirror + standard cabinet\n- **Package 3 (this product):** essentials + LED mirror + 600mm wall-hung cabinet - compact bathrooms\n- **[Package 4](/complete-bathroom-package-4b-matte-black-watermark-certified-wels-rated/):** top tier with 1,200mm free-standing cabinet",
+    "shortDescription": "Complete bathroom package in matte black - with led mirror & 600mm cabinet tier. Basin tap, shower set, and rimless toilet suite, plus accessories.",
+    "features": [
+      "With LED Mirror & 600mm Cabinet tier - $1,699.99 bundle pricing",
+      "Consistent finish across every fixture in the package",
+      "Soft-close toilet seat included",
+      "Bath/hand towel rails, clothes hook, drain plugs, and toilet accessories included"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Package",
+        "value": "Complete Bathroom Package 3B"
+      },
+      {
+        "label": "Colour",
+        "value": "Matte Black"
+      },
+      {
+        "label": "Bundle price",
+        "value": "$1,699.99"
+      },
+      {
+        "label": "Tier",
+        "value": "With LED Mirror & 600mm Cabinet"
+      },
+      {
+        "label": "Basin tap - flow rate",
+        "value": "7.5 L/min"
+      },
+      {
+        "label": "Overhead shower - flow rate",
+        "value": "9 L/min"
+      },
+      {
+        "label": "Toilet - flush volume",
+        "value": "4.5 L full / 3 L half (dual flush)"
+      },
+      {
+        "label": "Toilet - flushing system",
+        "value": "Rimless"
+      },
+      {
+        "label": "Toilet - P-trap",
+        "value": "180 mm centre height (wall exit)"
+      },
+      {
+        "label": "Toilet - S-trap",
+        "value": "100 / 250 mm centre offset (floor exit)"
+      },
+      {
+        "label": "Toilet seat",
+        "value": "Soft-close"
+      },
+      {
+        "label": "Included extras",
+        "value": "LED smart mirror (three colour temperature settings) and 600 mm wall-hung PVC cabinet with soft-close drawers"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Tier",
+        "value": "With LED Mirror & 600mm Cabinet"
+      },
+      {
+        "label": "Finish",
+        "value": "Matte Black"
+      }
+    ],
+    "seo": {
+      "title": "Complete Bathroom Package 3B - Matte Black",
+      "description": "Complete bathroom package in matte black, with led mirror & 600mm cabinet tier. Tap, shower, toilet."
+    }
+  },
+  "complete-bathroom-package-3c-polished-chrome-watermark-certified-wels-rated": {
+    "description": "A complete bathroom package in polished chrome - a professionally curated set of essentials designed to take a bathroom from bare walls to fully fitted in one purchase. The foundation package plus an led smart mirror and a 600mm wall-hung pvc vanity cabinet - sized for compact bathrooms.\n\n## Why a Curated Package\n\nA coordinated package helps simplify finish matching, purchasing and delivery:\n\n- **Consistent polished chrome finish** across every fixture - no colour-matching headaches\n- **Single-purchase pricing** at $1,699.99 delivers meaningful savings over piece-by-piece retail\n- **Single delivery, single receipt** - simplifies project tracking and warranty management\n\n## Package Inclusions\n\n- Basin Tap - sleek single-lever mixer, supplier-listed model (confirm current registration and supplied variant)\n- Shower Set - full-coverage rainfall head and hand shower, supplier-listed shower model (confirm exact configuration)\n- Rimless Toilet Suite - hygienic back-to-wall toilet with soft-close seat, supplier-listed model (confirm current registration and supplied variant)\n- Clothes Hook - minimalist wall-mount hook\n- Bath Towel Rail - extended size for full-sized towels\n- Hand Towel Rail - compact, sturdy\n- Basin Drain Plug - corrosion-resistant\n- Floor Drain Plug - flush-fitting, high flow rate\n- Toilet Roll Holder - precision-fit with anti-slip hook\n- Toilet Brush Holder - wall-mounted\n- LED Smart Mirror - three colour temperature settings\n- Wall Hung Cabinet - PVC, 600 mm wide, soft-close drawers\n\n## Toilet Specifications\n\nThe rimless toilet suite included in this package is configured for either wall or floor exit plumbing:\n\n- **P-trap:** 180 mm centre height (wall exit)\n- **S-trap:** 100 / 250 mm centre offset (floor exit)\n- **Seat:** soft-close\n- **Flushing system:** rimless wash-down\n\nConfirm your existing waste outlet position before installation.\n\n## Where This Package Fits\n\n- **[Package 1](/complete-bathroom-package-1c-polished-chrome-watermark-certified-wels-rated/):** essentials only - no mirror or cabinet\n- **[Package 2](/complete-bathroom-package-2c-polished-chrome-watermark-certified-wels-rated/):** essentials + LED mirror + standard cabinet\n- **Package 3 (this product):** essentials + LED mirror + 600mm wall-hung cabinet - compact bathrooms\n- **[Package 4](/complete-bathroom-package-4c-polished-chrome-watermark-certified-wels-rated/):** top tier with 1,200mm free-standing cabinet",
+    "shortDescription": "Complete bathroom package in polished chrome - with led mirror & 600mm cabinet tier. Basin tap, shower set, and rimless toilet suite, plus accessories.",
+    "features": [
+      "With LED Mirror & 600mm Cabinet tier - $1,699.99 bundle pricing",
+      "Consistent finish across every fixture in the package",
+      "Soft-close toilet seat included",
+      "Bath/hand towel rails, clothes hook, drain plugs, and toilet accessories included"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Package",
+        "value": "Complete Bathroom Package 3C"
+      },
+      {
+        "label": "Colour",
+        "value": "Polished Chrome"
+      },
+      {
+        "label": "Bundle price",
+        "value": "$1,699.99"
+      },
+      {
+        "label": "Tier",
+        "value": "With LED Mirror & 600mm Cabinet"
+      },
+      {
+        "label": "Basin tap - flow rate",
+        "value": "7.5 L/min"
+      },
+      {
+        "label": "Overhead shower - flow rate",
+        "value": "9 L/min"
+      },
+      {
+        "label": "Toilet - flush volume",
+        "value": "4.5 L full / 3 L half (dual flush)"
+      },
+      {
+        "label": "Toilet - flushing system",
+        "value": "Rimless"
+      },
+      {
+        "label": "Toilet - P-trap",
+        "value": "180 mm centre height (wall exit)"
+      },
+      {
+        "label": "Toilet - S-trap",
+        "value": "100 / 250 mm centre offset (floor exit)"
+      },
+      {
+        "label": "Toilet seat",
+        "value": "Soft-close"
+      },
+      {
+        "label": "Included extras",
+        "value": "LED smart mirror (three colour temperature settings) and 600 mm wall-hung PVC cabinet with soft-close drawers"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Tier",
+        "value": "With LED Mirror & 600mm Cabinet"
+      },
+      {
+        "label": "Finish",
+        "value": "Polished Chrome"
+      }
+    ],
+    "seo": {
+      "title": "Complete Bathroom Package 3C - Polished Chrome",
+      "description": "Complete bathroom package in polished chrome, with led mirror & 600mm cabinet tier. Tap, shower, toilet."
+    }
+  },
+  "complete-bathroom-package-3g-brushed-gold-watermark-certified-wels-rated": {
+    "description": "A complete bathroom package in brushed gold - a professionally curated set of essentials designed to take a bathroom from bare walls to fully fitted in one purchase. The foundation package plus an led smart mirror and a 600mm wall-hung pvc vanity cabinet - sized for compact bathrooms.\n\n## Why a Curated Package\n\nA coordinated package helps simplify finish matching, purchasing and delivery:\n\n- **Consistent brushed gold finish** across every fixture - no colour-matching headaches\n- **Single-purchase pricing** at $1,899.99 delivers meaningful savings over piece-by-piece retail\n- **Single delivery, single receipt** - simplifies project tracking and warranty management\n\n## Package Inclusions\n\n- Basin Tap - sleek single-lever mixer, supplier-listed model (confirm current registration and supplied variant)\n- Shower Set - full-coverage rainfall head and hand shower, supplier-listed shower model (confirm exact configuration)\n- Rimless Toilet Suite - hygienic back-to-wall toilet with soft-close seat, supplier-listed model (confirm current registration and supplied variant)\n- Clothes Hook - minimalist wall-mount hook\n- Bath Towel Rail - extended size for full-sized towels\n- Hand Towel Rail - compact, sturdy\n- Basin Drain Plug - corrosion-resistant\n- Floor Drain Plug - flush-fitting, high flow rate\n- Toilet Roll Holder - precision-fit with anti-slip hook\n- Toilet Brush Holder - wall-mounted\n- LED Smart Mirror - three colour temperature settings\n- Wall Hung Cabinet - PVC, 600 mm wide, soft-close drawers\n\n## Toilet Specifications\n\nThe rimless toilet suite included in this package is configured for either wall or floor exit plumbing:\n\n- **P-trap:** 180 mm centre height (wall exit)\n- **S-trap:** 100 / 250 mm centre offset (floor exit)\n- **Seat:** soft-close\n- **Flushing system:** rimless wash-down\n\nConfirm your existing waste outlet position before installation.\n\n## Where This Package Fits\n\n- **[Package 1](/complete-bathroom-package-1g-brushed-gold-watermark-certified-wels-rated/):** essentials only - no mirror or cabinet\n- **[Package 2](/complete-bathroom-package-2g-brushed-gold-watermark-certified-wels-rated/):** essentials + LED mirror + standard cabinet\n- **Package 3 (this product):** essentials + LED mirror + 600mm wall-hung cabinet - compact bathrooms\n- **[Package 4](/complete-bathroom-package-4g-brushed-gold-watermark-certified-wels-rated/):** top tier with 1,200mm free-standing cabinet",
+    "shortDescription": "Complete bathroom package in brushed gold - with led mirror & 600mm cabinet tier. Basin tap, shower set, and rimless toilet suite, plus accessories.",
+    "features": [
+      "With LED Mirror & 600mm Cabinet tier - $1,899.99 bundle pricing",
+      "Consistent finish across every fixture in the package",
+      "Soft-close toilet seat included",
+      "Bath/hand towel rails, clothes hook, drain plugs, and toilet accessories included"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Package",
+        "value": "Complete Bathroom Package 3G"
+      },
+      {
+        "label": "Colour",
+        "value": "Brushed Gold"
+      },
+      {
+        "label": "Bundle price",
+        "value": "$1,899.99"
+      },
+      {
+        "label": "Tier",
+        "value": "With LED Mirror & 600mm Cabinet"
+      },
+      {
+        "label": "Basin tap - flow rate",
+        "value": "7.5 L/min"
+      },
+      {
+        "label": "Overhead shower - flow rate",
+        "value": "9 L/min"
+      },
+      {
+        "label": "Toilet - flush volume",
+        "value": "4.5 L full / 3 L half (dual flush)"
+      },
+      {
+        "label": "Toilet - flushing system",
+        "value": "Rimless"
+      },
+      {
+        "label": "Toilet - P-trap",
+        "value": "180 mm centre height (wall exit)"
+      },
+      {
+        "label": "Toilet - S-trap",
+        "value": "100 / 250 mm centre offset (floor exit)"
+      },
+      {
+        "label": "Toilet seat",
+        "value": "Soft-close"
+      },
+      {
+        "label": "Included extras",
+        "value": "LED smart mirror (three colour temperature settings) and 600 mm wall-hung PVC cabinet with soft-close drawers"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Tier",
+        "value": "With LED Mirror & 600mm Cabinet"
+      },
+      {
+        "label": "Finish",
+        "value": "Brushed Gold"
+      }
+    ],
+    "seo": {
+      "title": "Complete Bathroom Package 3G - Brushed Gold",
+      "description": "Complete bathroom package in brushed gold, with led mirror & 600mm cabinet tier. Tap, shower, toilet."
+    }
+  },
+  "complete-bathroom-package-4b-matte-black-watermark-certified-wels-rated": {
+    "description": "A complete bathroom package in matte black - a professionally curated set of essentials designed to take a bathroom from bare walls to fully fitted in one purchase. The top-tier package - adds an led smart mirror and a 1200mm free-standing pvc vanity cabinet for larger bathrooms.\n\n## Why a Curated Package\n\nA coordinated package helps simplify finish matching, purchasing and delivery:\n\n- **Consistent matte black finish** across every fixture - no colour-matching headaches\n- **Single-purchase pricing** at $2,099.99 delivers meaningful savings over piece-by-piece retail\n- **Single delivery, single receipt** - simplifies project tracking and warranty management\n\n## Package Inclusions\n\n- Basin Tap - sleek single-lever mixer, supplier-listed model (confirm current registration and supplied variant)\n- Shower Set - full-coverage rainfall head and hand shower, supplier-listed shower model (confirm exact configuration)\n- Rimless Toilet Suite - hygienic back-to-wall toilet with soft-close seat, supplier-listed model (confirm current registration and supplied variant)\n- Clothes Hook - minimalist wall-mount hook\n- Bath Towel Rail - extended size for full-sized towels\n- Hand Towel Rail - compact, sturdy\n- Basin Drain Plug - corrosion-resistant\n- Floor Drain Plug - flush-fitting, high flow rate\n- Toilet Roll Holder - precision-fit with anti-slip hook\n- Toilet Brush Holder - wall-mounted\n- LED Smart Mirror - three colour temperature settings\n- Free Standing Cabinet - PVC, 1,200 mm wide, soft-close drawers\n\n## Toilet Specifications\n\nThe rimless toilet suite included in this package is configured for either wall or floor exit plumbing:\n\n- **P-trap:** 180 mm centre height (wall exit)\n- **S-trap:** 100 / 250 mm centre offset (floor exit)\n- **Seat:** soft-close\n- **Flushing system:** rimless wash-down\n\nConfirm your existing waste outlet position before installation.\n\n## Where This Package Fits\n\n- **[Package 1](/complete-bathroom-package-1b-matte-black-watermark-certified-wels-rated/):** essentials only - no mirror or cabinet\n- **[Package 2](/complete-bathroom-package-2b-matte-black-watermark-certified-wels-rated/):** essentials + LED mirror + standard cabinet\n- **[Package 3](/complete-bathroom-package-3b-matte-black-watermark-certified-wels-rated/):** Package 2 with 600mm cabinet\n- **Package 4 (this product):** top tier with 1,200mm free-standing cabinet - larger bathrooms",
+    "shortDescription": "Complete bathroom package in matte black - with led mirror & 1200mm free-standing cabinet tier. Basin tap, shower set, and rimless toilet suite, plus accessories.",
+    "features": [
+      "With LED Mirror & 1200mm Free-Standing Cabinet tier - $2,099.99 bundle pricing",
+      "Consistent finish across every fixture in the package",
+      "Soft-close toilet seat included",
+      "Bath/hand towel rails, clothes hook, drain plugs, and toilet accessories included"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Package",
+        "value": "Complete Bathroom Package 4B"
+      },
+      {
+        "label": "Colour",
+        "value": "Matte Black"
+      },
+      {
+        "label": "Bundle price",
+        "value": "$2,099.99"
+      },
+      {
+        "label": "Tier",
+        "value": "With LED Mirror & 1200mm Free-Standing Cabinet"
+      },
+      {
+        "label": "Basin tap - flow rate",
+        "value": "7.5 L/min"
+      },
+      {
+        "label": "Overhead shower - flow rate",
+        "value": "9 L/min"
+      },
+      {
+        "label": "Toilet - flush volume",
+        "value": "4.5 L full / 3 L half (dual flush)"
+      },
+      {
+        "label": "Toilet - flushing system",
+        "value": "Rimless"
+      },
+      {
+        "label": "Toilet - P-trap",
+        "value": "180 mm centre height (wall exit)"
+      },
+      {
+        "label": "Toilet - S-trap",
+        "value": "100 / 250 mm centre offset (floor exit)"
+      },
+      {
+        "label": "Toilet seat",
+        "value": "Soft-close"
+      },
+      {
+        "label": "Included extras",
+        "value": "LED smart mirror (three colour temperature settings) and 1,200 mm free-standing PVC cabinet with soft-close drawers"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Tier",
+        "value": "With LED Mirror & 1200mm Free-Standing Cabinet"
+      },
+      {
+        "label": "Finish",
+        "value": "Matte Black"
+      }
+    ],
+    "seo": {
+      "title": "Complete Bathroom Package 4B - Matte Black",
+      "description": "Complete bathroom package in matte black, with led mirror & 1200mm free-standing cabinet tier. Tap, shower, toilet."
+    }
+  },
+  "complete-bathroom-package-4c-polished-chrome-watermark-certified-wels-rated": {
+    "description": "A complete bathroom package in polished chrome - a professionally curated set of essentials designed to take a bathroom from bare walls to fully fitted in one purchase. The top-tier package - adds an led smart mirror and a 1200mm free-standing pvc vanity cabinet for larger bathrooms.\n\n## Why a Curated Package\n\nA coordinated package helps simplify finish matching, purchasing and delivery:\n\n- **Consistent polished chrome finish** across every fixture - no colour-matching headaches\n- **Single-purchase pricing** at $2,099.99 delivers meaningful savings over piece-by-piece retail\n- **Single delivery, single receipt** - simplifies project tracking and warranty management\n\n## Package Inclusions\n\n- Basin Tap - sleek single-lever mixer, supplier-listed model (confirm current registration and supplied variant)\n- Shower Set - full-coverage rainfall head and hand shower, supplier-listed shower model (confirm exact configuration)\n- Rimless Toilet Suite - hygienic back-to-wall toilet with soft-close seat, supplier-listed model (confirm current registration and supplied variant)\n- Clothes Hook - minimalist wall-mount hook\n- Bath Towel Rail - extended size for full-sized towels\n- Hand Towel Rail - compact, sturdy\n- Basin Drain Plug - corrosion-resistant\n- Floor Drain Plug - flush-fitting, high flow rate\n- Toilet Roll Holder - precision-fit with anti-slip hook\n- Toilet Brush Holder - wall-mounted\n- LED Smart Mirror - three colour temperature settings\n- Free Standing Cabinet - PVC, 1,200 mm wide, soft-close drawers\n\n## Toilet Specifications\n\nThe rimless toilet suite included in this package is configured for either wall or floor exit plumbing:\n\n- **P-trap:** 180 mm centre height (wall exit)\n- **S-trap:** 100 / 250 mm centre offset (floor exit)\n- **Seat:** soft-close\n- **Flushing system:** rimless wash-down\n\nConfirm your existing waste outlet position before installation.\n\n## Where This Package Fits\n\n- **[Package 1](/complete-bathroom-package-1c-polished-chrome-watermark-certified-wels-rated/):** essentials only - no mirror or cabinet\n- **[Package 2](/complete-bathroom-package-2c-polished-chrome-watermark-certified-wels-rated/):** essentials + LED mirror + standard cabinet\n- **[Package 3](/complete-bathroom-package-3c-polished-chrome-watermark-certified-wels-rated/):** Package 2 with 600mm cabinet\n- **Package 4 (this product):** top tier with 1,200mm free-standing cabinet - larger bathrooms",
+    "shortDescription": "Complete bathroom package in polished chrome - with led mirror & 1200mm free-standing cabinet tier. Basin tap, shower set, and rimless toilet suite, plus accessories.",
+    "features": [
+      "With LED Mirror & 1200mm Free-Standing Cabinet tier - $2,099.99 bundle pricing",
+      "Consistent finish across every fixture in the package",
+      "Soft-close toilet seat included",
+      "Bath/hand towel rails, clothes hook, drain plugs, and toilet accessories included"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Package",
+        "value": "Complete Bathroom Package 4C"
+      },
+      {
+        "label": "Colour",
+        "value": "Polished Chrome"
+      },
+      {
+        "label": "Bundle price",
+        "value": "$2,099.99"
+      },
+      {
+        "label": "Tier",
+        "value": "With LED Mirror & 1200mm Free-Standing Cabinet"
+      },
+      {
+        "label": "Basin tap - flow rate",
+        "value": "7.5 L/min"
+      },
+      {
+        "label": "Overhead shower - flow rate",
+        "value": "9 L/min"
+      },
+      {
+        "label": "Toilet - flush volume",
+        "value": "4.5 L full / 3 L half (dual flush)"
+      },
+      {
+        "label": "Toilet - flushing system",
+        "value": "Rimless"
+      },
+      {
+        "label": "Toilet - P-trap",
+        "value": "180 mm centre height (wall exit)"
+      },
+      {
+        "label": "Toilet - S-trap",
+        "value": "100 / 250 mm centre offset (floor exit)"
+      },
+      {
+        "label": "Toilet seat",
+        "value": "Soft-close"
+      },
+      {
+        "label": "Included extras",
+        "value": "LED smart mirror (three colour temperature settings) and 1,200 mm free-standing PVC cabinet with soft-close drawers"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Tier",
+        "value": "With LED Mirror & 1200mm Free-Standing Cabinet"
+      },
+      {
+        "label": "Finish",
+        "value": "Polished Chrome"
+      }
+    ],
+    "seo": {
+      "title": "Complete Bathroom Package 4C - Polished Chrome",
+      "description": "Complete bathroom package in polished chrome, with led mirror & 1200mm free-standing cabinet tier. Tap, shower, toilet."
+    }
+  },
+  "complete-bathroom-package-4g-brushed-gold-watermark-certified-wels-rated": {
+    "description": "A complete bathroom package in brushed gold - a professionally curated set of essentials designed to take a bathroom from bare walls to fully fitted in one purchase. The top-tier package - adds an led smart mirror and a 1200mm free-standing pvc vanity cabinet for larger bathrooms.\n\n## Why a Curated Package\n\nA coordinated package helps simplify finish matching, purchasing and delivery:\n\n- **Consistent brushed gold finish** across every fixture - no colour-matching headaches\n- **Single-purchase pricing** at $2,299.99 delivers meaningful savings over piece-by-piece retail\n- **Single delivery, single receipt** - simplifies project tracking and warranty management\n\n## Package Inclusions\n\n- Basin Tap - sleek single-lever mixer, supplier-listed model (confirm current registration and supplied variant)\n- Shower Set - full-coverage rainfall head and hand shower, supplier-listed shower model (confirm exact configuration)\n- Rimless Toilet Suite - hygienic back-to-wall toilet with soft-close seat, supplier-listed model (confirm current registration and supplied variant)\n- Clothes Hook - minimalist wall-mount hook\n- Bath Towel Rail - extended size for full-sized towels\n- Hand Towel Rail - compact, sturdy\n- Basin Drain Plug - corrosion-resistant\n- Floor Drain Plug - flush-fitting, high flow rate\n- Toilet Roll Holder - precision-fit with anti-slip hook\n- Toilet Brush Holder - wall-mounted\n- LED Smart Mirror - three colour temperature settings\n- Free Standing Cabinet - PVC, 1,200 mm wide, soft-close drawers\n\n## Toilet Specifications\n\nThe rimless toilet suite included in this package is configured for either wall or floor exit plumbing:\n\n- **P-trap:** 180 mm centre height (wall exit)\n- **S-trap:** 100 / 250 mm centre offset (floor exit)\n- **Seat:** soft-close\n- **Flushing system:** rimless wash-down\n\nConfirm your existing waste outlet position before installation.\n\n## Where This Package Fits\n\n- **[Package 1](/complete-bathroom-package-1g-brushed-gold-watermark-certified-wels-rated/):** essentials only - no mirror or cabinet\n- **[Package 2](/complete-bathroom-package-2g-brushed-gold-watermark-certified-wels-rated/):** essentials + LED mirror + standard cabinet\n- **[Package 3](/complete-bathroom-package-3g-brushed-gold-watermark-certified-wels-rated/):** Package 2 with 600mm cabinet\n- **Package 4 (this product):** top tier with 1,200mm free-standing cabinet - larger bathrooms",
+    "shortDescription": "Complete bathroom package in brushed gold - with led mirror & 1200mm free-standing cabinet tier. Basin tap, shower set, and rimless toilet suite, plus accessories.",
+    "features": [
+      "With LED Mirror & 1200mm Free-Standing Cabinet tier - $2,299.99 bundle pricing",
+      "Consistent finish across every fixture in the package",
+      "Soft-close toilet seat included",
+      "Bath/hand towel rails, clothes hook, drain plugs, and toilet accessories included"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Package",
+        "value": "Complete Bathroom Package 4G"
+      },
+      {
+        "label": "Colour",
+        "value": "Brushed Gold"
+      },
+      {
+        "label": "Bundle price",
+        "value": "$2,299.99"
+      },
+      {
+        "label": "Tier",
+        "value": "With LED Mirror & 1200mm Free-Standing Cabinet"
+      },
+      {
+        "label": "Basin tap - flow rate",
+        "value": "7.5 L/min"
+      },
+      {
+        "label": "Overhead shower - flow rate",
+        "value": "9 L/min"
+      },
+      {
+        "label": "Toilet - flush volume",
+        "value": "4.5 L full / 3 L half (dual flush)"
+      },
+      {
+        "label": "Toilet - flushing system",
+        "value": "Rimless"
+      },
+      {
+        "label": "Toilet - P-trap",
+        "value": "180 mm centre height (wall exit)"
+      },
+      {
+        "label": "Toilet - S-trap",
+        "value": "100 / 250 mm centre offset (floor exit)"
+      },
+      {
+        "label": "Toilet seat",
+        "value": "Soft-close"
+      },
+      {
+        "label": "Included extras",
+        "value": "LED smart mirror (three colour temperature settings) and 1,200 mm free-standing PVC cabinet with soft-close drawers"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Tier",
+        "value": "With LED Mirror & 1200mm Free-Standing Cabinet"
+      },
+      {
+        "label": "Finish",
+        "value": "Brushed Gold"
+      }
+    ],
+    "seo": {
+      "title": "Complete Bathroom Package 4G - Brushed Gold",
+      "description": "Complete bathroom package in brushed gold, with led mirror & 1200mm free-standing cabinet tier. Tap, shower, toilet."
+    }
+  },
+  "12cm-bathroom-mixer-tap-in-polished-chrome": {
+    "description": "A 12 cm-tall basin mixer in polished chrome - the standard low-profile bathroom tap for residential basins, vanities, and washroom sinks. The 12 cm height is the conventional size that suits most bathroom basin installations without overpowering the basin or interfering with mirror clearance.\n\n## Build\n\n- **Height:** 12 cm - standard low-profile basin size\n- **Body:** solid brass construction throughout\n- **Finish:** polished chrome - bright mirror-like surface\n- **Cartridge:** single-lever ceramic disc\n- **Mounting:** deck-mounted, fits standard basin tap holes\n\nThe single-lever ceramic disc cartridge is the modern alternative to old two-handle compression taps - one handle for temperature blending and flow, no rubber washers to wear out, drip-free operation over years of cycling.\n\n## Where This Size Fits\n\n12 cm is the standard size that suits:\n\n- **Inset basins** (the most common type in mid-range Australian bathrooms)\n- **Vanity-top basins** where a tall feature mixer would block mirror reflection\n- **Standard bathroom installations** where the basin sits at conventional 80-85 cm bench height\n- **Half-bath or guest powder rooms** wanting an unobtrusive standard fixture\n\nFor **above-counter feature basins** with the bowl sitting proud of the bench, look at the [16 cm version](/16cm-bathroom-mixer-tap-in-polished-chrome/) which has the extra height to clear the basin rim. For larger basins or extended-reach applications, see the [extended-spout 12 cm version](/12cm-bathroom-mixer-tap-in-polished-chrome-extended-sprout/).",
+    "shortDescription": "12 cm bathroom basin mixer in polished chrome - single-lever, solid brass, ceramic disc cartridge. Fits standard basin tap holes.",
+    "features": [
+      "Standard 12 cm-tall low-profile basin mixer",
+      "Solid brass body construction",
+      "Polished chrome finish - bright mirror-like surface",
+      "Single-lever ceramic disc cartridge - drip-free operation",
+      "Deck-mounted - fits standard bathroom basin tap holes"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Type",
+        "value": "Bathroom basin mixer tap, deck-mounted"
+      },
+      {
+        "label": "Overall height",
+        "value": "12 cm"
+      },
+      {
+        "label": "Finish",
+        "value": "Polished chrome"
+      },
+      {
+        "label": "Body material",
+        "value": "Solid brass"
+      },
+      {
+        "label": "Cartridge",
+        "value": "Single-lever ceramic disc"
+      },
+      {
+        "label": "Mounting",
+        "value": "Deck-mounted, standard basin tap hole"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Height",
+        "value": "12 cm"
+      },
+      {
+        "label": "Finish",
+        "value": "Polished chrome"
+      }
+    ],
+    "seo": {
+      "title": "Bathroom Mixer Tap | 12cm | Polished Chrome",
+      "description": "Standard 12 cm-tall basin mixer in polished chrome. Solid brass, ceramic disc cartridge."
+    }
+  },
+  "12cm-bathroom-mixer-tap-in-polished-chrome-extended-sprout": {
+    "description": "A 12 cm-tall mixer tap with an **extended spout** - sized for kitchen sinks, laundry tubs, larger bathroom basins, or any installation where the standard 12 cm reach is too short to clear the back of the basin or sink.\n\n## When the Extended Spout Matters\n\nThe standard [12 cm basin mixer](/12cm-bathroom-mixer-tap-in-polished-chrome/) works fine for small to medium bathroom basins where the tap mounts close to the front of the basin. Three installations where the standard reach falls short:\n\n- **Laundry tubs** - usually deeper front-to-back than bathroom basins, so a short spout dumps water into the back of the tub instead of the centre\n- **Kitchen sinks** - same issue, plus you want clearance for pots and items being washed\n- **Large bathroom basins** - undermount or above-counter basins that sit further back from the bench front edge\n\nThe extended spout pushes the water-delivery point forward into the centre of the sink or basin, giving you the usable reach the installation actually needs.\n\n## Build\n\n- **Height:** 12 cm - standard low profile\n- **Spout:** extended reach for larger basins, sinks, and laundry tubs\n- **Body:** solid brass throughout\n- **Finish:** polished chrome\n- **Cartridge:** single-lever ceramic disc\n- **Mounting:** deck-mounted, fits standard tap holes",
+    "shortDescription": "12 cm mixer tap with extended spout in polished chrome - designed for kitchen, laundry, and large basin installations needing longer reach.",
+    "features": [
+      "12 cm-tall mixer with extended spout reach",
+      "Sized for kitchen, laundry, and larger bathroom basin installations",
+      "Solid brass body construction",
+      "Polished chrome finish",
+      "Single-lever ceramic disc cartridge",
+      "Deck-mounted - fits standard tap holes"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Type",
+        "value": "Mixer tap with extended spout, deck-mounted"
+      },
+      {
+        "label": "Overall height",
+        "value": "12 cm"
+      },
+      {
+        "label": "Spout reach",
+        "value": "Extended"
+      },
+      {
+        "label": "Finish",
+        "value": "Polished chrome"
+      },
+      {
+        "label": "Body material",
+        "value": "Solid brass"
+      },
+      {
+        "label": "Cartridge",
+        "value": "Single-lever ceramic disc"
+      },
+      {
+        "label": "Mounting",
+        "value": "Deck-mounted, standard tap hole"
+      },
+      {
+        "label": "Suitable for",
+        "value": "Bathroom basins, kitchen sinks, laundry tubs"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Height",
+        "value": "12 cm"
+      },
+      {
+        "label": "Spout",
+        "value": "Extended reach"
+      }
+    ],
+    "seo": {
+      "title": "12cm Extended-Spout Mixer Tap - Polished Chrome",
+      "description": "12 cm mixer tap with extended spout for kitchen, laundry, and larger basins. Solid brass, polished chrome."
+    }
+  },
+  "3-way-filtered-kitchen-tap-for-ro-water-filters-mixer-in-black-nickel-gold-and-c": {
+    "description": "A 3-way filtered kitchen tap that gives you hot, cold and filtered water through one sleek fixture - without adding a separate drinking-water tap or drilling a second bench hole.\n\nJust as importantly, **you do not need an Enviro Aqua filtration system to use it**. The dedicated filtered-water inlet is designed for compatible systems using a **standard 1/4\" filtered-water connection**, including many under-sink and reverse osmosis systems from other brands.\n\n## Everything Needed to Connect It\n\nThe tap is supplied with the **connection fittings required for a standard installation**, so there is no need to hunt down a separate fitting kit before installation. The setup is intentionally simple: connect the normal hot and cold supplies, connect the filtered-water line to the dedicated inlet, and the tap is ready to deliver all three water functions from one fixture.\n\nFor mains plumbing work, use a licensed plumber where required by local regulations.\n\n## Matte Black Finish\n\nThis model is supplied in **Matte Black**. Choose a different finish using the links above; each finish has its own product page and stock.\n\n## How 3-Way Works\n\nA single tap body routes three water sources through dedicated internal pathways:\n\n- **Hot** from the standard hot supply line\n- **Cold** from the standard cold supply line\n- **Filtered** from your compatible under-sink or reverse osmosis system\n\nThe filtered-water pathway remains separate from the normal hot/cold mixer supply, so filtered drinking water has its own dedicated route through the tap.\n\n## Works With Standard Filtered-Water Connections\n\nThis tap is **not tied to one filter brand or one Enviro Aqua system**. It suits compatible filtration systems with a standard **1/4\" filtered-water outlet**, including:\n\n- Reverse osmosis systems\n- Under-sink sediment and carbon filter systems\n- Multi-stage under-sink filters\n- Compatible systems from other brands using the same standard outlet format\n\nThat makes it a practical upgrade whether you already own a filtration system or are buying one separately.\n\n## Why This Solves the Second-Tap-Hole Problem\n\nTraditional under-sink filtration setups often use a separate drinking-water tap beside the kitchen mixer. On stone benchtops, single-hole sinks and new kitchens, that means another hole, another fixture and more visual clutter.\n\nThis 3-way mixer combines normal hot/cold water and filtered drinking water into one tap body, so you can keep a clean single-fixture sink area.\n\n## Where This Tap Fits\n\n- Existing filtered-water systems using a standard 1/4\" outlet\n- Customers who already own a non-Enviro Aqua filtration system\n- Kitchen renovations where you want filtered water without drilling a second tap hole\n- Stone benchtops and single-hole sinks where an extra drinking-water tap is impractical\n- New kitchen builds wanting a clean single-fixture bench\n- Upgrades from a separate filter tap to a cleaner integrated setup",
+    "shortDescription": "Matte Black 3-way kitchen mixer delivering hot, cold and filtered water from one tap. Compatible with standard 1/4\" filter connections. WaterMark licence 032200.",
+    "features": [
+      "Hot, cold and filtered water through one kitchen mixer",
+      "All required connection fittings included for a standard installation",
+      "Works with compatible systems using a standard 1/4\" filtered-water connection",
+      "Not tied to Enviro Aqua filtration systems or a single filter brand",
+      "No separate drinking-water tap or second bench hole required",
+      "Dedicated filtered-water pathway separated from the hot/cold mixer supply",
+      "Finish: Matte Black",
+      "WaterMark certified to AS 3718:2021"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Type",
+        "value": "3-way filtered kitchen mixer tap"
+      },
+      {
+        "label": "Operation",
+        "value": "Hot, Cold, Filtered"
+      },
+      {
+        "label": "Finish",
+        "value": "Matte Black"
+      },
+      {
+        "label": "Body material",
+        "value": "Brass"
+      },
+      {
+        "label": "RO compatibility",
+        "value": "Standard 1/4\""
+      },
+      {
+        "label": "Installation fittings",
+        "value": "Included"
+      },
+      {
+        "label": "Lead Free",
+        "value": "Yes"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Function",
+        "value": "Hot / cold / filtered"
+      },
+      {
+        "label": "Filter connection",
+        "value": "Standard 1/4\""
+      },
+      {
+        "label": "Fittings",
+        "value": "Included"
+      }
+    ],
+    "seo": {
+      "title": "3-Way Filtered Kitchen Mixer Tap | Matte Black | WaterMark",
+      "description": "Matte Black 3-way filtered kitchen tap for hot, cold and filtered water. WaterMark licence 032200. Compatible with standard 1/4-inch filter connections."
+    }
+  },
+  "gooseneck-kitchen-mixer-tap-in-polished-chrome": {
+    "description": "A solid-brass gooseneck kitchen mixer tap with a 360° swivel spout - the standard high-arc form factor that suits twin bowls, deep sinks, and any kitchen install where you need to swing the spout out of the way to load pots or shift items between basins.\n\n## Build\n\n- **Body:** solid brass throughout - long-term durability and corrosion resistance\n- **Finish:** polished chrome - bright mirror-like surface that cleans up with a wipe\n- **Cartridge:** single-lever ceramic disc for smooth, drip-free operation over years of cycling\n- **Spout:** 360° swivel range for full coverage of dual-bowl sinks\n- **Mounting:** deck-mounted, fits standard 32-46 mm tap holes\n\nCeramic disc cartridges are the modern alternative to old-style rubber-washer taps. They don't drip when the washer wears out (because there isn't one), and they handle thousands of cycles before the discs themselves need replacing.\n\n## Where This Tap Fits\n\nThe gooseneck profile suits most modern kitchens - single or double bowl undermount sinks, square apron-front farmhouse sinks, and overcounter feature basins. The 360° swivel matters more for double-bowl configurations where you actually need the spout to move between basins; on a single bowl it's still useful for clearing the sink area when loading large items.\n\nFor a kitchen with a lower benchtop or shallow sink, consider a lower-profile mixer instead - the gooseneck looks dramatic but only earns its height on installs with the sink depth and bench clearance to suit it.",
+    "shortDescription": "Gooseneck kitchen mixer tap in polished chrome - 360° swivel spout, solid brass construction, single-lever ceramic disc cartridge.",
+    "features": [
+      "Solid brass body - long-term durability and corrosion resistance",
+      "Polished chrome finish - bright mirror-like surface",
+      "360° swivel spout - full coverage for double-bowl sinks",
+      "Single-lever ceramic disc cartridge - smooth, drip-free operation",
+      "Deck-mounted - fits standard 32-46 mm tap holes"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Type",
+        "value": "Kitchen mixer tap, deck-mounted gooseneck"
+      },
+      {
+        "label": "Finish",
+        "value": "Polished chrome"
+      },
+      {
+        "label": "Body material",
+        "value": "Solid brass"
+      },
+      {
+        "label": "Cartridge",
+        "value": "Single-lever ceramic disc"
+      },
+      {
+        "label": "Spout movement",
+        "value": "360° swivel"
+      },
+      {
+        "label": "Tap hole",
+        "value": "32-46 mm (deck-mounted)"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Finish",
+        "value": "Polished chrome"
+      },
+      {
+        "label": "Style",
+        "value": "Gooseneck, 360° swivel"
+      }
+    ],
+    "seo": {
+      "title": "Gooseneck Kitchen Mixer Tap | Polished Chrome",
+      "description": "Solid brass gooseneck kitchen mixer in polished chrome. 360° swivel, ceramic disc cartridge."
+    }
+  },
+  "spring-loaded-tap-kitchen-mixer-in-brushed-nickel": {
+    "description": "A spring-loaded kitchen mixer in **brushed nickel** - the commercial-style flexible-coil tap form that's become the high-end kitchen choice for owners who want the function of a professional kitchen fixture in a residential finish. The exposed spring is the visual signature; the smooth-movement spout and pull-down spray head are what you actually use.\n\n## Why Brushed Nickel\n\nBrushed nickel sits between polished chrome (bright, mirror-like, shows water spots) and matte black (high-contrast, modern, shows fingerprints). The brushed warm-grey tone is **forgiving of water spots and fingerprints**, complements stainless steel appliances and warm timber benchtops, and reads as a more deliberate design choice than chrome on a contemporary kitchen.\n\n## Build\n\n- **Body:** solid brass construction\n- **Finish:** brushed nickel - warm-grey, water-spot resistant\n- **Spring:** exposed coil spring delivering smooth, controlled movement\n- **Spout:** pull-down with full 360° swivel\n- **Cartridge:** single-lever ceramic disc\n- **Connection:** standard residential cold/hot supply\n\nThe spring is the work-anchor for the spout - it holds the pull-down head in any position you draw it to, and recoils smoothly when released. After thousands of cycles, the spring still operates because there's nothing more complex than a steel coil doing the work.\n\n## Where This Tap Fits\n\n- Higher-end kitchen builds where the brushed nickel tone matches the broader finish palette\n- Renovations replacing an aged chrome kitchen mixer with a more deliberate-looking fixture\n- Commercial-style residential kitchens where the visual aesthetic of a flexible-coil tap is the design intent",
+    "shortDescription": "Spring-loaded kitchen mixer tap in brushed nickel with pull-down spray, solid construction and a single-lever control.",
+    "features": [
+      "Spring-loaded flexible-coil spout - commercial-style movement",
+      "Brushed nickel finish - water-spot and fingerprint resistant",
+      "Solid brass body construction",
+      "Pull-down spray head with 360° swivel",
+      "Single-lever ceramic disc cartridge"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Type",
+        "value": "Spring-loaded kitchen mixer tap"
+      },
+      {
+        "label": "Finish",
+        "value": "Brushed nickel"
+      },
+      {
+        "label": "Body material",
+        "value": "Solid brass"
+      },
+      {
+        "label": "Spout type",
+        "value": "Pull-down with 360° swivel"
+      },
+      {
+        "label": "Spring",
+        "value": "Exposed coil spring"
+      },
+      {
+        "label": "Cartridge",
+        "value": "Single-lever ceramic disc"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Finish",
+        "value": "Brushed nickel"
+      },
+      {
+        "label": "Style",
+        "value": "Spring-loaded, pull-down"
+      }
+    ],
+    "seo": {
+      "title": "Spring-Loaded Kitchen Mixer Tap | Brushed Nickel",
+      "description": "Solid brass spring-loaded kitchen mixer in brushed nickel. Pull-down spray, 360° swivel."
+    }
+  },
+  "tall-spring-loaded-kitchen-mixer-with-pull-out-spray-in-polished-chrome": {
+    "description": "A **66 cm tall** spring-loaded kitchen mixer with pull-out spray - the commercial-style fixture sized for serious home kitchens and light commercial use. Tall enough to fill stockpots and tall jugs at the spout without lifting the vessel over the sink rim, with a pull-out spray head for cleaning and rinsing.\n\n## What 66 cm of Height Buys You\n\nA standard residential kitchen mixer sits at around 30-40 cm overall height. That's fine for everyday glasses and small pots; it's not fine for filling a 6 L stockpot, a 20 L canning pot, a tall water jug, or anything else that won't fit upright under a normal spout.\n\nAt 66 cm to the top of the spring coil, this tap clears almost any vessel you'd realistically fill at a kitchen sink. The pull-out spray adds a second handling option - pull the head out for rinsing produce, washing the sink itself, or cleaning utensils that won't fit under the static spout.\n\nFor a residential kitchen, that's overkill until you actually need it. For commercial kitchens, hospitality, light food prep, or any kitchen that handles real cooking volume, 66 cm is the right size and anything shorter compromises the daily workflow.\n\n## Build\n\n- **Height:** 66 cm overall - clears tall pots and jugs\n- **Body:** solid brass construction\n- **Finish:** polished chrome\n- **Spring:** exposed industrial-style coil delivering smooth, controlled spout movement\n- **Spray head:** pull-out with extended reach\n- **Swivel:** 360°\n- **Cartridge:** single-lever ceramic disc\n\n## Where This Tap Fits\n\n- Home chefs handling large-pot cooking and high-volume food prep\n- Commercial kitchens, cafés, restaurants, and food businesses requiring a tap rated for high-use environments\n- Larger residential sinks where standard-height taps look undersized\n- New builds with double-bowl undermount sinks and ample bench clearance",
+    "shortDescription": "66 cm tall spring-loaded kitchen mixer with pull-out spray in polished chrome - commercial-grade reach for large pots and busy kitchens.",
+    "features": [
+      "66 cm overall height - clears tall stockpots, jugs, and large vessels",
+      "Spring-loaded flexible-coil spout with pull-out spray head",
+      "Solid brass construction with polished chrome finish",
+      "360° swivel for full sink coverage",
+      "Single-lever ceramic disc cartridge",
+      "Commercial-grade performance for home and light commercial use"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Type",
+        "value": "Tall spring-loaded kitchen mixer with pull-out spray"
+      },
+      {
+        "label": "Overall height",
+        "value": "66 cm"
+      },
+      {
+        "label": "Finish",
+        "value": "Polished chrome"
+      },
+      {
+        "label": "Body material",
+        "value": "Solid brass"
+      },
+      {
+        "label": "Spout movement",
+        "value": "360° swivel"
+      },
+      {
+        "label": "Spray head",
+        "value": "Pull-out, extended reach"
+      },
+      {
+        "label": "Spring",
+        "value": "Exposed coil, industrial-style"
+      },
+      {
+        "label": "Cartridge",
+        "value": "Single-lever ceramic disc"
+      },
+      {
+        "label": "Use rating",
+        "value": "Home + light commercial"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Height",
+        "value": "66 cm"
+      },
+      {
+        "label": "Finish",
+        "value": "Polished chrome"
+      }
+    ],
+    "seo": {
+      "title": "Tall 66cm Spring-Loaded Kitchen Mixer Pull-Out Spray - Polished Chrome",
+      "description": "66 cm tall commercial-style kitchen mixer with pull-out spray in polished chrome. Solid brass, ceramic disc cartridge."
+    }
+  },
+  "bathroom-water-saving-round-shower-set-round-rainfall-head-shower-wels-watermark": {
+    "description": "A complete round shower set built around a **rainfall overhead head**, a hand shower, and an adjustable wall-mounted mixer - sized for residential bathroom installations where you want both the indulgent overhead spray and the practical handheld for cleaning, rinsing, and accessibility.\n\n## Why a Two-Head Configuration\n\nA fixed rainfall head alone is great for the overhead spray experience but useless for rinsing the bath after kids, cleaning the shower walls, or directing water where you actually need it. A hand shower alone is practical but doesn't give you the wide, gentle overhead spray that most people install a shower for.\n\nA two-head set gives you both - switch via the mixer between the rainfall head and the hand shower (or in some configurations, run both together for a more enveloping shower experience).\n\n## Build\n\n- **Material:** brass body throughout - corrosion-resistant for long-term humid bathroom environments\n- **Heads:** round rainfall overhead + round hand shower\n- **Mixer:** adjustable wall-mounted single lever\n- **Installation:** wall mounted\n- **Finish:** silver / chrome (model 17003 in chrome/black)\n- **Warranty:** 1 year manufacturer\n\n## Pre-Install Note\n\nBefore install, flush the supply pipework to clear sediment, sand, or scale that could otherwise enter the mixer cartridge or restrict the rainfall head perforations. This is the most common cause of warranty claims on shower sets - a 30-second flush prevents it.",
+    "shortDescription": "Complete shower set with round rainfall head, hand shower, and wall-mounted mixer - solid brass construction, water-saving design.",
+    "features": [
+      "Complete round shower set - rainfall overhead + hand shower + adjustable mixer",
+      "Brass body construction throughout",
+      "Wall-mounted installation",
+      "Additional CE and cUPC plumbing certifications",
+      "1 year manufacturer warranty",
+      "Model 17003"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Type",
+        "value": "Complete shower set (rainfall head + hand shower + mixer)"
+      },
+      {
+        "label": "Model",
+        "value": "17003"
+      },
+      {
+        "label": "Material",
+        "value": "Brass body"
+      },
+      {
+        "label": "Finish",
+        "value": "Chrome (silver)"
+      },
+      {
+        "label": "Overhead head",
+        "value": "Round rainfall"
+      },
+      {
+        "label": "Hand shower",
+        "value": "Included, round"
+      },
+      {
+        "label": "Mixer",
+        "value": "Adjustable wall-mounted single lever"
+      },
+      {
+        "label": "Installation",
+        "value": "Wall mounted"
+      },
+      {
+        "label": "Additional certifications",
+        "value": "CE, cUPC"
+      },
+      {
+        "label": "Warranty",
+        "value": "1 year manufacturer"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Style",
+        "value": "Round rainfall + hand shower"
+      },
+      {
+        "label": "Material",
+        "value": "Brass"
+      },
+      {
+        "label": "Installation",
+        "value": "Wall-mounted"
+      }
+    ],
+    "seo": {
+      "title": "Rainfall Shower System",
+      "description": "Complete round rainfall shower system with hand shower, wall-mounted mixer and brass body. Model 17003."
+    }
+  },
+  "rimless-watermark-back-to-wall-toilet-soft-close-seat-wels-rated-local-pickup-ce": {
+    "description": "A back-to-wall rimless toilet suite designed for modern bathrooms - hygienic rimless bowl design, soft-close seat, dual flush, and a clean back-to-wall installation that conceals the plumbing for a flush, modern look.\n\n## What 'Rimless' Actually Means\n\nTraditional toilets have a rim under the bowl that water flushes from - and underneath that rim, there's a hidden cavity that's almost impossible to clean. Bacteria, grime, and mineral buildup accumulate in that cavity over years, and no amount of scrubbing reaches the worst of it.\n\nA **rimless design** does away with the under-rim cavity entirely. Water enters the bowl from a higher, exposed flow channel that you can see and clean. The result:\n\n- **No hidden surfaces** for bacteria to colonise\n- **Easier and faster cleaning** - every wettable surface is visible and accessible\n- **Better long-term hygiene** without aggressive cleaning chemicals\n- **Flushed appearance** that looks newer for longer\n\n## Back-to-Wall Design\n\nThe back-to-wall design hides the plumbing connections inside the wall cavity rather than exposing them behind the bowl. The toilet sits **flush against the wall** with no visible cistern feed pipes - cleaner visual, easier cleaning around the base, and a more contemporary look than the older detached-cistern format.\n\n## Soft-Close Seat\n\nThe soft-close seat hinge mechanism stops the lid and seat from slamming down when released. Three practical effects:\n\n- **No noise** - the seat lowers silently regardless of how it's released\n- **No damage** - slammed seats crack porcelain over time; soft-close eliminates that wear\n- **No pinched fingers** - relevant in households with young children\n\n## Water Efficiency\n\nA **dual flush system** delivering 4.5 L full flush and 3 L half flush - well below the older 9 L/4.5 L single-flush standard, with no compromise on flushing performance.\n\n## Dimensions and Plumbing\n\n- **Overall:** 605 mm L × 380 mm W × 800 mm H\n- **P-trap:** 180 mm centre height (the standard for wall-exit plumbing)\n- **S-trap:** 100 / 250 mm centre offset (for floor-exit plumbing)\n\nThe unit suits either wall-exit or floor-exit plumbing - the trap position is configurable at install. Confirm your existing waste outlet position before purchase.\n\n## Local Pickup\n\nAvailable for **local pickup from our Central Coast NSW location** - ideal for urgent bathroom upgrades, same-day replacements, or renovations where delivery scheduling is a constraint. Contact us to confirm pickup availability before travelling.",
+    "shortDescription": "Modern hygienic rimless bowl, concealed plumbing, easy cleaning. Local pickup Central Coast NSW.",
+    "features": [
+      "Rimless bowl design - no hidden surfaces, easier cleaning",
+      "Back-to-wall installation - conceals plumbing, flush modern appearance",
+      "Soft-close seat - silent operation, no porcelain damage from slamming",
+      "P-trap 180 mm and S-trap 100/250 mm - suits wall or floor exit plumbing",
+      "Compact 605 × 380 × 800 mm footprint",
+      "Local pickup available - Central Coast NSW"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Type",
+        "value": "Back-to-wall rimless toilet suite"
+      },
+      {
+        "label": "Flushing system",
+        "value": "Rimless"
+      },
+      {
+        "label": "Dimensions",
+        "value": "605 mm × 380 mm × 800 mm (L × W × H)"
+      },
+      {
+        "label": "P-trap",
+        "value": "180 mm centre height (wall exit)"
+      },
+      {
+        "label": "S-trap",
+        "value": "100 / 250 mm centre offset (floor exit)"
+      },
+      {
+        "label": "Toilet seat",
+        "value": "Soft-close"
+      },
+      {
+        "label": "Flush volume",
+        "value": "4.5 L full / 3 L half"
+      },
+      {
+        "label": "Pickup",
+        "value": "Local pickup available - Central Coast NSW"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Style",
+        "value": "Back-to-wall rimless"
+      },
+      {
+        "label": "Flush",
+        "value": "Dual 4.5L / 3L"
+      }
+    ],
+    "seo": {
+      "title": "Rimless Back-to-Wall Toilet | Soft-Close Seat",
+      "description": "Rimless back-to-wall toilet suite with soft-close seat. Dual flush at 4.5L/3L. 605×380×800mm. Local pickup Central Coast NSW."
+    }
+  },
+  "rimless-watermark-wash-down-toilet-soft-close-seat-wels-rated-local-pickup-centr": {
+    "description": "A rimless wash-down toilet - combining the **hygienic rimless bowl** design with a **wash-down flush system** that uses direct water pressure for powerful, efficient waste removal. The right choice when you want rimless cleanliness combined with strong flush performance.\n\n## Wash-Down vs Siphonic - What's the Difference\n\nToilets divide broadly into two flush mechanisms:\n\n- **Wash-down (this toilet):** water pressure from the cistern pushes waste down through the trap by direct force. Simpler mechanism, more reliable, less prone to blockages. Generally quieter and faster to refill.\n- **Siphonic:** uses suction to pull waste down - quieter flush, less splashing during use, but more prone to bowl-line buildup and can be slower to refill.\n\nFor most Australian residential installations, **wash-down is the preferred flush type** - fewer moving parts to fail, stronger flush against partial blockages, and lower long-term maintenance.\n\n## Rimless Design\n\nNo hidden under-rim cavity to harbour bacteria. Water enters the bowl from a visible flow channel along the top of the bowl wall - every wettable surface is accessible to a brush or cloth. Easier cleaning, better long-term hygiene, no aggressive chemicals needed to keep the bowl fresh.\n\n## Soft-Close Seat\n\nThe seat lowers silently when released. No slamming, no pinched fingers, no porcelain damage from years of dropped seats.\n\n## Water Efficiency\n\nA **4.5 L / 3 L dual-flush** system. Well below older 9 L single-flush standards with no compromise on the wash-down flush performance.\n\n## Dimensions and Plumbing\n\n- **Overall:** 640 mm L × 370 mm W × 810 mm H\n- **P-trap:** 180 mm centre height (wall-exit plumbing)\n- **S-trap:** 100 / 250 mm centre offset (floor-exit plumbing)\n\nSuits either wall-exit or floor-exit plumbing - confirm your existing waste outlet position before purchase.\n\n## Local Pickup\n\nAvailable for **local pickup from our Central Coast NSW warehouse** - ideal for urgent bathroom upgrades and same-day replacements. Confirm pickup availability before travelling.",
+    "shortDescription": "Powerful wash-down flush for efficient waste removal. 640×370×810mm. Local pickup Central Coast NSW.",
+    "features": [
+      "Rimless bowl design - hygienic, easy to clean, no hidden cavities",
+      "Wash-down flush system - powerful direct-pressure waste removal",
+      "Soft-close seat for silent operation and porcelain protection",
+      "P-trap 180 mm and S-trap 100/250 mm - wall or floor exit plumbing",
+      "640 × 370 × 810 mm footprint",
+      "Local pickup available - Central Coast NSW"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Type",
+        "value": "Rimless wash-down toilet"
+      },
+      {
+        "label": "Flushing system",
+        "value": "Rimless wash-down"
+      },
+      {
+        "label": "Dimensions",
+        "value": "640 mm × 370 mm × 810 mm (L × W × H)"
+      },
+      {
+        "label": "P-trap",
+        "value": "180 mm centre height (wall exit)"
+      },
+      {
+        "label": "S-trap",
+        "value": "100 / 250 mm centre offset (floor exit)"
+      },
+      {
+        "label": "Toilet seat",
+        "value": "Soft-close"
+      },
+      {
+        "label": "Flush volume",
+        "value": "4.5 L full / 3 L half"
+      },
+      {
+        "label": "Pickup",
+        "value": "Local pickup available - Central Coast NSW"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Flush type",
+        "value": "Wash-down rimless"
+      },
+      {
+        "label": "Flush volume",
+        "value": "4.5L / 3L dual"
+      }
+    ],
+    "seo": {
+      "title": "Rimless Wash-Down Toilet | Soft-Close Seat",
+      "description": "Rimless wash-down toilet with soft-close seat. Direct-pressure flush, at 4.5L/3L. 640×370×810mm. Local pickup Central Coast NSW."
+    }
+  },
+  "toilet-rimless-modern-watermark-ceramic-p-trap-commode-modern-2piece-toilet-wels": {
+    "description": "A **two-piece rimless ceramic toilet suite** built around standard R&T fittings and a UF (urea-formaldehyde) soft-close seat - the mid-range residential toilet that ticks every conventional buying-decision box: rimless hygiene, water-efficient, soft-close, and built from high-temperature kiln-fired ceramic.\n\n## Two-Piece Construction\n\nThe two-piece format separates the cistern from the bowl, joined at install with a flange and gasket. Two practical advantages over single-piece designs:\n\n- **Easier to transport and install** - two manageable pieces rather than one heavy assembly\n- **Cheaper replacement** if either the cistern or bowl is damaged independently\n- **Standard R&T fittings** - the most widely-stocked Australian valve and inlet brand, so replacement parts are available everywhere\n\n## Material and Construction\n\nThe toilet bodies are kiln-fired in a computer-controlled kiln at temperatures above **1,260°C** - the high-temperature process produces ceramic with low porosity and consistent dimensions. Low-porosity ceramic resists staining, doesn't absorb cleaning chemicals over time, and maintains its surface finish for the life of the toilet.\n\n## Rimless Hygiene\n\nNo hidden under-rim cavity. Water enters the bowl from a visible flow channel - every wettable surface accessible for cleaning.\n\n## UF Soft-Close Seat\n\nThe seat is **urea-formaldehyde (UF) plastic** with a soft-close hinge. UF is the standard premium seat material - stable in dimension over years, doesn't yellow under bathroom lighting, and survives standard cleaning chemicals without surface degradation. Soft-close prevents slam damage and noise.\n\n## Dimensions and Plumbing\n\n- **Overall:** 640 × 370 × 800 mm\n- **P-trap:** 180 mm centre height (wall-exit)\n- **S-trap:** 100 / 250 mm centre offset (floor-exit)\n- **Item No:** 8305\n\nIncludes connector pipe between bowl and cistern.",
+    "shortDescription": "Two-piece rimless ceramic toilet with P-trap - R&T fittings, UF soft-close toilet seat, 640×370×800mm. The standard mid-range residential toilet suite.",
+    "features": [
+      "Two-piece rimless ceramic construction",
+      "Standard R&T fittings - widely-stocked Australian valves and inlet",
+      "UF soft-close toilet seat - stable, non-yellowing premium plastic",
+      "Kiln-fired ceramic at over 1,260°C - low-porosity stain-resistant body",
+      "P-trap 180 mm and S-trap 100/250 mm - wall or floor exit plumbing",
+      "640 × 370 × 800 mm footprint",
+      "Includes connector pipe"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Type",
+        "value": "Two-piece rimless ceramic toilet suite"
+      },
+      {
+        "label": "Item No",
+        "value": "8305"
+      },
+      {
+        "label": "Dimensions",
+        "value": "640 × 370 × 800 mm"
+      },
+      {
+        "label": "P-trap",
+        "value": "180 mm centre height (wall exit)"
+      },
+      {
+        "label": "S-trap",
+        "value": "100 / 250 mm centre offset (floor exit)"
+      },
+      {
+        "label": "Flushing system",
+        "value": "Rimless"
+      },
+      {
+        "label": "Toilet seat",
+        "value": "UF (urea-formaldehyde), soft-close"
+      },
+      {
+        "label": "Fittings",
+        "value": "R&T valves and inlet"
+      },
+      {
+        "label": "Connector pipe",
+        "value": "Included"
+      },
+      {
+        "label": "Material",
+        "value": "Kiln-fired ceramic, 1,260°C+"
+      },
+      {
+        "label": "Installation",
+        "value": "Floor mount, two-piece assembly"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Style",
+        "value": "Two-piece rimless"
+      },
+      {
+        "label": "Material",
+        "value": "High-fire ceramic"
+      },
+      {
+        "label": "Trap",
+        "value": "P-trap 180mm / S-trap 100/250mm"
+      }
+    ],
+    "seo": {
+      "title": "Rimless Ceramic Toilet | P-Trap | 2-Piece",
+      "description": "Two-piece rimless ceramic toilet suite with R&T fittings and UF soft-close seat. 640×370×800mm. Model 8305."
+    }
+  },
+  "wm-3-stages-20-x-4-5-triple-big-blue-whole-house-water-filter-system": {
+    "description": "## Better water throughout your home\n\nDesigned for point-of-entry filtration, when suitability is confirmed by a licensed plumber, this three-stage filtration system helps treat water before it reaches the taps and other household outlets. It combines sediment and activated-carbon filtration to help reduce suspended dirt, sand, silt and rust, and to improve chlorine taste and odour. Performance depends on water quality and cartridge configuration.\n\n## Stainless steel construction\n\nThe current system features a removable 304 stainless steel cover and frame, three pressure gauges, standard 1-inch inlet and outlet connections and three full-size 20″ × 4.5″ Big Blue housings. The removable cover gives access to the housings during servicing.\n\n## Installation and servicing\n\nArrange installation with a licensed plumber and confirm the system is suitable for your water supply. Replacement cartridges are typically needed every 6–12 months, depending on incoming water quality and use. It is not a water softener or microbiological disinfection system. If you use untreated rainwater or bore water, ask our team about suitable treatment.",
+    "features": [
+      "Triple Big Blue 20\" × 4.5\" 3-stage whole-house water filter",
+      "1\" inlet and outlet - Australian mains supply standard",
+      "3-stage configuration with cartridge selection per stage",
+      "Standard Big Blue cartridges - widely-stocked replacements"
+    ],
+    "fullSpecs": [
+      {
+        "label": "System type",
+        "value": "Triple Big Blue whole-house filter"
+      },
+      {
+        "label": "Stages",
+        "value": "3"
+      },
+      {
+        "label": "Cartridge format",
+        "value": "Big Blue 20″ × 4.5″"
+      },
+      {
+        "label": "Inlet/outlet",
+        "value": "1″ BSP brass"
+      },
+      {
+        "label": "Installation",
+        "value": "Wall-mount, point of entry"
+      },
+      {
+        "label": "Cover / enclosure",
+        "value": "Removable 304 stainless steel cover and frame"
+      },
+      {
+        "label": "Pressure gauges",
+        "value": "3"
+      },
+      {
+        "label": "Service access",
+        "value": "Removable cover"
+      },
+      {
+        "label": "Cartridge compatibility",
+        "value": "Standard 20″ × 4.5″ Big Blue"
+      },
+      {
+        "label": "Cartridge replacement interval",
+        "value": "6–12 months, depending on usage"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Stages",
+        "value": "3"
+      },
+      {
+        "label": "Cartridge format",
+        "value": "Big Blue 20\" × 4.5\""
+      },
+      {
+        "label": "Inlet/outlet",
+        "value": "1\""
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does this system filter water throughout my home?",
+        "a": "Yes, it is designed for installation on the incoming cold-water main, before water is distributed to the home. Your licensed plumber can confirm where it should be installed and whether any outlets need to be bypassed."
+      },
+      {
+        "q": "What does the three-stage system filter?",
+        "a": "Sediment and activated carbon help reduce suspended particles, chlorine taste and odour. The third filtration stage depends on the cartridge configuration. Performance varies with the source water, flow and filters used."
+      },
+      {
+        "q": "Does it soften water or disinfect it?",
+        "a": "No. This is not a true water softener or microbiological disinfection system. Ask our team about other options if those are your primary water-treatment needs."
+      },
+      {
+        "q": "Can I use it with rainwater or bore water?",
+        "a": "This configuration is intended for suitable treated mains water. If your supply is untreated, rainwater or bore water, contact Enviro Aqua to discuss appropriate filtration and any additional treatment required."
+      },
+      {
+        "q": "How often should I change the filters?",
+        "a": "Typically every 6–12 months, depending on your incoming water quality, use and cartridge condition. Pressure gauges can help you monitor changes in system pressure. Use the manufacturer’s servicing guidance and advice from your plumber."
+      },
+      {
+        "q": "Are replacement filters readily available?",
+        "a": "Yes. The system uses standard 20-inch by 4.5-inch Big Blue cartridges. A matching three-stage replacement set is available from Enviro Aqua."
+      },
+      {
+        "q": "Is the system WaterMark certified?",
+        "a": "The supplier lists this system as WaterMark certified, but the exact model and licence have not yet been independently verified. Contact us for documentation and have your licensed plumber confirm suitability and applicable certification requirements before installation."
+      },
+      {
+        "q": "Is installation included?",
+        "a": "No. The advertised product price is for the equipment only. Arrange a licensed plumber, or enquire about our separate supply-and-install packages for eligible Sydney and Central Coast properties."
+      },
+      {
+        "q": "How much does delivery cost?",
+        "a": "Your delivery options and any charges are calculated at checkout using your postcode. Contact our team if you need help with delivery to your property."
+      },
+      {
+        "q": "What warranty is included?",
+        "a": "The unit comes with our 12-month unit warranty. See the Enviro Aqua warranty policy for terms and product support. Your Australian Consumer Law rights also apply."
+      }
+    ],
+    "seo": {
+      "title": "Triple Big Blue 3-Stage Whole-House Filter - 20\" × 4.5\" | Enviro Aqua",
+      "description": "Stainless steel 3-stage whole-house water filter with Big Blue 20″ × 4.5″ housings, 1″ connections and standard cartridges."
+    },
+    "recommendedFor": [
+      "Whole-house filtration installations where the plumber can confirm the exact product and applicable certification requirements",
+      "Trade buyers seeking a triple Big Blue filtration system",
+      "Projects with cartridge-based whole-house filtration requirements"
+    ]
+  },
+  "bathroom-wall-basin-sink-shower-mixer-tap-faucet-round-chrome-bath-spout-wels": {
+    "description": "A wall-mounted round chrome bathroom mixer tap - the right fixture for installations where the tap mounts to the wall above the basin or sink rather than deck-mounting to the bench. Wall mounting is common on tiled bathroom walls, public-area installations, and renovation projects where the existing plumbing comes through the wall.\n\n## Build\n\n- **Material:** solid brass construction, chrome matte finish\n- **Mounting:** wall-mounted via G 1/2\" female end connections\n- **Cartridge:** single-lever ceramic disc - drip-free operation, long-lasting cartridge life\n- **Type:** suitable for bathroom, shower, basin, and sink mounting\n- **Shape:** round profile\n- **Brand:** ACA International\n\n## Pre-Install Note\n\nBefore install, **flush clean water through the supply pipe** to clear any sand, debris, or small objects that could enter the ceramic disc cartridge and damage it. Cartridge damage on a new install is the most common reason for warranty claims on this style of tap - a 30-second flush prevents it.\n\n## Warranty\n\n- 1 year manufacturer warranty on the body\n- 1 month replacement warranty on the cartridge specifically\n\n## Where This Tap Fits\n\n- **Wall-mounted installations** where plumbing comes through tile or behind the basin\n- **Renovations** keeping existing wall plumbing rather than re-piping for deck mount\n- **Commercial bathrooms** where wall mounting is preferred for cleaning access\n- **Tight benches** where there's no room for a deck-mounted mixer body",
+    "shortDescription": "Round chrome wall-mounted bathroom mixer with solid brass body, G 1/2-inch female connection and ceramic disc cartridge.",
+    "features": [
+      "Wall-mounted single-lever mixer tap",
+      "Solid brass construction, chrome matte finish",
+      "G 1/2\" female wall connections - standard Australian wall plumbing",
+      "Drip-free ceramic disc cartridge",
+      "Suitable for bathroom, shower, basin, and sink installations",
+      "Round profile, single lever handle"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Type",
+        "value": "Wall-mounted bathroom mixer tap"
+      },
+      {
+        "label": "Body material",
+        "value": "Solid brass"
+      },
+      {
+        "label": "Finish",
+        "value": "Chrome, matte"
+      },
+      {
+        "label": "Mounting",
+        "value": "Wall-mounted"
+      },
+      {
+        "label": "Connection",
+        "value": "G 1/2\" female end"
+      },
+      {
+        "label": "Cartridge",
+        "value": "Drip-free ceramic disc"
+      },
+      {
+        "label": "Handle type",
+        "value": "Single lever"
+      },
+      {
+        "label": "Profile",
+        "value": "Round"
+      },
+      {
+        "label": "Suitable for",
+        "value": "Bathroom, shower, basin, sink - home and commercial"
+      },
+      {
+        "label": "Brand",
+        "value": "ACA International"
+      },
+      {
+        "label": "Body warranty",
+        "value": "1 year manufacturer"
+      },
+      {
+        "label": "Cartridge warranty",
+        "value": "1 month replacement"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Mounting",
+        "value": "Wall-mounted"
+      },
+      {
+        "label": "Finish",
+        "value": "Chrome"
+      },
+      {
+        "label": "Connection",
+        "value": "G 1/2\" female"
+      }
+    ],
+    "seo": {
+      "title": "Wall-Mounted Round Chrome Bathroom Mixer Tap",
+      "description": "Wall-mounted bathroom mixer in chrome. Solid brass, G 1/2\" female connection, ceramic disc cartridge."
+    }
+  },
+  "back-to-wall-rimless-dual-flush-ceramic-toilet-suite-soft-close-seat-p-trap-wels": {
+    "description": "A back-to-wall rimless ceramic toilet suite in vitreous china - combining the **flush-fit modern look** of back-to-wall installation with the hygienic rimless bowl design and a dual-flush water-saving cistern. Floor mounted with P-trap rough-in for wall-exit plumbing.\n\n## Vitreous China vs Standard Ceramic\n\nVitreous china is a specific high-temperature ceramic formulation defined by:\n\n- **Very low water absorption** - typically under 0.5% by mass\n- **Glass-like surface vitrification** that resists staining and chemical attack\n- **Dimensional stability** through repeated thermal cycling\n\nFor a toilet, that translates to a body that doesn't absorb staining, doesn't soak up cleaning chemicals over years, and maintains its surface gloss without degradation. It's the premium ceramic specification - most mid-range toilets use it.\n\n## Back-to-Wall Design\n\nThe toilet sits flush against the wall - plumbing connections route inside the wall cavity rather than exposed behind the bowl. Cleaner visual line, easier cleaning around the base, contemporary aesthetic.\n\n## Rimless Bowl\n\nNo hidden cavity under the rim. Visible flow channel for water entry. Every wettable surface accessible for cleaning. Standard hygiene benefit over traditional rim designs.\n\n## Dual-Flush\n\n**3 L / 4.5 L wash-down/gravity dual flush** - gives you the option of a smaller flush for liquid waste and a stronger full flush for solids. The 3 L half-flush is meaningfully below conventional half-flush volumes, contributing to water-bill savings over years of use.\n\n## Soft-Close Seat\n\nThe seat closes silently. No slamming, no pinched fingers, no porcelain damage from dropped seats over years.\n\n## Dimensions\n\n- **Overall:** 650 × 385 × 830 mm\n- **P-trap:** 180 mm centre height rough-in (wall exit)\n- **Material:** vitreous china ceramic\n- **Installation:** floor mounted, back-to-wall\n- **Model:** 2131A\n\nIncludes cistern, flush push button, and soft-close toilet seat.",
+    "shortDescription": "Back-to-wall rimless ceramic toilet suite with soft-close seat - vitreous china construction, P-trap 180mm rough-in, 3L/4.5L dual flush.. 650×385×830mm.",
+    "features": [
+      "Back-to-wall installation with concealed plumbing",
+      "Rimless bowl - no hidden cavities, easy cleaning",
+      "Vitreous china - low-porosity, stain and chemical resistant",
+      "3L / 4.5L wash-down dual flush - water-efficient operation",
+      "Soft-close seat - silent operation, porcelain protection",
+      "P-trap 180mm rough-in for wall-exit plumbing",
+      "Floor mounted installation"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Type",
+        "value": "Back-to-wall rimless toilet suite"
+      },
+      {
+        "label": "Model",
+        "value": "2131A"
+      },
+      {
+        "label": "Material",
+        "value": "Vitreous china ceramic"
+      },
+      {
+        "label": "Dimensions",
+        "value": "650 × 385 × 830 mm"
+      },
+      {
+        "label": "P-trap rough-in",
+        "value": "180 mm (wall exit)"
+      },
+      {
+        "label": "Flushing method",
+        "value": "Wash-down / gravity dual flush"
+      },
+      {
+        "label": "Flush volume",
+        "value": "3 L half / 4.5 L full"
+      },
+      {
+        "label": "Toilet seat",
+        "value": "PP/UF soft-close"
+      },
+      {
+        "label": "Installation",
+        "value": "Floor mounted, back-to-wall"
+      },
+      {
+        "label": "Includes",
+        "value": "Cistern, flush push button, soft-close seat"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Style",
+        "value": "Back-to-wall rimless"
+      },
+      {
+        "label": "Material",
+        "value": "Vitreous china"
+      },
+      {
+        "label": "Flush",
+        "value": "3L / 4.5L dual"
+      }
+    ],
+    "seo": {
+      "title": "Back-to-Wall Rimless Toilet Suite - Vitreous China, P-Trap",
+      "description": "Back-to-wall rimless toilet suite in vitreous china. P-trap 180mm, 3L/4.5L dual flush, soft-close seat.. 650×385×830mm."
+    }
+  },
+  "in-wall-concealed-cistern-toilet-rimless-floor-mount-pan-chrome-buttons-wels": {
+    "description": "An in-wall concealed cistern toilet system - the **premium installation format** where the cistern hides inside the wall cavity behind the toilet pan, leaving only the rimless ceramic pan visible from the bathroom side. Flush operation is via chrome push buttons mounted on the wall face above the pan. The cleanest, most contemporary toilet installation available.\n\n## What 'In-Wall Concealed' Means and Why It Matters\n\nStandard toilets have a visible cistern sitting on top of the pan, holding the flush water. An in-wall concealed system moves the cistern **inside the stud wall** behind the toilet, with only the flush face buttons protruding through the tile face.\n\nThe difference is significant:\n\n- **Visual:** the bathroom looks substantially cleaner without the cistern occupying wall space behind the toilet\n- **Space:** smaller projection from the wall, more usable floor space in tight bathrooms\n- **Cleaning:** nothing behind the pan to wipe around - the wall is flat tile\n- **Hygiene:** no exposed cistern surfaces to accumulate dust or grime\n\nThe trade-off is **installation complexity** - the wall cavity needs to be framed during construction or opened up during renovation to fit the cistern. The installation is a specialist plumber's job, not a DIY swap.\n\n## What's Included\n\n- **Concealed cistern** for in-wall mounting\n- **Rimless floor-mounted ceramic pan** in U-shape with siphonic jet flushing\n- **UF soft-close seat**\n- **R&T fittings** for the cistern internals\n- **Chrome push-button flush face** (dual flush - full and half)\n- **Connector pipe** between cistern and pan\n\n## Siphonic Jet Flush\n\nSiphonic jet flushing uses a jet of water at the base of the trap to initiate siphon action - the bowl empties through suction rather than direct push-down pressure. **Two practical effects:**\n\n- **Significantly quieter flush** than wash-down designs - useful in compact bathrooms next to bedrooms or living areas\n- **Less splashing** during use\n\n## Dimensions\n\n- **Pan:** 560 × 360 × 400 mm\n- **Drainage:** P-trap (wall exit) - confirm rough-in dimensions match your wall plumbing\n- **Installation:** floor-mounted pan, in-wall concealed cistern\n- **Weight:** 31-40 kg complete system\n- **Brand:** Enviro Aqua\n- **Model:** 3380",
+    "shortDescription": "In-wall concealed cistern toilet with rimless floor-mount pan, chrome flush buttons, U-shape bowl and siphonic jet flushing.",
+    "features": [
+      "In-wall concealed cistern - cleanest contemporary toilet installation",
+      "Rimless floor-mounted ceramic pan - hygienic, easy to clean",
+      "Chrome dual-flush push buttons - visible on wall face only",
+      "Siphonic jet flushing - quieter than wash-down designs",
+      "U-shape bowl with UF soft-close seat",
+      "R&T fittings for long-term serviceability",
+      "Dual flush 3-6L for water efficiency"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Type",
+        "value": "In-wall concealed cistern toilet, floor-mounted pan"
+      },
+      {
+        "label": "Model",
+        "value": "3380"
+      },
+      {
+        "label": "Brand",
+        "value": "Enviro Aqua"
+      },
+      {
+        "label": "Pan dimensions",
+        "value": "560 × 360 × 400 mm"
+      },
+      {
+        "label": "Drainage",
+        "value": "P-trap (wall exit)"
+      },
+      {
+        "label": "Flushing system",
+        "value": "Rimless siphonic jet"
+      },
+      {
+        "label": "Flush button type",
+        "value": "Upper-pressing one-part form, chrome"
+      },
+      {
+        "label": "Bowl shape",
+        "value": "U-shape"
+      },
+      {
+        "label": "Toilet seat",
+        "value": "UF soft-close"
+      },
+      {
+        "label": "Fittings",
+        "value": "R&T fittings"
+      },
+      {
+        "label": "Weight",
+        "value": "31-40 kg complete system"
+      },
+      {
+        "label": "Material",
+        "value": "Ceramic"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Style",
+        "value": "In-wall concealed cistern"
+      },
+      {
+        "label": "Flush",
+        "value": "Siphonic jet, 3-6L dual"
+      }
+    ],
+    "seo": {
+      "title": "In-Wall Concealed Cistern Rimless Toilet",
+      "description": "In-wall concealed cistern toilet with rimless floor-mount pan and chrome buttons. Premium installation."
+    }
+  },
+  "sembowell-pull-out-3way-kitchen-mixer-wels-rated-watermark-certified-aus": {
+    "description": "Enjoy **hot, cold and filtered drinking water from one sleek kitchen tap**. With a brushed nickel finish, a convenient pull-out spray head and a 360° swivel spout, this 3-way mixer makes everyday rinsing, washing and filling easier.\n\n- Hot, cold and filtered drinking water from one tap\n- Pull-out spray head for flexible cleaning and rinsing\n- 360° swivel spout\n- 304 stainless steel construction with a brushed nickel finish\n- Ceramic cartridge and single-hole deck installation",
+    "features": [
+      "Hot, cold and filtered drinking water from one mixer",
+      "Pull-out spray head for easier rinsing and cleaning",
+      "360° swivel spout",
+      "304 stainless steel construction and brushed nickel finish",
+      "Ceramic cartridge"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Model",
+        "value": "205.20"
+      },
+      {
+        "label": "Type",
+        "value": "3-way pull-out filtered kitchen mixer tap"
+      },
+      {
+        "label": "Material",
+        "value": "304 stainless steel"
+      },
+      {
+        "label": "Finish",
+        "value": "Brushed Nickel"
+      },
+      {
+        "label": "Operation",
+        "value": "Hot, cold and filtered drinking water"
+      },
+      {
+        "label": "Spray head",
+        "value": "Pull-out spray"
+      },
+      {
+        "label": "Spout rotation",
+        "value": "360°"
+      },
+      {
+        "label": "Overall height",
+        "value": "435 mm"
+      },
+      {
+        "label": "Spout reach",
+        "value": "220 mm"
+      },
+      {
+        "label": "Spout outlet height",
+        "value": "230 mm"
+      },
+      {
+        "label": "Valve",
+        "value": "Ceramic cartridge"
+      },
+      {
+        "label": "Installation",
+        "value": "Single-hole deck mount"
+      },
+      {
+        "label": "Package contents",
+        "value": "Tap, hot/cold/filtered inlet hoses, mounting hardware and installation instructions"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Waterways",
+        "value": "Hot / cold / filtered"
+      },
+      {
+        "label": "Finish",
+        "value": "Brushed Nickel"
+      },
+      {
+        "label": "Height",
+        "value": "435 mm"
+      }
+    ],
+    "seo": {
+      "title": "3 Way Pull-Out Filtered Kitchen Mixer Tap in Brushed Nickel",
+      "description": "Brushed nickel three-way pull-out kitchen mixer tap with hot, cold and filtered water, 304 stainless steel and a 360° swivel spout."
+    }
+  },
+  "3-way-filtered-kitchen-mixer-tap-stainless-steel-watermark-wels": {
+    "description": "A 3-way filtered kitchen tap that gives you hot, cold and filtered water through one sleek fixture - without adding a separate drinking-water tap or drilling a second bench hole.\n\nJust as importantly, **you do not need an Enviro Aqua filtration system to use it**. The dedicated filtered-water inlet is designed for compatible systems using a **standard 1/4\" filtered-water connection**, including many under-sink and reverse osmosis systems from other brands.\n\n## Everything Needed to Connect It\n\nThe tap is supplied with the **connection fittings required for a standard installation**, so there is no need to hunt down a separate fitting kit before installation. The setup is intentionally simple: connect the normal hot and cold supplies, connect the filtered-water line to the dedicated inlet, and the tap is ready to deliver all three water functions from one fixture.\n\nFor mains plumbing work, use a licensed plumber where required by local regulations.\n\n## Brushed Nickel Finish\n\nThis model is supplied in **Brushed Nickel**. Choose a different finish using the links above; each finish has its own product page and stock.\n\n## How 3-Way Works\n\nA single tap body routes three water sources through dedicated internal pathways:\n\n- **Hot** from the standard hot supply line\n- **Cold** from the standard cold supply line\n- **Filtered** from your compatible under-sink or reverse osmosis system\n\nThe filtered-water pathway remains separate from the normal hot/cold mixer supply, so filtered drinking water has its own dedicated route through the tap.\n\n## Works With Standard Filtered-Water Connections\n\nThis tap is **not tied to one filter brand or one Enviro Aqua system**. It suits compatible filtration systems with a standard **1/4\" filtered-water outlet**, including:\n\n- Reverse osmosis systems\n- Under-sink sediment and carbon filter systems\n- Multi-stage under-sink filters\n- Compatible systems from other brands using the same standard outlet format\n\nThat makes it a practical upgrade whether you already own a filtration system or are buying one separately.\n\n## Why This Solves the Second-Tap-Hole Problem\n\nTraditional under-sink filtration setups often use a separate drinking-water tap beside the kitchen mixer. On stone benchtops, single-hole sinks and new kitchens, that means another hole, another fixture and more visual clutter.\n\nThis 3-way mixer combines normal hot/cold water and filtered drinking water into one tap body, so you can keep a clean single-fixture sink area.\n\n## Where This Tap Fits\n\n- Existing filtered-water systems using a standard 1/4\" outlet\n- Customers who already own a non-Enviro Aqua filtration system\n- Kitchen renovations where you want filtered water without drilling a second tap hole\n- Stone benchtops and single-hole sinks where an extra drinking-water tap is impractical\n- New kitchen builds wanting a clean single-fixture bench\n- Upgrades from a separate filter tap to a cleaner integrated setup",
+    "shortDescription": "Brushed Nickel 3-way kitchen mixer delivering hot, cold and filtered water from one tap. Compatible with standard 1/4\" filter connections. WaterMark licence 032200.",
+    "features": [
+      "Hot, cold and filtered water through one kitchen mixer",
+      "All required connection fittings included for a standard installation",
+      "Works with compatible systems using a standard 1/4\" filtered-water connection",
+      "Not tied to Enviro Aqua filtration systems or a single filter brand",
+      "No separate drinking-water tap or second bench hole required",
+      "Dedicated filtered-water pathway separated from the hot/cold mixer supply",
+      "Finish: Brushed Nickel",
+      "WaterMark certified to AS 3718:2021"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Type",
+        "value": "3-way filtered kitchen mixer tap"
+      },
+      {
+        "label": "Operation",
+        "value": "Hot, Cold, Filtered"
+      },
+      {
+        "label": "Finish",
+        "value": "Brushed Nickel"
+      },
+      {
+        "label": "Body material",
+        "value": "Brass"
+      },
+      {
+        "label": "RO compatibility",
+        "value": "Standard 1/4\""
+      },
+      {
+        "label": "Installation fittings",
+        "value": "Included"
+      },
+      {
+        "label": "Lead Free",
+        "value": "Yes"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Function",
+        "value": "Hot / cold / filtered"
+      },
+      {
+        "label": "Filter connection",
+        "value": "Standard 1/4\""
+      },
+      {
+        "label": "Fittings",
+        "value": "Included"
+      }
+    ],
+    "seo": {
+      "title": "3-Way Filtered Kitchen Mixer Tap | Brushed Nickel | WaterMark",
+      "description": "Brushed Nickel 3-way filtered kitchen tap for hot, cold and filtered water. WaterMark licence 032200. Compatible with standard 1/4-inch filter connections."
+    }
+  },
+  "3-way-filtered-kitchen-mixer-tap-polished-chrome-watermark-wels": {
+    "description": "A 3-way filtered kitchen tap that gives you hot, cold and filtered water through one sleek fixture - without adding a separate drinking-water tap or drilling a second bench hole.\n\nJust as importantly, **you do not need an Enviro Aqua filtration system to use it**. The dedicated filtered-water inlet is designed for compatible systems using a **standard 1/4\" filtered-water connection**, including many under-sink and reverse osmosis systems from other brands.\n\n## Everything Needed to Connect It\n\nThe tap is supplied with the **connection fittings required for a standard installation**, so there is no need to hunt down a separate fitting kit before installation. The setup is intentionally simple: connect the normal hot and cold supplies, connect the filtered-water line to the dedicated inlet, and the tap is ready to deliver all three water functions from one fixture.\n\nFor mains plumbing work, use a licensed plumber where required by local regulations.\n\n## Polished Chrome Finish\n\nThis model is supplied in **Polished Chrome**. Choose a different finish using the links above; each finish has its own product page and stock.\n\n## How 3-Way Works\n\nA single tap body routes three water sources through dedicated internal pathways:\n\n- **Hot** from the standard hot supply line\n- **Cold** from the standard cold supply line\n- **Filtered** from your compatible under-sink or reverse osmosis system\n\nThe filtered-water pathway remains separate from the normal hot/cold mixer supply, so filtered drinking water has its own dedicated route through the tap.\n\n## Works With Standard Filtered-Water Connections\n\nThis tap is **not tied to one filter brand or one Enviro Aqua system**. It suits compatible filtration systems with a standard **1/4\" filtered-water outlet**, including:\n\n- Reverse osmosis systems\n- Under-sink sediment and carbon filter systems\n- Multi-stage under-sink filters\n- Compatible systems from other brands using the same standard outlet format\n\nThat makes it a practical upgrade whether you already own a filtration system or are buying one separately.\n\n## Why This Solves the Second-Tap-Hole Problem\n\nTraditional under-sink filtration setups often use a separate drinking-water tap beside the kitchen mixer. On stone benchtops, single-hole sinks and new kitchens, that means another hole, another fixture and more visual clutter.\n\nThis 3-way mixer combines normal hot/cold water and filtered drinking water into one tap body, so you can keep a clean single-fixture sink area.\n\n## Where This Tap Fits\n\n- Existing filtered-water systems using a standard 1/4\" outlet\n- Customers who already own a non-Enviro Aqua filtration system\n- Kitchen renovations where you want filtered water without drilling a second tap hole\n- Stone benchtops and single-hole sinks where an extra drinking-water tap is impractical\n- New kitchen builds wanting a clean single-fixture bench\n- Upgrades from a separate filter tap to a cleaner integrated setup",
+    "shortDescription": "Polished Chrome 3-way kitchen mixer delivering hot, cold and filtered water from one tap. Compatible with standard 1/4\" filter connections. WaterMark licence 032200.",
+    "features": [
+      "Hot, cold and filtered water through one kitchen mixer",
+      "All required connection fittings included for a standard installation",
+      "Works with compatible systems using a standard 1/4\" filtered-water connection",
+      "Not tied to Enviro Aqua filtration systems or a single filter brand",
+      "No separate drinking-water tap or second bench hole required",
+      "Dedicated filtered-water pathway separated from the hot/cold mixer supply",
+      "Finish: Polished Chrome",
+      "WaterMark certified to AS 3718:2021"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Type",
+        "value": "3-way filtered kitchen mixer tap"
+      },
+      {
+        "label": "Operation",
+        "value": "Hot, Cold, Filtered"
+      },
+      {
+        "label": "Finish",
+        "value": "Polished Chrome"
+      },
+      {
+        "label": "Body material",
+        "value": "Brass"
+      },
+      {
+        "label": "RO compatibility",
+        "value": "Standard 1/4\""
+      },
+      {
+        "label": "Installation fittings",
+        "value": "Included"
+      },
+      {
+        "label": "Lead Free",
+        "value": "Yes"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Function",
+        "value": "Hot / cold / filtered"
+      },
+      {
+        "label": "Filter connection",
+        "value": "Standard 1/4\""
+      },
+      {
+        "label": "Fittings",
+        "value": "Included"
+      }
+    ],
+    "seo": {
+      "title": "3-Way Filtered Kitchen Mixer Tap | Polished Chrome | WaterMark",
+      "description": "Polished Chrome 3-way filtered kitchen tap for hot, cold and filtered water. WaterMark licence 032200. Compatible with standard 1/4-inch filter connections."
+    }
+  },
+  "3-way-filtered-kitchen-mixer-tap-brushed-gold-watermark-wels": {
+    "description": "A 3-way filtered kitchen tap that gives you hot, cold and filtered water through one sleek fixture - without adding a separate drinking-water tap or drilling a second bench hole.\n\nJust as importantly, **you do not need an Enviro Aqua filtration system to use it**. The dedicated filtered-water inlet is designed for compatible systems using a **standard 1/4\" filtered-water connection**, including many under-sink and reverse osmosis systems from other brands.\n\n## Everything Needed to Connect It\n\nThe tap is supplied with the **connection fittings required for a standard installation**, so there is no need to hunt down a separate fitting kit before installation. The setup is intentionally simple: connect the normal hot and cold supplies, connect the filtered-water line to the dedicated inlet, and the tap is ready to deliver all three water functions from one fixture.\n\nFor mains plumbing work, use a licensed plumber where required by local regulations.\n\n## Brushed Gold Finish\n\nThis model is supplied in **Brushed Gold**. Choose a different finish using the links above; each finish has its own product page and stock.\n\n## How 3-Way Works\n\nA single tap body routes three water sources through dedicated internal pathways:\n\n- **Hot** from the standard hot supply line\n- **Cold** from the standard cold supply line\n- **Filtered** from your compatible under-sink or reverse osmosis system\n\nThe filtered-water pathway remains separate from the normal hot/cold mixer supply, so filtered drinking water has its own dedicated route through the tap.\n\n## Works With Standard Filtered-Water Connections\n\nThis tap is **not tied to one filter brand or one Enviro Aqua system**. It suits compatible filtration systems with a standard **1/4\" filtered-water outlet**, including:\n\n- Reverse osmosis systems\n- Under-sink sediment and carbon filter systems\n- Multi-stage under-sink filters\n- Compatible systems from other brands using the same standard outlet format\n\nThat makes it a practical upgrade whether you already own a filtration system or are buying one separately.\n\n## Why This Solves the Second-Tap-Hole Problem\n\nTraditional under-sink filtration setups often use a separate drinking-water tap beside the kitchen mixer. On stone benchtops, single-hole sinks and new kitchens, that means another hole, another fixture and more visual clutter.\n\nThis 3-way mixer combines normal hot/cold water and filtered drinking water into one tap body, so you can keep a clean single-fixture sink area.\n\n## Where This Tap Fits\n\n- Existing filtered-water systems using a standard 1/4\" outlet\n- Customers who already own a non-Enviro Aqua filtration system\n- Kitchen renovations where you want filtered water without drilling a second tap hole\n- Stone benchtops and single-hole sinks where an extra drinking-water tap is impractical\n- New kitchen builds wanting a clean single-fixture bench\n- Upgrades from a separate filter tap to a cleaner integrated setup",
+    "shortDescription": "Brushed Gold 3-way kitchen mixer delivering hot, cold and filtered water from one tap. Compatible with standard 1/4\" filter connections. WaterMark licence 032200.",
+    "features": [
+      "Hot, cold and filtered water through one kitchen mixer",
+      "All required connection fittings included for a standard installation",
+      "Works with compatible systems using a standard 1/4\" filtered-water connection",
+      "Not tied to Enviro Aqua filtration systems or a single filter brand",
+      "No separate drinking-water tap or second bench hole required",
+      "Dedicated filtered-water pathway separated from the hot/cold mixer supply",
+      "Finish: Brushed Gold",
+      "WaterMark certified to AS 3718:2021"
+    ],
+    "fullSpecs": [
+      {
+        "label": "Type",
+        "value": "3-way filtered kitchen mixer tap"
+      },
+      {
+        "label": "Operation",
+        "value": "Hot, Cold, Filtered"
+      },
+      {
+        "label": "Finish",
+        "value": "Brushed Gold"
+      },
+      {
+        "label": "Body material",
+        "value": "Brass"
+      },
+      {
+        "label": "RO compatibility",
+        "value": "Standard 1/4\""
+      },
+      {
+        "label": "Installation fittings",
+        "value": "Included"
+      },
+      {
+        "label": "Lead Free",
+        "value": "Yes"
+      }
+    ],
+    "headlineSpecs": [
+      {
+        "label": "Function",
+        "value": "Hot / cold / filtered"
+      },
+      {
+        "label": "Filter connection",
+        "value": "Standard 1/4\""
+      },
+      {
+        "label": "Fittings",
+        "value": "Included"
+      }
+    ],
+    "seo": {
+      "title": "3-Way Filtered Kitchen Mixer Tap | Brushed Gold | WaterMark",
+      "description": "Brushed Gold 3-way filtered kitchen tap for hot, cold and filtered water. WaterMark licence 032200. Compatible with standard 1/4-inch filter connections."
+    }
+  },
+  "under-sink-water-filter-5-stage-reverse-osmosis-system": {
+    "seo": {
+      "title": "5 Stage Reverse Osmosis Water Filter System | Under Sink RO Australia",
+      "description": "5-stage under-sink reverse osmosis water filter system for Australian homes. Sediment, GAC, carbon block, TFC RO membrane, post-carbon polish and 12L tank."
+    }
+  },
+  "under-sink-water-filter-6-stage-reverse-osmosis-system": {
+    "seo": {
+      "title": "6-Stage RO Under-Sink Filter - With Alkaline Mineral Stage",
+      "description": "6-stage RO system: PP sediment, GAC, carbon block, TFC RO membrane, coconut post-carbon, alkaline. 12 L pressure tank. Re-mineralised, pH-balanced RO water."
+    }
+  },
+  "under-sink-water-filter-2-stage-sediment-carbon": {
+    "description": "A complete 2-stage under-sink water filter kit - the simplest, most cost-effective drinking-water filtration option. The 2-stage configuration handles the two contaminant categories that matter most for taste and basic safety: sediment (sand, dirt, rust particles) and chlorine (the chemical responsible for the swimming-pool smell and taste of treated mains water). For households on reasonable-quality municipal water who don't need fluoride or heavy-metal reduction, this is the right tier.\n\n## Two-Stage Filtration\n\n- **Stage 1 - 5 micron PP spun sediment filter:** captures sand, dirt, rust, and visible particulate from the feed water. The first line of defence; protects the carbon stage and the system fittings from sediment clogging.\n- **Stage 2 - 5 micron carbon block filter:** removes chlorine, taste, odour, and a range of organic chemical contaminants. The dense carbon block construction provides better contact time and finer filtration than loose granular carbon.\n\nBoth cartridges are standard 10\" × 2.5\" format - the most widely-stocked size in Australia.\n\n## What's Included\n\nA complete professional installation kit, no extra parts to source:\n\n- Twin filter housing system with 1/4\" ports\n- 5 micron PP sediment cartridge (starter)\n- 5 micron carbon block cartridge (starter)\n- Stainless steel filter faucet\n- 1/2\" threaded inlet block and valve\n- 2 m of 1/4\" tubing (white)\n- Pressure-reducing valve (protects the filter housings from high mains pressure)\n- Quick-connect hose fittings\n- Opening spanner for cartridge changes\n\n## professional installation or Plumber\n\nA reasonably handy homeowner can install this in 1-2 hours: connect to the cold supply line under the sink, mount the filter bracket, drill a tap hole if your bench doesn't have one, run tubing. The included pressure-reducing valve protects the housings from high-pressure mains supplies.\n\nIf you'd rather have a licensed plumber do the work, the install is straightforward and shouldn't take longer than an hour of plumber time.\n\n## Where This Tier Fits in the Range\n\n- **2-stage (this product):** sediment + carbon - best for chlorine and taste\n- **[3-stage with alkaline](/water-filters/under-sink/under-sink-water-filter-3-stage-sediment-carbon-alkaline/):** adds re-mineralisation and pH lift\n- **[5-stage reverse osmosis](/water-filters/reverse-osmosis/under-sink-water-filter-5-stage-reverse-osmosis-system/):** adds GAC pre-treatment, a TFC RO membrane, and post-carbon polishing for much broader dissolved-contaminant reduction\n- **[6-stage alkaline reverse osmosis](/water-filters/reverse-osmosis/under-sink-water-filter-6-stage-reverse-osmosis-system/):** adds alkaline remineralisation after the 5-stage RO process\n\n## Service Interval\n\nReplace cartridges every 6-12 months depending on water quality. Replacement cartridges are stocked individually - the [5 micron PP sediment](/polypropylene-sediment-water-filter-pp-5-micron-10-x-2-5/) and [5 micron coconut carbon block](/coconut-activated-carbon-water-filter-cto-5-micron-10-x-2-5/) - or as a [twin pack](/twin-pair-of-water-filter-cartridges-carbon-cto-plus-sediment-pp-10-x-2-5-5-micr/).\n\n## What This System Targets\n\nThis multi-stage system combines **sediment filtration** with **activated carbon**. It is therefore suited to reducing suspended dirt, sand, silt and rust, while also improving chlorine, taste and odour and reducing some organic compounds.\n\n**It is not a true water softener and it is not a microbiological disinfection system.** Hardness minerals such as calcium and magnesium require ion-exchange softening or membrane treatment, while bacteria, viruses and parasites require an appropriately validated membrane or UV/disinfection stage.",
+    "seo": {
+      "title": "2-Stage Under-Sink Water Filter - Sediment + Carbon, Complete Kit",
+      "description": "2-stage under-sink filter: 5 micron PP sediment + 5 micron carbon block. Includes stainless steel faucet, fittings, tubing, pressure-reducing valve."
+    }
+  },
+  "under-sink-water-filter-3-stage-sediment-carbon-alkaline": {
+    "description": "A 3-stage under-sink water filter that adds an **alkaline mineral stage** to the standard sediment-and-carbon configuration - the right tier for owners who want chlorine reduction *and* the mineral profile of natural spring water at the tap, without stepping up to the cost and complexity of a reverse osmosis system.\n\n## Three-Stage Filtration\n\n- **Stage 1 - 5 micron PP spun sediment filter:** captures sand, dirt, rust, and visible particulate. Protects the carbon stage and the alkaline media downstream.\n- **Stage 2 - 5 micron carbon block:** removes chlorine, taste, odour, and a range of organic chemical contaminants. Higher contact time than granular carbon.\n- **Stage 3 - Alkaline mineral cartridge:** introduces calcium, magnesium, and other minerals back into the water and lifts pH from neutral toward slightly alkaline. The result is filtered water with the mouthfeel of mineral water rather than the flat taste some people perceive in heavily-purified water.\n\nAll cartridges in standard 10\" × 2.5\" format - the most widely-stocked Australian filter size.\n\n## When the 3-Stage Makes Sense vs RO\n\n- **3-stage (this product):** sediment, chlorine, taste, and mineral enhancement. Doesn't reduce fluoride, dissolved solids, or heavy metals.\n- **[5-stage reverse osmosis](/water-filters/reverse-osmosis/under-sink-water-filter-5-stage-reverse-osmosis-system/):** uses sediment, GAC, carbon block, a TFC RO membrane, and post-carbon polishing for substantially broader dissolved-contaminant reduction.\n- **[6-stage alkaline reverse osmosis](/water-filters/reverse-osmosis/under-sink-water-filter-6-stage-reverse-osmosis-system/):** adds an alkaline mineral stage after RO if you want remineralisation as well as reverse-osmosis treatment.\n\nIf your concern is taste and chlorine, and you want the perceived benefit of mineralised water, the 3-stage gets you there. If you're targeting fluoride or specific contaminant reduction, step up to RO.\n\n## What's Included\n\nA complete DIY kit:\n\n- Triple housing filter system with 1/4\" ports\n- 5 micron PP sediment cartridge (starter)\n- 5 micron carbon block cartridge (starter)\n- Alkaline mineral cartridge (starter)\n- Stainless steel filter faucet\n- 1/2\" threaded inlet block and valve\n- 2 m of 1/4\" tubing (white)\n- Pressure-reducing valve\n- Quick-connect hose fittings\n- Opening spanner for cartridge changes\n\n## Install\n\nprofessional installation for handy homeowners (1-2 hours), or a licensed plumber. Connects to the cold water supply line under the sink. Tap hole drilling required if the bench doesn't already have one.\n\n## Service Interval\n\nReplace the sediment and carbon cartridges every 6-12 months on typical Australian town water. The alkaline cartridge typically lasts 12 months or 1500 gallons - whichever comes first. Replacement cartridges available individually or as a configured set.\n\n## What This System Targets\n\nThis multi-stage system combines **sediment filtration** with **activated carbon**. It is therefore suited to reducing suspended dirt, sand, silt and rust, while also improving chlorine, taste and odour and reducing some organic compounds.\n\n**It is not a true water softener and it is not a microbiological disinfection system.** Hardness minerals such as calcium and magnesium require ion-exchange softening or membrane treatment, while bacteria, viruses and parasites require an appropriately validated membrane or UV/disinfection stage.",
+    "seo": {
+      "title": "3-Stage Under-Sink Filter - Sediment + Carbon + Alkaline",
+      "description": "3-stage under-sink filter: 5 micron PP sediment, 5 micron carbon block, alkaline mineral cartridge. Re-mineralised filtered water with pH lift. Stainless faucet."
+    }
+  },
+  "under-sink-water-filter-4-stage-alkaline-stainless-steel-tap": {
+    "seo": {
+      "title": "4 Stage Under Sink Water Filter with Alkaline Stage & Stainless Steel Tap",
+      "description": "Four-stage under-sink drinking water filtration system with alkaline finishing stage and dedicated stainless steel tap. Shop Enviro Aqua."
+    }
+  }
+}

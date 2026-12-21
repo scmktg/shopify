@@ -48,6 +48,8 @@ export interface WatermarkInfo {
   status: WatermarkStatus;
   licenceNumber: string | null;
   certifier: string | null;
+  specificationNumber?: string | null;
+  manufacturerModel?: string | null;
   /** ISO date `YYYY-MM-DD`. */
   validUntil: string | null;
 }

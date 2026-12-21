@@ -39,8 +39,7 @@ export function ThreeWayTapSalesSections({ content, finishShowcase, finish }: { 
   const dimensionLabels = new Set<string>(SHARED_DIMENSIONS.map((row) => row.label.toLowerCase()));
   const excludedLabels = new Set([
     'sku', 'body material', 'material', 'tap mounting hole', 'tap mounting hole size',
-    'system requirement', 'watermark certified', 'watermark licence',
-    'watermark licence number', 'lead free', ...dimensionLabels,
+    'system requirement', ...dimensionLabels,
   ]);
   const specs = [
     { label: 'Body material', value: 'Brass' },
@@ -55,9 +54,6 @@ export function ThreeWayTapSalesSections({ content, finishShowcase, finish }: { 
           default: return row;
         }
       }),
-    { label: 'WaterMark Certified', value: 'Yes' },
-    { label: 'Lead Free', value: 'Yes' },
-    { label: 'WaterMark Licence', value: '032200' },
   ];
 
   const specRowClass = 'grid min-h-14 grid-cols-2 items-center gap-4 border-b border-black/10 py-4 text-sm leading-6';

@@ -17,12 +17,12 @@ const PAGE_SIZE = 48;
 const PATH = '/watermark-certified';
 const TITLE = 'WaterMark Certified Products';
 const INTRO =
-  'Products on this page are recorded in our catalogue as WaterMark certified. Look for the red WaterMark Certified badge and check the product Compliance section; licence details are displayed where they are held in our current records, with the official WaterMark Product Database available for independent verification.';
+  'Browse products with active, model-level WaterMark records. Licence details are shown on each product page. Confirm the exact supplied model, certification scope and applicable installation requirements before installation.';
 
 export const metadata: Metadata = {
   title: `${TITLE} | Australian Mains-Connected Water Filtration`,
   description:
-    'Browse every WaterMark certified product we stock. Filters, taps, toilets, and fittings approved for connection to Australian mains water supply.',
+    'Browse products with verified WaterMark model records, licence numbers and applicable product standards.',
   alternates: { canonical: PATH },
 };
 
@@ -62,10 +62,7 @@ export default async function WatermarkCertifiedPage() {
               aria-hidden="true"
             />
             <p>
-              We stock both WaterMark certified and non-certified products.
-              Non-certified products are legal for off-mains use (rainwater,
-              bore water, caravans, off-grid systems) and are clearly labelled
-              on the product page.{' '}
+              Certification requirements depend on the exact product and installation. Do not infer an exemption from the water source, the product location or the absence of a licence number. Ask a licensed plumber.{' '}
               <Link
                 href="/help/watermark-certification-explained/"
                 className="font-medium underline underline-offset-4 hover:text-black"

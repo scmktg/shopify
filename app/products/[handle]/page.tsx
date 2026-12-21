@@ -11,6 +11,8 @@ import { ProductDeliveryInsights } from '@/components/product/ProductDeliveryIns
 import { ProductViewTracker } from '@/components/analytics/ProductViewTracker';
 import { JsonLdScript } from '@/lib/seo/JsonLdScript';
 import { absoluteUrl } from '@/lib/seo/siteUrl';
+import { WatermarkBadge } from '@/components/product/WatermarkBadge';
+const { getVerifiedWatermarkRecord } = require('@/lib/products/watermark-register.cjs') as { getVerifiedWatermarkRecord: (handle: string) => { entry: { publicNote: string }, licence: string, model: string, certificate: { standard: string } } | null };
 
 export const revalidate = 300;
 
@@ -48,6 +50,7 @@ export default async function ShopifyProductPage({ params, searchParams }: Props
   if (!product.variants.length) notFound();
 
   const variantId = (await searchParams)?.variant ?? null;
+  const watermark = getVerifiedWatermarkRecord(product.handle);
   const imageUrls = product.images.map(image => image.url);
   const anyAvailable = product.variants.some(variant => variant.availableForSale);
   const schema = {
@@ -92,6 +95,12 @@ export default async function ShopifyProductPage({ params, searchParams }: Props
               <h1 className="text-[1.8rem] font-semibold leading-tight tracking-tight text-black md:text-[2.2rem]">
                 {product.title}
               </h1>
+              {watermark && (
+                <div className="mt-4 space-y-2">
+                  <WatermarkBadge href="/watermark-certified/" />
+                  <p className="text-sm text-black/65">{watermark.entry.publicNote}</p>
+                </div>
+              )}
               <VariantPurchaseControls fallbackPrice={product.priceRange.minVariantPrice} showDispatchCountdown={false} />
               <ProductDeliveryInsights
                 tier={product.metafields.shipping_tier ?? 'T1'}

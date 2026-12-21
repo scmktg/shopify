@@ -132,8 +132,8 @@ export function WholeHouseFilterDetails({ content, images }: { content: ProductC
           <div className="border border-black/10 p-5 sm:p-7">
             <ShieldCheck size={26} strokeWidth={1.6} aria-hidden="true" />
             <h3 className="mt-4 text-xl font-semibold tracking-tight">WaterMark certification</h3>
-            <p className="mt-3 text-sm leading-6 text-black/65">The system is listed as WaterMark certified. Have your licensed plumber confirm suitability and the specific installation requirements for your home.</p>
-            <Link href="/watermark-certified/" className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-brand-blue hover:underline underline-offset-4">About WaterMark <ArrowUpRight size={16} aria-hidden="true" /></Link>
+            <p className="mt-3 text-sm leading-6 text-black/65">{content.compliance?.note ?? 'Contact us for current documentation before installation.'}</p>
+            <Link href="/help/watermark-certification-explained/" className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-brand-blue hover:underline underline-offset-4">About WaterMark <ArrowUpRight size={16} aria-hidden="true" /></Link>
           </div>
           <div className="border border-black/10 p-5 sm:p-7">
             <Wrench size={26} strokeWidth={1.6} aria-hidden="true" />

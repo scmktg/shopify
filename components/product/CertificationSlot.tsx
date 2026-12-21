@@ -27,7 +27,7 @@ interface CertificationSlotProps {
  */
 export function CertificationSlot({ content, hideCertifiedBadge = false }: CertificationSlotProps) {
   const wm = content.compliance?.watermark ?? null;
-  const wmkCertified = wm?.status === 'certified';
+  const wmkCertified = wm?.status === 'certified' && Boolean(wm.licenceNumber);
   const wmkPending = wm?.status === 'pending';
   const leadFree = isLeadFree(content);
 
@@ -42,11 +42,11 @@ export function CertificationSlot({ content, hideCertifiedBadge = false }: Certi
         {wmkPending && (
           <span
             role="img"
-            aria-label="WaterMark certification pending"
+            aria-label="WaterMark verification incomplete"
             className="inline-flex items-center gap-2 rounded-md border border-amber-300 bg-amber-50 px-4 py-2 text-sm font-semibold text-amber-900"
           >
             <ShieldAlert className="h-4 w-4" aria-hidden="true" />
-            WaterMark Pending
+            WaterMark status unverified
           </span>
         )}
         {leadFree && <LeadFreeBadge />}
@@ -61,6 +61,8 @@ function formatCaption(
 ): string | null {
   const parts: string[] = [];
   if (wm.licenceNumber) parts.push(`Licence ${wm.licenceNumber}`);
+  if (wm.specificationNumber) parts.push(wm.specificationNumber);
+  if (wm.manufacturerModel) parts.push(`Model ${wm.manufacturerModel}`);
   if (wm.certifier) parts.push(wm.certifier);
   if (wm.validUntil) {
     const formatted = new Intl.DateTimeFormat('en-AU', {

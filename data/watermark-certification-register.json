@@ -1,0 +1,804 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-21",
+  "description": "Official WaterMark registry model matches and evidence status for the 40 reviewed active products. Verified denotes an active model match; pending denotes verification incomplete, not an application for certification. Physical stock marking and installation suitability still require confirmation.",
+  "certificates": {
+    "023484": {
+      "holder": "Enviro Aqua Pty Ltd",
+      "certifier": "Pro-Switch Pty Ltd",
+      "standard": "WMTS-105:2016",
+      "validUntil": "2030-12-22",
+      "source": "https://watermark.abcb.gov.au/product-search/certificate/023484?search=Enviro+Aqua&product_status=active&certificate_status=active&page_size=25&view=list"
+    },
+    "032200": {
+      "holder": "Xiamen Sembowell Industries Co., Ltd",
+      "certifier": "IAPMO Oceania Pty. Ltd.",
+      "standard": "AS 3718:2021",
+      "validUntil": "2031-12-22",
+      "source": "https://watermark.abcb.gov.au/product-search/certificate/032200?search=201.12&product_status=active&certificate_status=active&page_size=25&view=list"
+    },
+    "074514": {
+      "holder": "WENZHOU HAIJUN SANITARY HARDWARE CO., LTD",
+      "certifier": "ApprovalMark International Pty Ltd",
+      "standard": "AS 3718:2021",
+      "validUntil": "2030-12-25",
+      "source": "https://watermark.abcb.gov.au/product-search/certificate/074514?search=81H09&product_status=active&certificate_status=active&page_size=25&view=list"
+    },
+    "074752": {
+      "holder": "WENZHOU HAIJUN SANITARY HARDWARE CO., LTD",
+      "certifier": "ApprovalMark International Pty Ltd",
+      "standard": "AS/NZS 3662:2005",
+      "validUntil": "2027-09-28",
+      "source": "https://watermark.abcb.gov.au/product-search/certificate/074752?search=86H62&product_status=active&certificate_status=active&page_size=25&view=list"
+    },
+    "026775": {
+      "holder": "GUANGDONG YINGJIE SANITARY WARE TECHNOLOGY CO.,LTD",
+      "certifier": "SAI GLOBAL CERTIFICATION SERVICES PTY LTD",
+      "standard": "AS 1172.1:2014; AS 1172.2:2014",
+      "validUntil": "2027-06-12",
+      "source": "https://watermark.abcb.gov.au/product-search/certificate/026775?search=026775&product_status=active&certificate_status=active&page_size=25&view=list"
+    },
+    "026168": {
+      "holder": "Chaozhou Honli Sanitary Ware Technical Company Limited",
+      "certifier": "SAI GLOBAL CERTIFICATION SERVICES PTY LTD",
+      "standard": "AS 1172.1:2014; AS 1172.2:2014",
+      "validUntil": "2031-10-13",
+      "source": "https://watermark.abcb.gov.au/product-search/certificate/026168?search=2131A&product_status=active&certificate_status=active&page_size=25&view=list"
+    }
+  },
+  "products": {
+    "commercial-rust-free-filtered-cold-water-bubbler-wm": {
+      "title": "HDPE Drinking Fountain & Water Bubbler with Tap | Chilled & Filtered | 20L/hr",
+      "status": "certified",
+      "classification": "verified_own",
+      "evidence": [
+        {
+          "licence": "023484",
+          "model": "YL-600P",
+          "source": "https://watermark.abcb.gov.au/product-search/product/1068081?search=Enviro+Aqua&product_status=active&certificate_status=active&page_size=25&view=list"
+        }
+      ],
+      "publicNote": "Enviro Aqua model YL-600P is WaterMark certified under Certificate 023484 to WMTS-105:2016, issued by Pro-Switch Pty Ltd, valid until 22 December 2030. Verify the exact supplied model and have your licensed plumber confirm site-specific installation requirements."
+    },
+    "commercial-stainless-steel-filtered-cold-water-bubbler-round-wm": {
+      "title": "Round Stainless Steel Drinking Fountain & Water Bubbler | Chilled & Filtered | 20L/hr",
+      "status": "certified",
+      "classification": "verified_own",
+      "evidence": [
+        {
+          "licence": "023484",
+          "model": "YL-600R",
+          "source": "https://watermark.abcb.gov.au/product-search/product/1068091?search=Enviro+Aqua&product_status=active&certificate_status=active&page_size=25&view=list"
+        }
+      ],
+      "publicNote": "Enviro Aqua model YL-600R is WaterMark certified under Certificate 023484 to WMTS-105:2016, issued by Pro-Switch Pty Ltd, valid until 22 December 2030. Verify the exact supplied model and have your licensed plumber confirm site-specific installation requirements."
+    },
+    "commercial-water-bubbler-filtered-stainless-steel-watermark-certified-square-des": {
+      "title": "Stainless Steel Drinking Fountain & Water Bubbler with Tap | Chilled & Filtered | 20L/hr",
+      "status": "certified",
+      "classification": "verified_own",
+      "evidence": [
+        {
+          "licence": "023484",
+          "model": "YL-600C",
+          "source": "https://watermark.abcb.gov.au/product-search/product/1068086?search=Enviro+Aqua&product_status=active&certificate_status=active&page_size=25&view=list"
+        }
+      ],
+      "publicNote": "Enviro Aqua model YL-600C is WaterMark certified under Certificate 023484 to WMTS-105:2016, issued by Pro-Switch Pty Ltd, valid until 22 December 2030. Verify the exact supplied model and have your licensed plumber confirm site-specific installation requirements."
+    },
+    "stainless-steel-under-counter-drinking-water-chiller-plus-stainless-steel-tap": {
+      "title": "Stainless Steel Under-Counter Water Chiller",
+      "status": "certified",
+      "classification": "verified_own",
+      "evidence": [
+        {
+          "licence": "023484",
+          "model": "NT-05",
+          "source": "https://watermark.abcb.gov.au/product-search/product/1068096?search=Enviro+Aqua&product_status=active&certificate_status=active&page_size=25&view=list"
+        }
+      ],
+      "publicNote": "Enviro Aqua model NT-05 is WaterMark certified under Certificate 023484 to WMTS-105:2016, issued by Pro-Switch Pty Ltd, valid until 22 December 2030. Verify the exact supplied model and have your licensed plumber confirm site-specific installation requirements."
+    },
+    "complete-bathroom-package-1b-matte-black-watermark-certified-wels-rated": {
+      "title": "Complete Bathroom Package | 1B | Matte Black | WaterMark",
+      "status": "pending",
+      "classification": "components_matched_package_unverified",
+      "evidence": [
+        {
+          "licence": "074514",
+          "model": "81H55",
+          "source": "https://watermark.abcb.gov.au/product-search/product/209546?search=81H55&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Basin mixer model family"
+        },
+        {
+          "licence": "074752",
+          "model": "86H62",
+          "source": "https://watermark.abcb.gov.au/product-search/product/350056?search=86H62&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Shower set model family"
+        },
+        {
+          "licence": "026775",
+          "model": "YJ-8380",
+          "source": "https://watermark.abcb.gov.au/product-search/product/384436?search=026775&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Toilet pan; check exact cistern and other applicable components"
+        }
+      ],
+      "publicNote": "The supplier-listed basin mixer (HAIJUN 81H55, licence 074514), shower set (HAIJUN 86H62, licence 074752) and toilet pan (YINGJIE YJ-8380, licence 026775) match active WaterMark records. Certification of the complete package, including the exact supplied cistern and other applicable components, has not yet been verified. Contact us and have your licensed plumber confirm the supplied components and installation requirements before purchase or installation. The referenced models are registered under WELS T30756 (4 stars, 7.5 L/min), S16794 (3 stars, 9 L/min, combination shower) and L07489 (4 stars, 3.5 L/flush average). Confirm the supplied variants against those records.",
+      "wels": {
+        "status": "component_model_matches",
+        "registrations": [
+          "T30756",
+          "S16794",
+          "L07489"
+        ],
+        "validUntil": "2028-07-22"
+      }
+    },
+    "complete-bathroom-package-1c-polished-chrome-watermark-certified-wels-rated": {
+      "title": "Complete Bathroom Package | 1C | Polished Chrome | WaterMark",
+      "status": "pending",
+      "classification": "components_matched_package_unverified",
+      "evidence": [
+        {
+          "licence": "074514",
+          "model": "81H55",
+          "source": "https://watermark.abcb.gov.au/product-search/product/209546?search=81H55&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Basin mixer model family"
+        },
+        {
+          "licence": "074752",
+          "model": "86H62",
+          "source": "https://watermark.abcb.gov.au/product-search/product/350056?search=86H62&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Shower set model family"
+        },
+        {
+          "licence": "026775",
+          "model": "YJ-8380",
+          "source": "https://watermark.abcb.gov.au/product-search/product/384436?search=026775&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Toilet pan; check exact cistern and other applicable components"
+        }
+      ],
+      "publicNote": "The supplier-listed basin mixer (HAIJUN 81H55, licence 074514), shower set (HAIJUN 86H62, licence 074752) and toilet pan (YINGJIE YJ-8380, licence 026775) match active WaterMark records. Certification of the complete package, including the exact supplied cistern and other applicable components, has not yet been verified. Contact us and have your licensed plumber confirm the supplied components and installation requirements before purchase or installation. The referenced models are registered under WELS T30756 (4 stars, 7.5 L/min), S16794 (3 stars, 9 L/min, combination shower) and L07489 (4 stars, 3.5 L/flush average). Confirm the supplied variants against those records.",
+      "wels": {
+        "status": "component_model_matches",
+        "registrations": [
+          "T30756",
+          "S16794",
+          "L07489"
+        ],
+        "validUntil": "2028-07-22"
+      }
+    },
+    "complete-bathroom-package-1g-brushed-gold-watermark-certified-wels-rated": {
+      "title": "Complete Bathroom Package | 1G | Brushed Gold | WaterMark",
+      "status": "pending",
+      "classification": "components_matched_package_unverified",
+      "evidence": [
+        {
+          "licence": "074514",
+          "model": "81H55",
+          "source": "https://watermark.abcb.gov.au/product-search/product/209546?search=81H55&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Basin mixer model family"
+        },
+        {
+          "licence": "074752",
+          "model": "86H62",
+          "source": "https://watermark.abcb.gov.au/product-search/product/350056?search=86H62&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Shower set model family"
+        },
+        {
+          "licence": "026775",
+          "model": "YJ-8380",
+          "source": "https://watermark.abcb.gov.au/product-search/product/384436?search=026775&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Toilet pan; check exact cistern and other applicable components"
+        }
+      ],
+      "publicNote": "The supplier-listed basin mixer (HAIJUN 81H55, licence 074514), shower set (HAIJUN 86H62, licence 074752) and toilet pan (YINGJIE YJ-8380, licence 026775) match active WaterMark records. Certification of the complete package, including the exact supplied cistern and other applicable components, has not yet been verified. Contact us and have your licensed plumber confirm the supplied components and installation requirements before purchase or installation. The referenced models are registered under WELS T30756 (4 stars, 7.5 L/min), S16794 (3 stars, 9 L/min, combination shower) and L07489 (4 stars, 3.5 L/flush average). Confirm the supplied variants against those records.",
+      "wels": {
+        "status": "component_model_matches",
+        "registrations": [
+          "T30756",
+          "S16794",
+          "L07489"
+        ],
+        "validUntil": "2028-07-22"
+      }
+    },
+    "complete-bathroom-package-2b-matte-black-watermark-certified-wels-rated": {
+      "title": "Complete Bathroom Package | 2B | Matte Black | WaterMark",
+      "status": "pending",
+      "classification": "components_matched_package_unverified",
+      "evidence": [
+        {
+          "licence": "074514",
+          "model": "81H55",
+          "source": "https://watermark.abcb.gov.au/product-search/product/209546?search=81H55&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Basin mixer model family"
+        },
+        {
+          "licence": "074752",
+          "model": "86H62",
+          "source": "https://watermark.abcb.gov.au/product-search/product/350056?search=86H62&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Shower set model family"
+        },
+        {
+          "licence": "026775",
+          "model": "YJ-8380",
+          "source": "https://watermark.abcb.gov.au/product-search/product/384436?search=026775&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Toilet pan; check exact cistern and other applicable components"
+        }
+      ],
+      "publicNote": "The supplier-listed basin mixer (HAIJUN 81H55, licence 074514), shower set (HAIJUN 86H62, licence 074752) and toilet pan (YINGJIE YJ-8380, licence 026775) match active WaterMark records. Certification of the complete package, including the exact supplied cistern and other applicable components, has not yet been verified. Contact us and have your licensed plumber confirm the supplied components and installation requirements before purchase or installation. The referenced models are registered under WELS T30756 (4 stars, 7.5 L/min), S16794 (3 stars, 9 L/min, combination shower) and L07489 (4 stars, 3.5 L/flush average). Confirm the supplied variants against those records.",
+      "wels": {
+        "status": "component_model_matches",
+        "registrations": [
+          "T30756",
+          "S16794",
+          "L07489"
+        ],
+        "validUntil": "2028-07-22"
+      }
+    },
+    "complete-bathroom-package-2c-polished-chrome-watermark-certified-wels-rated": {
+      "title": "Complete Bathroom Package | 2C | Polished Chrome | WaterMark",
+      "status": "pending",
+      "classification": "components_matched_package_unverified",
+      "evidence": [
+        {
+          "licence": "074514",
+          "model": "81H55",
+          "source": "https://watermark.abcb.gov.au/product-search/product/209546?search=81H55&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Basin mixer model family"
+        },
+        {
+          "licence": "074752",
+          "model": "86H62",
+          "source": "https://watermark.abcb.gov.au/product-search/product/350056?search=86H62&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Shower set model family"
+        },
+        {
+          "licence": "026775",
+          "model": "YJ-8380",
+          "source": "https://watermark.abcb.gov.au/product-search/product/384436?search=026775&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Toilet pan; check exact cistern and other applicable components"
+        }
+      ],
+      "publicNote": "The supplier-listed basin mixer (HAIJUN 81H55, licence 074514), shower set (HAIJUN 86H62, licence 074752) and toilet pan (YINGJIE YJ-8380, licence 026775) match active WaterMark records. Certification of the complete package, including the exact supplied cistern and other applicable components, has not yet been verified. Contact us and have your licensed plumber confirm the supplied components and installation requirements before purchase or installation. The referenced models are registered under WELS T30756 (4 stars, 7.5 L/min), S16794 (3 stars, 9 L/min, combination shower) and L07489 (4 stars, 3.5 L/flush average). Confirm the supplied variants against those records.",
+      "wels": {
+        "status": "component_model_matches",
+        "registrations": [
+          "T30756",
+          "S16794",
+          "L07489"
+        ],
+        "validUntil": "2028-07-22"
+      }
+    },
+    "complete-bathroom-package-2g-brushed-gold-watermark-certified-wels-rated": {
+      "title": "Complete Bathroom Package | 2G | Brushed Gold | WaterMark",
+      "status": "pending",
+      "classification": "components_matched_package_unverified",
+      "evidence": [
+        {
+          "licence": "074514",
+          "model": "81H55",
+          "source": "https://watermark.abcb.gov.au/product-search/product/209546?search=81H55&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Basin mixer model family"
+        },
+        {
+          "licence": "074752",
+          "model": "86H62",
+          "source": "https://watermark.abcb.gov.au/product-search/product/350056?search=86H62&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Shower set model family"
+        },
+        {
+          "licence": "026775",
+          "model": "YJ-8380",
+          "source": "https://watermark.abcb.gov.au/product-search/product/384436?search=026775&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Toilet pan; check exact cistern and other applicable components"
+        }
+      ],
+      "publicNote": "The supplier-listed basin mixer (HAIJUN 81H55, licence 074514), shower set (HAIJUN 86H62, licence 074752) and toilet pan (YINGJIE YJ-8380, licence 026775) match active WaterMark records. Certification of the complete package, including the exact supplied cistern and other applicable components, has not yet been verified. Contact us and have your licensed plumber confirm the supplied components and installation requirements before purchase or installation. The referenced models are registered under WELS T30756 (4 stars, 7.5 L/min), S16794 (3 stars, 9 L/min, combination shower) and L07489 (4 stars, 3.5 L/flush average). Confirm the supplied variants against those records.",
+      "wels": {
+        "status": "component_model_matches",
+        "registrations": [
+          "T30756",
+          "S16794",
+          "L07489"
+        ],
+        "validUntil": "2028-07-22"
+      }
+    },
+    "complete-bathroom-package-3b-matte-black-watermark-certified-wels-rated": {
+      "title": "Complete Bathroom Package | 3B | Matte Black | WaterMark",
+      "status": "pending",
+      "classification": "components_matched_package_unverified",
+      "evidence": [
+        {
+          "licence": "074514",
+          "model": "81H55",
+          "source": "https://watermark.abcb.gov.au/product-search/product/209546?search=81H55&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Basin mixer model family"
+        },
+        {
+          "licence": "074752",
+          "model": "86H62",
+          "source": "https://watermark.abcb.gov.au/product-search/product/350056?search=86H62&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Shower set model family"
+        },
+        {
+          "licence": "026775",
+          "model": "YJ-8380",
+          "source": "https://watermark.abcb.gov.au/product-search/product/384436?search=026775&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Toilet pan; check exact cistern and other applicable components"
+        }
+      ],
+      "publicNote": "The supplier-listed basin mixer (HAIJUN 81H55, licence 074514), shower set (HAIJUN 86H62, licence 074752) and toilet pan (YINGJIE YJ-8380, licence 026775) match active WaterMark records. Certification of the complete package, including the exact supplied cistern and other applicable components, has not yet been verified. Contact us and have your licensed plumber confirm the supplied components and installation requirements before purchase or installation. The referenced models are registered under WELS T30756 (4 stars, 7.5 L/min), S16794 (3 stars, 9 L/min, combination shower) and L07489 (4 stars, 3.5 L/flush average). Confirm the supplied variants against those records.",
+      "wels": {
+        "status": "component_model_matches",
+        "registrations": [
+          "T30756",
+          "S16794",
+          "L07489"
+        ],
+        "validUntil": "2028-07-22"
+      }
+    },
+    "complete-bathroom-package-3c-polished-chrome-watermark-certified-wels-rated": {
+      "title": "Complete Bathroom Package | 3C | Polished Chrome | WaterMark",
+      "status": "pending",
+      "classification": "components_matched_package_unverified",
+      "evidence": [
+        {
+          "licence": "074514",
+          "model": "81H55",
+          "source": "https://watermark.abcb.gov.au/product-search/product/209546?search=81H55&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Basin mixer model family"
+        },
+        {
+          "licence": "074752",
+          "model": "86H62",
+          "source": "https://watermark.abcb.gov.au/product-search/product/350056?search=86H62&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Shower set model family"
+        },
+        {
+          "licence": "026775",
+          "model": "YJ-8380",
+          "source": "https://watermark.abcb.gov.au/product-search/product/384436?search=026775&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Toilet pan; check exact cistern and other applicable components"
+        }
+      ],
+      "publicNote": "The supplier-listed basin mixer (HAIJUN 81H55, licence 074514), shower set (HAIJUN 86H62, licence 074752) and toilet pan (YINGJIE YJ-8380, licence 026775) match active WaterMark records. Certification of the complete package, including the exact supplied cistern and other applicable components, has not yet been verified. Contact us and have your licensed plumber confirm the supplied components and installation requirements before purchase or installation. The referenced models are registered under WELS T30756 (4 stars, 7.5 L/min), S16794 (3 stars, 9 L/min, combination shower) and L07489 (4 stars, 3.5 L/flush average). Confirm the supplied variants against those records.",
+      "wels": {
+        "status": "component_model_matches",
+        "registrations": [
+          "T30756",
+          "S16794",
+          "L07489"
+        ],
+        "validUntil": "2028-07-22"
+      }
+    },
+    "complete-bathroom-package-3g-brushed-gold-watermark-certified-wels-rated": {
+      "title": "Complete Bathroom Package | 3G | Brushed Gold | WaterMark",
+      "status": "pending",
+      "classification": "components_matched_package_unverified",
+      "evidence": [
+        {
+          "licence": "074514",
+          "model": "81H55",
+          "source": "https://watermark.abcb.gov.au/product-search/product/209546?search=81H55&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Basin mixer model family"
+        },
+        {
+          "licence": "074752",
+          "model": "86H62",
+          "source": "https://watermark.abcb.gov.au/product-search/product/350056?search=86H62&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Shower set model family"
+        },
+        {
+          "licence": "026775",
+          "model": "YJ-8380",
+          "source": "https://watermark.abcb.gov.au/product-search/product/384436?search=026775&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Toilet pan; check exact cistern and other applicable components"
+        }
+      ],
+      "publicNote": "The supplier-listed basin mixer (HAIJUN 81H55, licence 074514), shower set (HAIJUN 86H62, licence 074752) and toilet pan (YINGJIE YJ-8380, licence 026775) match active WaterMark records. Certification of the complete package, including the exact supplied cistern and other applicable components, has not yet been verified. Contact us and have your licensed plumber confirm the supplied components and installation requirements before purchase or installation. The referenced models are registered under WELS T30756 (4 stars, 7.5 L/min), S16794 (3 stars, 9 L/min, combination shower) and L07489 (4 stars, 3.5 L/flush average). Confirm the supplied variants against those records.",
+      "wels": {
+        "status": "component_model_matches",
+        "registrations": [
+          "T30756",
+          "S16794",
+          "L07489"
+        ],
+        "validUntil": "2028-07-22"
+      }
+    },
+    "complete-bathroom-package-4b-matte-black-watermark-certified-wels-rated": {
+      "title": "Complete Bathroom Package | 4B | Matte Black | WaterMark",
+      "status": "pending",
+      "classification": "components_matched_package_unverified",
+      "evidence": [
+        {
+          "licence": "074514",
+          "model": "81H55",
+          "source": "https://watermark.abcb.gov.au/product-search/product/209546?search=81H55&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Basin mixer model family"
+        },
+        {
+          "licence": "074752",
+          "model": "86H62",
+          "source": "https://watermark.abcb.gov.au/product-search/product/350056?search=86H62&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Shower set model family"
+        },
+        {
+          "licence": "026775",
+          "model": "YJ-8380",
+          "source": "https://watermark.abcb.gov.au/product-search/product/384436?search=026775&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Toilet pan; check exact cistern and other applicable components"
+        }
+      ],
+      "publicNote": "The supplier-listed basin mixer (HAIJUN 81H55, licence 074514), shower set (HAIJUN 86H62, licence 074752) and toilet pan (YINGJIE YJ-8380, licence 026775) match active WaterMark records. Certification of the complete package, including the exact supplied cistern and other applicable components, has not yet been verified. Contact us and have your licensed plumber confirm the supplied components and installation requirements before purchase or installation. The referenced models are registered under WELS T30756 (4 stars, 7.5 L/min), S16794 (3 stars, 9 L/min, combination shower) and L07489 (4 stars, 3.5 L/flush average). Confirm the supplied variants against those records.",
+      "wels": {
+        "status": "component_model_matches",
+        "registrations": [
+          "T30756",
+          "S16794",
+          "L07489"
+        ],
+        "validUntil": "2028-07-22"
+      }
+    },
+    "complete-bathroom-package-4c-polished-chrome-watermark-certified-wels-rated": {
+      "title": "Complete Bathroom Package | 4C | Polished Chrome | WaterMark",
+      "status": "pending",
+      "classification": "components_matched_package_unverified",
+      "evidence": [
+        {
+          "licence": "074514",
+          "model": "81H55",
+          "source": "https://watermark.abcb.gov.au/product-search/product/209546?search=81H55&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Basin mixer model family"
+        },
+        {
+          "licence": "074752",
+          "model": "86H62",
+          "source": "https://watermark.abcb.gov.au/product-search/product/350056?search=86H62&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Shower set model family"
+        },
+        {
+          "licence": "026775",
+          "model": "YJ-8380",
+          "source": "https://watermark.abcb.gov.au/product-search/product/384436?search=026775&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Toilet pan; check exact cistern and other applicable components"
+        }
+      ],
+      "publicNote": "The supplier-listed basin mixer (HAIJUN 81H55, licence 074514), shower set (HAIJUN 86H62, licence 074752) and toilet pan (YINGJIE YJ-8380, licence 026775) match active WaterMark records. Certification of the complete package, including the exact supplied cistern and other applicable components, has not yet been verified. Contact us and have your licensed plumber confirm the supplied components and installation requirements before purchase or installation. The referenced models are registered under WELS T30756 (4 stars, 7.5 L/min), S16794 (3 stars, 9 L/min, combination shower) and L07489 (4 stars, 3.5 L/flush average). Confirm the supplied variants against those records.",
+      "wels": {
+        "status": "component_model_matches",
+        "registrations": [
+          "T30756",
+          "S16794",
+          "L07489"
+        ],
+        "validUntil": "2028-07-22"
+      }
+    },
+    "complete-bathroom-package-4g-brushed-gold-watermark-certified-wels-rated": {
+      "title": "Complete Bathroom Package | 4G | Brushed Gold | WaterMark",
+      "status": "pending",
+      "classification": "components_matched_package_unverified",
+      "evidence": [
+        {
+          "licence": "074514",
+          "model": "81H55",
+          "source": "https://watermark.abcb.gov.au/product-search/product/209546?search=81H55&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Basin mixer model family"
+        },
+        {
+          "licence": "074752",
+          "model": "86H62",
+          "source": "https://watermark.abcb.gov.au/product-search/product/350056?search=86H62&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Shower set model family"
+        },
+        {
+          "licence": "026775",
+          "model": "YJ-8380",
+          "source": "https://watermark.abcb.gov.au/product-search/product/384436?search=026775&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Toilet pan; check exact cistern and other applicable components"
+        }
+      ],
+      "publicNote": "The supplier-listed basin mixer (HAIJUN 81H55, licence 074514), shower set (HAIJUN 86H62, licence 074752) and toilet pan (YINGJIE YJ-8380, licence 026775) match active WaterMark records. Certification of the complete package, including the exact supplied cistern and other applicable components, has not yet been verified. Contact us and have your licensed plumber confirm the supplied components and installation requirements before purchase or installation. The referenced models are registered under WELS T30756 (4 stars, 7.5 L/min), S16794 (3 stars, 9 L/min, combination shower) and L07489 (4 stars, 3.5 L/flush average). Confirm the supplied variants against those records.",
+      "wels": {
+        "status": "component_model_matches",
+        "registrations": [
+          "T30756",
+          "S16794",
+          "L07489"
+        ],
+        "validUntil": "2028-07-22"
+      }
+    },
+    "12cm-bathroom-mixer-tap-in-polished-chrome": {
+      "title": "Bathroom Mixer Tap | 12cm | Polished Chrome | WaterMark",
+      "status": "pending",
+      "classification": "evidence_required",
+      "evidence": [],
+      "publicNote": "WaterMark certification for this exact product has not yet been verified. Contact us for current product documentation and ask your licensed plumber to confirm suitability and any applicable certification requirements before installation."
+    },
+    "12cm-bathroom-mixer-tap-in-polished-chrome-extended-sprout": {
+      "title": "Bathroom Mixer Tap | 12cm | Extended Spout | Polished Chrome",
+      "status": "pending",
+      "classification": "evidence_required",
+      "evidence": [],
+      "publicNote": "WaterMark certification for this exact product has not yet been verified. Contact us for current product documentation and ask your licensed plumber to confirm suitability and any applicable certification requirements before installation."
+    },
+    "bathroom-mixer-tap-in-polished-chrome-81h09": {
+      "title": "Bathroom Mixer Tap | Polished Chrome | WaterMark",
+      "status": "certified",
+      "classification": "verified_model_match",
+      "evidence": [
+        {
+          "licence": "074514",
+          "model": "81H09-CHR",
+          "source": "https://watermark.abcb.gov.au/product-search/product/350016?search=81H09&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Registered model family *81H09-***"
+        }
+      ],
+      "publicNote": "The HAIJUN model 81H09-CHR matches the active WaterMark model family *81H09-*** under licence 074514 (AS 3718:2021, ApprovalMark International Pty Ltd), with expiry 25 December 2030. WELS registration T40630 is registered to 22 July 2028; 4 stars, 7.5 L/min. Verify the supplied product marking before installation.",
+      "wels": {
+        "registration": "T40630",
+        "status": "registered",
+        "validUntil": "2028-07-22",
+        "model": "81H09-CHR",
+        "stars": 4,
+        "flowLpm": 7.5
+      }
+    },
+    "3-way-filtered-kitchen-tap-for-ro-water-filters-mixer-in-black-nickel-gold-and-c": {
+      "title": "3 Way Filtered Kitchen Mixer Tap in Matte Black",
+      "status": "certified",
+      "classification": "verified_model_match",
+      "evidence": [
+        {
+          "licence": "032200",
+          "model": "201.12",
+          "source": "https://watermark.abcb.gov.au/product-search/product/344631?search=201.12&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Sink mixer with purified-water outlet; optional finishes"
+        }
+      ],
+      "publicNote": "Sembowell/Gohler model 201.12 is listed as WaterMark certified under licence 032200 to AS 3718:2021 (IAPMO Oceania), with the register showing expiry 22 December 2031. The previously recorded WELS registration has expired; please contact us to confirm current WELS registration before ordering.",
+      "wels": {
+        "registration": "T40393",
+        "status": "expired",
+        "validUntil": "2026-07-22",
+        "model": "201.12",
+        "source": "https://wels-public-register.environment.gov.au/"
+      }
+    },
+    "gooseneck-kitchen-mixer-tap-in-polished-chrome": {
+      "title": "Gooseneck Kitchen Mixer Tap | Polished Chrome | WaterMark",
+      "status": "pending",
+      "classification": "evidence_required",
+      "evidence": [],
+      "publicNote": "WaterMark certification for this exact product has not yet been verified. Contact us for current product documentation and ask your licensed plumber to confirm suitability and any applicable certification requirements before installation."
+    },
+    "spring-loaded-tap-kitchen-mixer-in-brushed-nickel": {
+      "title": "Spring-Loaded Kitchen Mixer Tap | Brushed Nickel",
+      "status": "pending",
+      "classification": "evidence_required",
+      "evidence": [],
+      "publicNote": "WaterMark certification for this exact product has not yet been verified. Contact us for current product documentation and ask your licensed plumber to confirm suitability and any applicable certification requirements before installation."
+    },
+    "tall-spring-loaded-kitchen-mixer-with-pull-out-spray-in-polished-chrome": {
+      "title": "Spring-Loaded Kitchen Mixer Tap | Pull-Out Spray | Polished Chrome",
+      "status": "pending",
+      "classification": "evidence_required",
+      "evidence": [],
+      "publicNote": "WaterMark certification for this exact product has not yet been verified. Contact us for current product documentation and ask your licensed plumber to confirm suitability and any applicable certification requirements before installation."
+    },
+    "bathroom-water-saving-round-shower-set-round-rainfall-head-shower-wels-watermark": {
+      "title": "Rainfall Shower System",
+      "status": "pending",
+      "classification": "evidence_required",
+      "evidence": [],
+      "publicNote": "WaterMark certification for this exact product has not yet been verified. Contact us for current product documentation and ask your licensed plumber to confirm suitability and any applicable certification requirements before installation."
+    },
+    "rimless-watermark-back-to-wall-toilet-soft-close-seat-wels-rated-local-pickup-ce": {
+      "title": "Rimless Back-to-Wall Toilet | Soft-Close Seat | WaterMark",
+      "status": "pending",
+      "classification": "evidence_required",
+      "evidence": [
+        {
+          "licence": "026775",
+          "model": "YJ-8380",
+          "source": "https://watermark.abcb.gov.au/product-search/product/384436?search=026775&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Possible model inferred from supplier-listed WELS L07489; confirm exact stocked pan and cistern"
+        }
+      ],
+      "publicNote": "WaterMark certification for this exact product has not yet been verified. Contact us for current product documentation and ask your licensed plumber to confirm suitability and any applicable certification requirements before installation. The supplier lists WELS L07489, which matches registered model YJ-8380; the exact supplied toilet suite and cistern still need verification."
+    },
+    "rimless-watermark-wash-down-toilet-soft-close-seat-wels-rated-local-pickup-centr": {
+      "title": "Rimless Wash-Down Toilet | Soft-Close Seat | WaterMark",
+      "status": "pending",
+      "classification": "evidence_required",
+      "evidence": [],
+      "publicNote": "WaterMark certification for this exact product has not yet been verified. Contact us for current product documentation and ask your licensed plumber to confirm suitability and any applicable certification requirements before installation."
+    },
+    "toilet-rimless-modern-watermark-ceramic-p-trap-commode-modern-2piece-toilet-wels": {
+      "title": "Rimless Ceramic Toilet | P-Trap | 2-Piece | WaterMark",
+      "status": "pending",
+      "classification": "evidence_required",
+      "evidence": [
+        {
+          "licence": "026775",
+          "model": "YJ-8305",
+          "source": "https://watermark.abcb.gov.au/product-search/product/384431?search=026775&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Possible match to supplier item 8305; confirm manufacturer, exact stock and cistern"
+        }
+      ],
+      "publicNote": "WaterMark certification for this exact product has not yet been verified. Contact us for current product documentation and ask your licensed plumber to confirm suitability and any applicable certification requirements before installation."
+    },
+    "wm-3-stages-20-x-4-5-triple-big-blue-whole-house-water-filter-system": {
+      "title": "Whole House Filter | 3 Stage | 20\" x 4.5\" | Stainless | WaterMark",
+      "status": "pending",
+      "classification": "evidence_required",
+      "evidence": [],
+      "publicNote": "The supplier lists this system as WaterMark certified, but the exact model and licence have not yet been independently verified. Contact us for documentation and have your licensed plumber confirm suitability and applicable certification requirements before installation."
+    },
+    "bathroom-wall-basin-sink-shower-mixer-tap-faucet-round-chrome-bath-spout-wels": {
+      "title": "Bathroom Wall Mixer Tap | Round | Chrome | WELS",
+      "status": "pending",
+      "classification": "evidence_required",
+      "evidence": [],
+      "publicNote": "WaterMark certification for this exact product has not yet been verified. Contact us for current product documentation and ask your licensed plumber to confirm suitability and any applicable certification requirements before installation."
+    },
+    "back-to-wall-rimless-dual-flush-ceramic-toilet-suite-soft-close-seat-p-trap-wels": {
+      "title": "Back-to-Wall Rimless Toilet | P-Trap | Dual Flush | WELS",
+      "status": "pending",
+      "classification": "conditional_manufacturer_match",
+      "evidence": [
+        {
+          "licence": "026168",
+          "model": "LT-2131A",
+          "source": "https://watermark.abcb.gov.au/product-search/product/244927?search=2131A&product_status=active&certificate_status=active&page_size=25&view=list"
+        }
+      ],
+      "publicNote": "An active WaterMark record for manufacturer model LT-2131A (licence 026168) has been located. The supplied model is recorded as 2131A; manufacturer and variant matching remain to be confirmed. Contact us and have your licensed plumber verify the supplied components before installation."
+    },
+    "in-wall-concealed-cistern-toilet-rimless-floor-mount-pan-chrome-buttons-wels": {
+      "title": "In-Wall Concealed Cistern Toilet | Rimless | Floor Mount",
+      "status": "pending",
+      "classification": "partial_component_match",
+      "evidence": [
+        {
+          "licence": "026775",
+          "model": "YJ-3380",
+          "source": "https://watermark.abcb.gov.au/product-search/product/384416?search=026775&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Water closet pan only; concealed cistern not established"
+        }
+      ],
+      "publicNote": "The WaterMark register lists the YINGJIE YJ-3380 toilet pan under licence 026775 (AS 1172.1:2014). Coverage of the exact supplied pan and separate concealed cistern is not yet verified. Confirm the cistern, pan, flush specification and installation requirements with our team and your licensed plumber before installation."
+    },
+    "sembowell-pull-out-3way-kitchen-mixer-wels-rated-watermark-certified-aus": {
+      "title": "3 Way Pull Out Filtered Kitchen Mixer Tap in Brushed Nickel",
+      "status": "pending",
+      "classification": "conditional_model_match",
+      "evidence": [
+        {
+          "licence": "032200",
+          "model": "205.2",
+          "source": "https://watermark.abcb.gov.au/product-search/product/904996?search=205.2&product_status=active&certificate_status=active&page_size=25&view=list"
+        }
+      ],
+      "publicNote": "An active WaterMark record for Sembowell/Gohler model 205.2 (licence 032200) has been located; our supplier model is recorded as 205.20. We are confirming the exact model and finish before making a certification claim. Contact us before installation.",
+      "wels": {
+        "registration": "T46861",
+        "status": "registered_model_identity_unconfirmed",
+        "validUntil": "2028-07-22",
+        "model": "205.20",
+        "brand": "KUNPON",
+        "stars": 5,
+        "flowLpm": 6
+      }
+    },
+    "3-way-filtered-kitchen-mixer-tap-stainless-steel-watermark-wels": {
+      "title": "3 Way Filtered Kitchen Mixer Tap in Brushed Nickel",
+      "status": "certified",
+      "classification": "verified_model_match",
+      "evidence": [
+        {
+          "licence": "032200",
+          "model": "201.12",
+          "source": "https://watermark.abcb.gov.au/product-search/product/344631?search=201.12&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Sink mixer with purified-water outlet; optional finishes"
+        }
+      ],
+      "publicNote": "Sembowell/Gohler model 201.12 is listed as WaterMark certified under licence 032200 to AS 3718:2021 (IAPMO Oceania), with the register showing expiry 22 December 2031. The previously recorded WELS registration has expired; please contact us to confirm current WELS registration before ordering.",
+      "wels": {
+        "registration": "T40393",
+        "status": "expired",
+        "validUntil": "2026-07-22",
+        "model": "201.12",
+        "source": "https://wels-public-register.environment.gov.au/"
+      }
+    },
+    "3-way-filtered-kitchen-mixer-tap-polished-chrome-watermark-wels": {
+      "title": "3 Way Filtered Kitchen Mixer Tap in Polished Chrome",
+      "status": "certified",
+      "classification": "verified_model_match",
+      "evidence": [
+        {
+          "licence": "032200",
+          "model": "201.12",
+          "source": "https://watermark.abcb.gov.au/product-search/product/344631?search=201.12&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Sink mixer with purified-water outlet; optional finishes"
+        }
+      ],
+      "publicNote": "Sembowell/Gohler model 201.12 is listed as WaterMark certified under licence 032200 to AS 3718:2021 (IAPMO Oceania), with the register showing expiry 22 December 2031. The previously recorded WELS registration has expired; please contact us to confirm current WELS registration before ordering.",
+      "wels": {
+        "registration": "T40393",
+        "status": "expired",
+        "validUntil": "2026-07-22",
+        "model": "201.12",
+        "source": "https://wels-public-register.environment.gov.au/"
+      }
+    },
+    "3-way-filtered-kitchen-mixer-tap-brushed-gold-watermark-wels": {
+      "title": "3 Way Filtered Kitchen Mixer Tap in Brushed Gold",
+      "status": "certified",
+      "classification": "verified_model_match",
+      "evidence": [
+        {
+          "licence": "032200",
+          "model": "201.12",
+          "source": "https://watermark.abcb.gov.au/product-search/product/344631?search=201.12&product_status=active&certificate_status=active&page_size=25&view=list",
+          "scope": "Sink mixer with purified-water outlet; optional finishes"
+        }
+      ],
+      "publicNote": "Sembowell/Gohler model 201.12 is listed as WaterMark certified under licence 032200 to AS 3718:2021 (IAPMO Oceania), with the register showing expiry 22 December 2031. The previously recorded WELS registration has expired; please contact us to confirm current WELS registration before ordering.",
+      "wels": {
+        "registration": "T40393",
+        "status": "expired",
+        "validUntil": "2026-07-22",
+        "model": "201.12",
+        "source": "https://wels-public-register.environment.gov.au/"
+      }
+    },
+    "under-sink-water-filter-5-stage-reverse-osmosis-system": {
+      "title": "5 Stage Reverse Osmosis Water Filter | Under Sink",
+      "status": "pending",
+      "classification": "evidence_required_installation",
+      "evidence": [],
+      "publicNote": "WaterMark certification for this exact filtration system and its supplied components has not yet been verified. Do not assume it is exempt because it is installed under a sink. Contact us and have a licensed plumber confirm the applicable requirements and suitability before installation."
+    },
+    "under-sink-water-filter-6-stage-reverse-osmosis-system": {
+      "title": "Under Sink RO Water Filter | 6 Stage",
+      "status": "pending",
+      "classification": "evidence_required_installation",
+      "evidence": [],
+      "publicNote": "WaterMark certification for this exact filtration system and its supplied components has not yet been verified. Do not assume it is exempt because it is installed under a sink. Contact us and have a licensed plumber confirm the applicable requirements and suitability before installation."
+    },
+    "under-sink-water-filter-2-stage-sediment-carbon": {
+      "title": "Under Sink Water Filter | 2 Stage | Sediment + Carbon",
+      "status": "pending",
+      "classification": "evidence_required_installation",
+      "evidence": [],
+      "publicNote": "WaterMark certification for this exact filtration system and its supplied components has not yet been verified. Do not assume it is exempt because it is installed under a sink. Contact us and have a licensed plumber confirm the applicable requirements and suitability before installation."
+    },
+    "under-sink-water-filter-3-stage-sediment-carbon-alkaline": {
+      "title": "Under Sink Water Filter | 3 Stage | Sediment + Carbon + Alkaline",
+      "status": "pending",
+      "classification": "evidence_required_installation",
+      "evidence": [],
+      "publicNote": "WaterMark certification for this exact filtration system and its supplied components has not yet been verified. Do not assume it is exempt because it is installed under a sink. Contact us and have a licensed plumber confirm the applicable requirements and suitability before installation."
+    },
+    "under-sink-water-filter-4-stage-alkaline-stainless-steel-tap": {
+      "title": "Under Sink Water Filter | 4 Stage | Alkaline + Stainless Steel Tap",
+      "status": "pending",
+      "classification": "evidence_required_installation",
+      "evidence": [],
+      "publicNote": "WaterMark certification for this exact filtration system and its supplied components has not yet been verified. Do not assume it is exempt because it is installed under a sink. Contact us and have a licensed plumber confirm the applicable requirements and suitability before installation."
+    }
+  }
+}

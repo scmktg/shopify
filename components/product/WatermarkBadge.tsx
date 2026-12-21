@@ -96,10 +96,7 @@ export function isWatermarkCertified(input: {
   compliance?: ProductCompliance;
   tags?: ReadonlyArray<string>;
 }): boolean {
-  if (input.compliance?.watermark?.status === 'certified') return true;
-  const tags = input.tags;
-  if (!tags) return false;
-  return tags.includes('watermark') || tags.includes('cert:watermark');
+  return input.compliance?.watermark?.status === 'certified' && Boolean(input.compliance.watermark.licenceNumber);
 }
 
 /**

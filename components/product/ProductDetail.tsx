@@ -34,7 +34,7 @@ import { ThreeWayTapSalesSections } from './ThreeWayTapSalesSections';
 import { ThreeWayTapFinishEditorial } from './ThreeWayTapFinishEditorial';
 import { ProductViewTracker } from '@/components/analytics/ProductViewTracker';
 import { DosingTankComparison } from '@/components/category/DosingTankComparison';
-import { shouldShowWaterMarkLeadFreeBadge, shouldShowWaterMarkTapBadge } from '@/lib/products/watermarkLeadFreeBadge';
+import { shouldShowWaterMarkLeadFreeBadge, isThreeWayTapLayout } from '@/lib/products/watermarkLeadFreeBadge';
 
 const INSTALL_PACKAGE_TAG = 'offer:install-package';
 const WHOLE_HOUSE_EDITORIAL_HANDLE = 'wm-3-stages-20-x-4-5-triple-big-blue-whole-house-water-filter-system';
@@ -111,7 +111,7 @@ export function ProductDetail({
   // The round fountain is discontinued; retain its product page and model selector.
   const isDiscontinuedRoundBubbler = isRoundBubbler;
   const isEditorialBubbler = isSquareBubbler || isHdpeBubbler;
-  const isKitchenTap = shouldShowWaterMarkTapBadge(product.handle);
+  const isKitchenTap = isThreeWayTapLayout(product.handle);
   const editorialTapFinish = THREE_WAY_TAP_FINISHES[product.handle];
   const isBubbler = subcategory === 'bubblers';
   const isWholeHouseEditorial = product.handle === WHOLE_HOUSE_EDITORIAL_HANDLE;
@@ -167,7 +167,7 @@ export function ProductDetail({
             showChilledFilteredBadges={isBubbler}
             showFilteredBadge={!product.handle.includes('non-filtered')}
             title={product.title}
-            showLeadFreeBadge={isKitchenTap || (isBubbler && content.compliance?.watermark?.status === 'certified') || shouldShowWaterMarkLeadFreeBadge(product.handle, content)}
+            showLeadFreeBadge={content.compliance?.watermark?.status === 'certified' && Boolean(content.compliance.watermark.licenceNumber) && (isKitchenTap || isBubbler || shouldShowWaterMarkLeadFreeBadge(product.handle, content))}
             watermarkLicence={content.compliance?.watermark?.licenceNumber}
             watermarkLeadFree
             watermarkPosition={isKitchenTap || isBubbler ? 'right' : 'left'}
@@ -345,10 +345,13 @@ export function ProductDetail({
             </div>
           )}
 
-          {!isKitchenTap && !isBubbler && (!isWholeHouseEditorial || content.compliance?.watermark?.status !== 'certified') && (
+          {!isBubbler && (!isKitchenTap || content.compliance?.watermark?.status !== 'certified') && (!isWholeHouseEditorial || content.compliance?.watermark?.status !== 'certified') && (
             <div className="mt-4">
               <CertificationSlot content={content} />
             </div>
+          )}
+          {(isBubbler || isKitchenTap) && content.compliance?.watermark?.status === 'certified' && content.compliance.watermark.licenceNumber && (
+            <p className="mt-3 text-xs leading-relaxed text-black/65">{content.compliance.note}</p>
           )}
           {isBubbler && content.compliance?.watermark?.status !== 'certified' && (
             <div className="mt-4">

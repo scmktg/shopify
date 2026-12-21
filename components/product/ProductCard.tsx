@@ -110,8 +110,8 @@ export function ProductCard({ product, editorial = false }: ProductCardProps) {
               className="absolute inset-0 bg-gray-100"
             />
           )}
-          {image && (watermarkLicence || waterMarkTap) && (
-            <WaterMarkLeadFreeOverlay licenceNumber={waterMarkTap ? '032200' : watermarkLicence} compact showLicence={false} position={waterMarkTap ? 'right' : 'left'} />
+          {image && watermarkLicence && (
+            <WaterMarkLeadFreeOverlay licenceNumber={watermarkLicence} leadFree={waterMarkTap || /bubbler|chiller/.test(product.handle)} compact showLicence={false} position={waterMarkTap ? 'right' : 'left'} />
           )}
         </div>
       </Link>
