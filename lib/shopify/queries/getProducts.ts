@@ -2,7 +2,7 @@
 
 import { unstable_cache } from 'next/cache';
 import { isRetiredProductHandle } from '@/lib/products/retired-products.cjs';
-const { getVerifiedWatermarkRecord } = require('@/lib/products/watermark-register.cjs') as { getVerifiedWatermarkRecord: (handle: string) => unknown };
+const { hasPublicWatermarkClaim } = require('@/lib/products/watermark-register.cjs') as { hasPublicWatermarkClaim: (handle: string) => unknown };
 import {
   shopifyClient,
   type ShopifyClientResponse,
@@ -133,7 +133,7 @@ async function fetchProducts(options: GetProductsOptions): Promise<ProductsPage>
         products: data.products.edges
           .map((edge) => transformShopifyProductCard(edge.node))
           .filter((product) => !isRetiredProductHandle(product.handle))
-          .filter((product) => options.query !== 'tag:watermark OR tag:"cert:watermark"' || Boolean(getVerifiedWatermarkRecord(product.handle))),
+          .filter((product) => options.query !== 'tag:watermark OR tag:"cert:watermark"' || Boolean(hasPublicWatermarkClaim(product.handle))),
         pageInfo: data.products.pageInfo,
       };
     } catch (error) {

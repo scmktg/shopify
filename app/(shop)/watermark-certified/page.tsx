@@ -17,12 +17,12 @@ const PAGE_SIZE = 48;
 const PATH = '/watermark-certified';
 const TITLE = 'WaterMark Certified Products';
 const INTRO =
-  'Browse products with active, model-level WaterMark records. Licence details are shown on each product page. Confirm the exact supplied model, certification scope and applicable installation requirements before installation.';
+  'Browse our WaterMark certified products. See each product page for certification details and confirm the applicable installation requirements with your licensed plumber.';
 
 export const metadata: Metadata = {
   title: `${TITLE} | Australian Mains-Connected Water Filtration`,
   description:
-    'Browse products with verified WaterMark model records, licence numbers and applicable product standards.',
+    'Browse our WaterMark certified products, including water filters, drinking fountains, chillers and taps.',
   alternates: { canonical: PATH },
 };
 

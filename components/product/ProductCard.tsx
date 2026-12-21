@@ -10,7 +10,7 @@ import { getProductUrl } from '@/lib/utils/productUrl';
 import { isColourOptionName } from '@/lib/products/colourSwatches';
 import { PriceDisplay } from './PriceDisplay';
 import { WaterMarkLeadFreeOverlay } from './WaterMarkLeadFreeOverlay';
-import { getInitialBubblerWaterMarkLicence, shouldShowWaterMarkTapBadge } from '@/lib/products/watermarkLeadFreeBadge';
+import { getInitialBubblerWaterMarkLicence, shouldShowWaterMarkTapBadge, hasPublicWatermarkBadge } from '@/lib/products/watermarkLeadFreeBadge';
 import { ColourSwatch } from './ColourSwatch';
 import { cardToAnalyticsItem, trackSelectItem } from '@/lib/analytics/client';
 
@@ -27,6 +27,7 @@ interface ColourChoice {
 export function ProductCard({ product, editorial = false }: ProductCardProps) {
   const baseHref = getProductUrl(product.handle);
   const watermarkLicence = getInitialBubblerWaterMarkLicence(product.handle);
+  const showWatermark = hasPublicWatermarkBadge(product.handle);
   const waterMarkTap = shouldShowWaterMarkTapBadge(product.handle);
   const { addItem, isMutating, isReady } = useCart();
   const [pendingAction, setPendingAction] = useState<'cart' | null>(null);
@@ -110,7 +111,7 @@ export function ProductCard({ product, editorial = false }: ProductCardProps) {
               className="absolute inset-0 bg-gray-100"
             />
           )}
-          {image && watermarkLicence && (
+          {image && showWatermark && (
             <WaterMarkLeadFreeOverlay licenceNumber={watermarkLicence} leadFree={waterMarkTap || /bubbler|chiller/.test(product.handle)} compact showLicence={false} position={waterMarkTap ? 'right' : 'left'} />
           )}
         </div>

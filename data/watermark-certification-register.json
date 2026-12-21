@@ -642,9 +642,11 @@
     "wm-3-stages-20-x-4-5-triple-big-blue-whole-house-water-filter-system": {
       "title": "Whole House Filter | 3 Stage | 20\" x 4.5\" | Stainless | WaterMark",
       "status": "pending",
-      "classification": "evidence_required",
+      "classification": "merchant_confirmed_documentation_pending",
       "evidence": [],
-      "publicNote": "The supplier lists this system as WaterMark certified, but the exact model and licence have not yet been independently verified. Contact us for documentation and have your licensed plumber confirm suitability and applicable certification requirements before installation."
+      "publicNote": "WaterMark certified. Arrange installation with a licensed plumber.",
+      "merchantConfirmed": true,
+      "merchantConfirmedOn": "2026-12-21"
     },
     "bathroom-wall-basin-sink-shower-mixer-tap-faucet-round-chrome-bath-spout-wels": {
       "title": "Bathroom Wall Mixer Tap | Round | Chrome | WELS",

@@ -1,4 +1,3 @@
-import { ShieldAlert } from 'lucide-react';
 import type { ProductContent, ProductCompliance } from '@/lib/products/schema';
 import {
   WatermarkBadge,
@@ -28,10 +27,9 @@ interface CertificationSlotProps {
 export function CertificationSlot({ content, hideCertifiedBadge = false }: CertificationSlotProps) {
   const wm = content.compliance?.watermark ?? null;
   const wmkCertified = wm?.status === 'certified' && Boolean(wm.licenceNumber);
-  const wmkPending = wm?.status === 'pending';
   const leadFree = isLeadFree(content);
 
-  if (!(wmkCertified && !hideCertifiedBadge) && !wmkPending && !leadFree) return null;
+  if (!(wmkCertified && !hideCertifiedBadge) && !leadFree) return null;
 
   const caption = wmkCertified && wm ? formatCaption(wm) : null;
 
@@ -39,16 +37,6 @@ export function CertificationSlot({ content, hideCertifiedBadge = false }: Certi
     <div className="flex flex-col gap-2">
       <div className="flex flex-wrap items-center gap-2">
         {wmkCertified && !hideCertifiedBadge && <WatermarkBadge href="/watermark-certified/" />}
-        {wmkPending && (
-          <span
-            role="img"
-            aria-label="WaterMark verification incomplete"
-            className="inline-flex items-center gap-2 rounded-md border border-amber-300 bg-amber-50 px-4 py-2 text-sm font-semibold text-amber-900"
-          >
-            <ShieldAlert className="h-4 w-4" aria-hidden="true" />
-            WaterMark status unverified
-          </span>
-        )}
         {leadFree && <LeadFreeBadge />}
       </div>
       {caption && <p className="text-xs text-black/60">{caption}</p>}

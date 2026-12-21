@@ -26,6 +26,6 @@ The [WaterMark website](https://watermark.abcb.gov.au/) provides the Schedule of
 
 ## Our product records
 
-Where we have verified an active model record, we display the licence and applicable standard. Where verification is incomplete, we identify that status rather than advertising certification or claiming an exemption. Please contact us for current documentation before installation.
+Where we have verified an active model record, we display the licence and applicable standard. Where a certification claim is not made on a product page, do not infer either certification or an exemption. Please contact us for current documentation before installation.
 
 WaterMark certification is separate from WELS registration and from contaminant reduction or water treatment performance testing. Verify applicable WELS registration using the [WELS public register](https://wels-public-register.environment.gov.au/).

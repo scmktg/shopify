@@ -1,5 +1,5 @@
 import type { ProductContent } from './schema';
-const { getVerifiedWatermarkRecord } = require('./watermark-register.cjs') as { getVerifiedWatermarkRecord: (handle: string) => { licence: string } | null };
+const { getVerifiedWatermarkRecord, hasPublicWatermarkClaim } = require('./watermark-register.cjs') as { getVerifiedWatermarkRecord: (handle: string) => { licence: string } | null; hasPublicWatermarkClaim: (handle: string) => boolean };
 
 /** Explicit initial rollout; expand only when certification evidence is verified. */
 export const CHILLER_WATERMARK_HANDLE = 'stainless-steel-under-counter-drinking-water-chiller-plus-stainless-steel-tap';
@@ -48,4 +48,8 @@ export function isThreeWayTapLayout(handle: string): boolean {
 
 export function shouldShowWaterMarkTapBadge(handle: string): boolean {
   return WATERMARK_TAP_HANDLES.has(handle) && Boolean(getVerifiedWatermarkRecord(handle));
+}
+
+export function hasPublicWatermarkBadge(handle: string): boolean {
+  return hasPublicWatermarkClaim(handle);
 }
