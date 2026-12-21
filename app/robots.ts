@@ -42,7 +42,9 @@ const DISALLOW = [
   '/admin',
   '/admin/',
   '/api/',
-  '/cart',
+  // Match the cart route, its query strings and subpaths without blocking /cartridges.
+  '/cart$',
+  '/cart?',
   '/cart/',
   '/checkout/',
   '/account/',
