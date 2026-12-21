@@ -50,4 +50,4 @@ Start with the water you actually have.
 
 Then check cartridge running cost. A cheap system with expensive cartridges costs more over five years than a mid-priced system with cheap cartridges. Every product page lists the rated cartridge life and the price of a replacement set, so the maths is easy.
 
-A WaterMark certified system is required if it connects to mains pressure and you want a council-compliant install. Every certified product on this site shows its licence number on the page; non-certified products are clearly labelled.
+Arrange regulated plumbing work with a licensed plumber.

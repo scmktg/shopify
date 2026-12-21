@@ -42,7 +42,7 @@ const FAQS = [
   { q: 'What kind of water supply is it designed for?', a: 'This system is intended for suitable treated mains or town water. If you use tank, bore or untreated water, contact our team so we can help identify an appropriate treatment system.' },
   { q: 'When should I replace the cartridges?', a: 'The recommended service interval is 6–12 months, depending on your incoming water quality, consumption and cartridge condition. The system accepts standard 20-inch by 4.5-inch Big Blue replacement cartridges.' },
   { q: 'How much is shipping?', a: 'Your delivery cost is calculated at checkout based on your postcode. Free click and collect is available from our Wyong showroom for eligible orders. See our shipping information for details.' },
-  { q: 'What does WaterMark certification mean?', a: 'The system is listed as WaterMark certified. Certification relates to the applicable product requirements; it does not by itself establish removal of every contaminant. Have your licensed plumber confirm suitability for your property.' },
+  { q: 'What does WaterMark certification mean?', a: 'The system is WaterMark certified. Certification relates to the applicable product requirements; it does not by itself establish removal of every contaminant. Have your licensed plumber confirm suitability for your property.' },
 ];
 
 export default async function BetterWater2027Page() {

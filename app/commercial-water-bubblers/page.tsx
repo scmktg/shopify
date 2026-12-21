@@ -322,8 +322,7 @@ function WaterMarkIdentitySection() {
               Exact certified model identities
             </h2>
             <p className="mt-4 text-black/75 leading-relaxed">
-              Use these exact brand, model ID, model name and certificate details when checking certification,
-              preparing specifications or comparing the products with the WaterMark database.
+              Model IDs and certificate details for our three WaterMark certified drinking fountains.
             </p>
           </div>
           <div className="space-y-4">

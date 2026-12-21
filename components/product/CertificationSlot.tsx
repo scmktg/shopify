@@ -17,8 +17,6 @@ interface CertificationSlotProps {
  *
  *   - watermark.status === 'certified' → red WaterMark Certified pill
  *   - lead-free declared in specs       → red Lead Free pill
- *   - watermark.status === 'pending'   → amber WaterMark pending pill
- *                                        (replaces the certified pill)
  *
  * Both compliance signals are independent  -  a product may carry
  * either, both, or neither. Nothing here implies that WMK
@@ -52,11 +50,5 @@ function formatCaption(
   if (wm.specificationNumber) parts.push(wm.specificationNumber);
   if (wm.manufacturerModel) parts.push(`Model ${wm.manufacturerModel}`);
   if (wm.certifier) parts.push(wm.certifier);
-  if (wm.validUntil) {
-    const formatted = new Intl.DateTimeFormat('en-AU', {
-      dateStyle: 'long',
-    }).format(new Date(wm.validUntil));
-    parts.push(`valid until ${formatted}`);
-  }
   return parts.length > 0 ? parts.join(' · ') : null;
 }

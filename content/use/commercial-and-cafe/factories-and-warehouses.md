@@ -74,8 +74,6 @@ Dusty or high-use industrial environments should be placed on a planned inspecti
 
 ## WaterMark and installation
 
-WaterMark is mandatory for certain plumbing and drainage product categories identified by the WaterMark Schedule of Products. Not every mains-connected product is automatically subject to the scheme, so the relevant product category and installation need to be checked.
-
 All three Enviro Aqua commercial bubbler models are WaterMark certified under **Certificate 023484**.
 
 Use an appropriately licensed plumbing practitioner for the mains-water connection and any drainage work, and confirm site-specific plumbing and WHS requirements before installation.

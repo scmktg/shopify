@@ -4,7 +4,7 @@ const BENEFITS = [
   'Hot, cold and filtered water from one tap',
   'All required connection fittings included',
   'Works with standard 1/4" filtered-water connections - not tied to our systems',
-  'WaterMark certified and WELS 4 Star',
+  'WaterMark certified',
 ] as const;
 
 export function ThreeWayTapHeroBenefits() {

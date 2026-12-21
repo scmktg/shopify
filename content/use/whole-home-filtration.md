@@ -74,4 +74,4 @@ Undersizing is the most common mistake. A 10" × 2.5" two-stage system on a four
 - **On rainwater or bore water?** Three-stage with UV is the minimum. See the rural tank water page for the full rationale.
 - **Small home, low usage, or holiday house?** A 10" × 2.5" two-stage system is cheaper, smaller, and uses widely-stocked cartridges - but watch the rated flow rate, since smaller housings drop flow when two outlets are in use.
 
-Whole-house systems must be installed by a licensed plumber. WaterMark certification is required for any product that connects to mains pressure; every certified product on this site shows its licence number on the page.
+Arrange whole-house system installation with a licensed plumber.

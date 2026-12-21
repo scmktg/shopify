@@ -11,7 +11,7 @@ relatedLinks:
   - { label: "WaterMark certification explained", href: "/help/watermark-certification-explained/" }
 faq:
   - q: "What should I look for when buying a commercial water bubbler?"
-    a: "Start with the installation environment, peak demand and how people will drink from the station. Then compare cabinet material, chilled-water capacity, bottle-filling capability, filtration, WaterMark status, plumbing and drainage requirements, power, service access and replacement-filter availability."
+    a: "Start with the installation environment, peak demand and how people will drink from the station. Then compare cabinet material, chilled-water capacity, bottle-filling capability, filtration, plumbing and drainage requirements, power, service access and replacement-filter availability."
   - q: "How much cooling capacity does a commercial water bubbler need?"
     a: "Choose for peak demand rather than daily headcount alone. All three Enviro Aqua commercial bubbler models are rated at 20 litres per hour and deliver chilled water at approximately 8 - 12 °C. Unusually high peak demand may be better handled with more than one station."
   - q: "Should I choose a water bubbler with a bottle-filling tap?"
@@ -30,7 +30,7 @@ For most Australian schools, offices, factories, warehouses, gyms and public fac
 2. Do users need direct drinking only, or bottle filling as well?
 3. What does peak demand look like at the busiest time of day?
 4. Do you need chilled water, filtration, or both?
-5. Is the product appropriately certified for the intended plumbing application?
+5. What water connection, drainage and power supply are needed?
 6. Is there a practical water connection, drainage route and power supply?
 7. Can filters and internal components be accessed easily for future servicing?
 8. Would one station be enough, or would multiple stations better serve the site?
@@ -84,9 +84,7 @@ All three Enviro Aqua models provide chilled, filtered drinking water. The **YL-
 
 Filter life should be based on the cartridge specification, incoming water quality and actual usage rather than an arbitrary calendar interval.
 
-## 5. Check WaterMark and product certification
-
-For an Australian commercial plumbing project, certification should be checked against the **exact product being specified**, not assumed from the product category or supplier name.
+## 5. WaterMark certified models
 
 The current Enviro Aqua commercial bubbler models are:
 
@@ -124,6 +122,6 @@ Bottle filling can be particularly useful because users commonly arrive with dri
 
 ## Commercial water bubbler comparison checklist
 
-Before choosing a unit, confirm the installation location, cabinet material, direct-drinking spout, bottle-filling outlet if required, chilled-water output, expected peak demand, filtration configuration, WaterMark details for the exact model, water connection, drainage, electrical supply, service access and whether one or multiple stations are required.
+Before choosing a unit, confirm the installation location, cabinet material, direct-drinking spout, bottle-filling outlet if required, chilled-water output, expected peak demand, filtration configuration, water connection, drainage, electrical supply, service access and whether one or multiple stations are required.
 
 Once those questions are answered, compare the actual models, dimensions and current pricing on the [commercial water bubblers page](/commercial-water-bubblers).

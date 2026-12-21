@@ -37,7 +37,7 @@ const HELP_WITH: ReadonlyArray<string> = [
   'Order status, tracking, and delivery questions',
   'Returns, warranty claims, and faulty-product reports',
   'Trade-account setup for installers ordering regularly',
-  'WaterMark licence number verification',
+  'WaterMark certification information',
 ];
 
 export default function ContactPage() {

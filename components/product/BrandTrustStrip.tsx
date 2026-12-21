@@ -77,8 +77,8 @@ const CATEGORY_TRUST: Record<string, ReadonlyArray<TrustItem>> = {
       body: 'Connections, dimensions, finishes and installation requirements are listed before purchase.',
     },
     {
-      heading: 'Compliance details',
-      body: 'WaterMark and WELS information is shown where it applies to the specific product.',
+      heading: 'Local product support',
+      body: 'Our team can help with product selection and compatible accessories.',
     },
   ],
 };

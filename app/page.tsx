@@ -564,7 +564,7 @@ const FAQ_ITEMS: ReadonlyArray<{ q: string; a: string }> = [
   },
   {
     q: 'Do water filters and filtered-water taps need WaterMark certification in Australia?',
-    a: 'WaterMark requirements apply to plumbing products and materials that fall within the Australian WaterMark Certification Scheme and are installed in regulated plumbing work. Whether certification is required depends on the product and installation. EnviroAqua identifies WaterMark-certified products where applicable and shows compliance information on individual product pages; regulated plumbing work should be confirmed with the installer and relevant Australian requirements.',
+    a: 'WaterMark is the Australian certification scheme for specified plumbing and drainage products. Explore our WaterMark certified range for product details.',
   },
   {
     q: 'Do you ship water filters and replacement cartridges Australia-wide?',

@@ -34,7 +34,7 @@ Enviro Aqua's [commercial water bubbler range](/commercial-water-bubblers) has t
 | Enviro Aqua | **YL-600R** | **Water Bubbler Round** | **023484** |
 | Enviro Aqua | **YL-600P** | **Water Bubbler Grey** | **023484** |
 
-These are the model identities used for the products' WaterMark certification and should be used when checking certification or specifying a model for a project.
+These are the model identities for the WaterMark certified Enviro Aqua drinking fountain range.
 
 ## Which school water bubbler should I choose?
 
@@ -72,8 +72,6 @@ A bubbler spout is useful for quick direct drinking. A separate bottle-fill outl
 Choose the square stainless or HDPE model when bottle filling is important. Both provide a separate side tap for filling bottles, cups or jugs. Choose the round stainless model when the requirement is mainly a compact direct-drinking station.
 
 ## WaterMark and plumbing
-
-WaterMark is Australia's mandatory certification scheme for certain plumbing and drainage products. It does **not** apply to every plumbing product automatically; the relevant product type and intended installation determine whether certification is required.
 
 All three commercial bubbler models in this range are WaterMark certified under **Certificate 023484**. See [WaterMark certification explained](/help/watermark-certification-explained) for more detail.
 

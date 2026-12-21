@@ -128,13 +128,13 @@ export function WholeHouseFilterDetails({ content, images }: { content: ProductC
           <p className="mx-auto mt-7 max-w-3xl text-center text-sm leading-6 text-black/55">This is not a water softener or microbiological disinfection system. For untreated rainwater, bore water or additional contaminant concerns, speak to our team about suitable treatment.</p>
         </section>
 
-        <section className="mx-auto mt-16 grid max-w-6xl gap-6 border-t border-black/10 pt-10 md:grid-cols-2 md:gap-10" aria-label="Certification and installation">
-          <div className="border border-black/10 p-5 sm:p-7">
+        <section className="mx-auto mt-16 grid max-w-6xl gap-6 border-t border-black/10 pt-10 md:grid-cols-2 md:gap-10" aria-label="Installation and product information">
+          {content.compliance?.watermark?.status === 'certified' && <div className="border border-black/10 p-5 sm:p-7">
             <ShieldCheck size={26} strokeWidth={1.6} aria-hidden="true" />
             <h3 className="mt-4 text-xl font-semibold tracking-tight">WaterMark certification</h3>
-            <p className="mt-3 text-sm leading-6 text-black/65">{content.compliance?.note ?? 'Contact us for current documentation before installation.'}</p>
+            <p className="mt-3 text-sm leading-6 text-black/65">{content.compliance?.note ?? 'Arrange installation with a licensed plumber.'}</p>
             <Link href="/help/watermark-certification-explained/" className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-brand-blue hover:underline underline-offset-4">About WaterMark <ArrowUpRight size={16} aria-hidden="true" /></Link>
-          </div>
+          </div>}
           <div className="border border-black/10 p-5 sm:p-7">
             <Wrench size={26} strokeWidth={1.6} aria-hidden="true" />
             <h3 className="mt-4 text-xl font-semibold tracking-tight">Professional installation</h3>

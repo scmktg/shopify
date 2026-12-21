@@ -20,7 +20,7 @@ faq:
   - q: "How often do commercial cartridges need changing?"
     a: "Follow the cartridge manufacturer's rated capacity and service guidance, then adjust for actual water quality and usage. High sediment loading, chlorine demand and heavy daily throughput can shorten service life."
   - q: "Do commercial plumbing products need WaterMark certification?"
-    a: "WaterMark is mandatory for product categories listed on the WaterMark Schedule of Products. Not every plumbing product is automatically included, so confirm the relevant product category and installation requirements before specifying equipment."
+    a: "WaterMark is the Australian certification scheme for specified plumbing and drainage products. All three Enviro Aqua commercial drinking fountains are certified under Certificate 023484."
 ---
 
 Commercial water treatment depends on what the site is trying to achieve. Cafes may need equipment protection and taste control; offices may need filtered chilled drinking water; schools, gyms, factories and warehouses may need robust shared drinking stations positioned around high-traffic areas.
@@ -59,7 +59,6 @@ Start with the equipment manufacturer's water specification and the site's sourc
 - chlorine or chloramine treatment needs
 - hardness and scale risk
 - required service interval
-- plumbing certification requirements for the product category
 
 Avoid choosing a commercial cartridge only by physical size. A system needs enough flow and treatment capacity for the actual equipment it serves.
 

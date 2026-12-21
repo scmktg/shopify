@@ -35,7 +35,7 @@ export async function GET(): Promise<Response> {
   );
   lines.push('');
   lines.push(
-    `${BUSINESS_INFO.name} is an Australian-owned water-filtration retailer based at ${BUSINESS_INFO.address.locality}, ${BUSINESS_INFO.address.region} ${BUSINESS_INFO.address.postalCode}. WaterMark-certified products are clearly labelled with their licence numbers on every product page. Orders before ${BUSINESS_INFO.orderCutoff} on a business day ship the same day. ${BUSINESS_INFO.returnsSummary}. Phone ${BUSINESS_INFO.phone.display}, email ${BUSINESS_INFO.email}.`,
+    `${BUSINESS_INFO.name} is an Australian-owned water-filtration retailer based at ${BUSINESS_INFO.address.locality}, ${BUSINESS_INFO.address.region} ${BUSINESS_INFO.address.postalCode}. WaterMark-certified products are clearly labelled. Orders before ${BUSINESS_INFO.orderCutoff} on a business day ship the same day. ${BUSINESS_INFO.returnsSummary}. Phone ${BUSINESS_INFO.phone.display}, email ${BUSINESS_INFO.email}.`,
   );
   lines.push('');
 
@@ -86,7 +86,7 @@ export async function GET(): Promise<Response> {
   lines.push('## Trust signals and compliance');
   lines.push('');
   lines.push(
-    `- [WaterMark certified products](${u('/watermark-certified/')})  -  every certified product shows its Australian licence number`,
+    `- [WaterMark certified products](${u('/watermark-certified/')})  -  our certified product range`,
   );
   lines.push(`- [Whole-house installation package (Central Coast NSW)](${u('/whole-house-installation-package/')})`);
   lines.push(`- [Customer reviews](${u('/reviews/')})`);

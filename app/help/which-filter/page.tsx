@@ -32,7 +32,7 @@ export const metadata: Metadata = {
 const FAQS: ReadonlyArray<{ q: string; a: string }> = [
   {
     q: 'Do I need WaterMark certification?',
-    a: 'Yes, if the system is plumbed permanently into a mains water line. Under Australian plumbing law any device connected to mains supply must carry WaterMark certification - that includes whole-house systems and most under-sink units. Bench-top and shower filters are not plumbed in and do not require WaterMark.',
+    a: 'WaterMark is the Australian certification scheme for specified plumbing and drainage products. Explore our WaterMark certified range for product details.',
   },
   {
     q: "Carbon block vs GAC carbon - what's the difference?",
@@ -120,8 +120,7 @@ export default function FilterFinderPage() {
             <strong>Whole-house</strong> systems plumb into the
             mains supply line where it enters your property and
             filter every tap, shower, and appliance. They need a
-            licensed plumber to install (Australian plumbing law),
-            they need WaterMark certification (same reason), and
+            licensed plumber to install (Australian plumbing law), and
             they make sense when you own the property and care
             about more than just drinking water - chlorinated
             showers irritate skin, sediment-laden water shortens

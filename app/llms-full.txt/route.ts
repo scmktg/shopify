@@ -59,7 +59,7 @@ export async function GET(): Promise<Response> {
     `- **One wholesale price for everyone.** Same price at checkout whether the buyer is a homeowner, a plumber, or a commercial operator. No trade-account application, no minimum order, no separate B2B portal. Detail: ${u('/about/our-pricing/')}.`,
   );
   lines.push(
-    "- **WaterMark certification is visible on every certified product.** Australian plumbing law requires WaterMark certification for products that connect to mains pressure. Every certified product on this site shows its licence number directly on the product page; non-certified products are explicitly labelled as off-mains use only.",
+    "- **WaterMark certified products are identified in our certified range.** Product pages contain model and specification information.",
   );
   lines.push(
     `- **Same-day dispatch.** Orders placed before ${BUSINESS_INFO.orderCutoff} on a business day ship the same day from ${BUSINESS_INFO.address.locality} NSW.`,
@@ -236,7 +236,7 @@ const SITEWIDE_FAQ: ReadonlyArray<{ q: string; a: string }> = [
   },
   {
     q: 'What is WaterMark certification and why does it matter?',
-    a: 'WaterMark is the Australian certification scheme for plumbing products that connect to mains water. Every certified product on this site shows its licence number; non-certified products are clearly labelled as off-mains use only. Council inspectors require certified products on every mains-pressure install.',
+    a: 'WaterMark is the Australian certification scheme for specified plumbing and drainage products. Enviro Aqua lists its WaterMark certified range on the WaterMark products page.',
   },
   {
     q: 'How do I know which water filter is right for my home?',

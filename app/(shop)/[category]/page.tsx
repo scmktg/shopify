@@ -52,7 +52,7 @@ export async function generateMetadata({
       : `${node.label} | Wholesale Prices`,
     description: category === 'tanks-and-bunds'
       ? 'Shop polyethylene chemical dosing tanks, chemical bunds and compatible tank-and-bund packages. Compare sizes and configurations for water treatment.'
-      : `Shop ${node.label.toLowerCase()} at wholesale prices. Australia-wide delivery, free delivery on selected products, and free Click & Collect from Wyong NSW. WaterMark certified options available.`,
+      : `Shop ${node.label.toLowerCase()} at wholesale prices. Australia-wide delivery, free delivery on selected products, and free Click & Collect from Wyong NSW.`,
     alternates: {
       canonical: `/${node.slug}`,
     },

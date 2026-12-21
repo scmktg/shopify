@@ -8,7 +8,7 @@
  */
 export const CATEGORY_INTROS: Readonly<Record<string, string>> = {
   'water-filters':
-    'Water filters for every Australian home and trade - under-sink, whole-house, reverse osmosis, UV, bench-top, and commercial systems at wholesale prices. Verified WaterMark model records are labelled with their licence details. Choose under-sink for filtered drinking water, whole-house if you want every tap covered, reverse osmosis for the strictest contaminant reduction (including fluoride), or UV sterilisation for tank water and bore water. Replacement parts are stocked for every system we sell.',
+    'Water filters for every Australian home and trade - under-sink, whole-house, reverse osmosis, UV, bench-top, and commercial systems at wholesale prices. WaterMark certified options are available. Choose under-sink for filtered drinking water, whole-house if you want every tap covered, reverse osmosis for the strictest contaminant reduction (including fluoride), or UV sterilisation for tank water and bore water. Replacement parts are stocked for every system we sell.',
   cartridges:
     'Replacement filter cartridges in every size and stage - sediment, carbon (CTO and GAC), reverse osmosis membranes, plus pre-built cartridge sets that match common 3-stage and 6-stage systems, and a specialty range covering alkaline, fluoride removal, post-carbon T33, ultrafiltration, and pleated washable elements. Sizes follow the Australian standard 10" × 2.5" and 20" × 4.5" housings, with micron ratings printed on every product. If you tell us which system you have, we will tell you which cartridges fit. Same wholesale price whether you replace one or twelve.',
   'bubblers-and-coolers':
@@ -22,23 +22,23 @@ export const CATEGORY_INTROS: Readonly<Record<string, string>> = {
   'tanks-and-bunds/tank-and-bund-packages':
     'Buy a chemical dosing tank with its matched bund as one convenient package. Compare 50L, 100L, 200L and 300L tank configurations and check package dimensions.',
   plumbing:
-    'Plumbing fixtures and installation parts that pair with our water filtration systems - kitchen taps with three-way and dedicated filtered outlets, bathroom taps, dedicated RO filter taps, toilets, complete bundles, fittings, valves, tubing, housings, and service tools. Check current WELS registration and WaterMark model records for the exact product and confirm installation requirements with a licensed plumber.',
+    'Plumbing fixtures and installation parts that pair with our water filtration systems - kitchen taps with three-way and dedicated filtered outlets, bathroom taps, dedicated RO filter taps, toilets, complete bundles, fittings, valves, tubing, housings, and service tools.',
 
   'water-filters/under-sink':
     'Under-sink drinking-water filters for Australian kitchens. The current Enviro Aqua non-RO range is 2-stage sediment + carbon and 3-stage sediment + carbon + alkaline. Both use standard 1/4" filtered-water tubing and can pair with suitable dedicated filter taps or 3-way kitchen mixers. For reverse osmosis purification, choose the separate 5-stage or 6-stage Reverse Osmosis range.',
   'water-filters/reverse-osmosis':
     'Residential reverse osmosis water filters in the two verified Enviro Aqua household configurations: 5-stage RO and 6-stage alkaline RO. The 5-stage system uses sediment, GAC carbon, carbon block, TFC RO membrane, and post-carbon polishing; the 6-stage adds alkaline remineralisation. Both use 12 L pressure tanks and standard 1/4" filtered-water tubing.',
   'bubblers-and-coolers/bubblers':
-    'Water bubblers and drinking fountains for Australian schools, offices, factories, warehouses, gyms, sporting facilities and public spaces. Compare stainless steel and rust-free cabinet options, mains-connected filtered drinking water, bottle-filling features and WaterMark-certified models. Choose the right drinking fountain by cabinet style, site requirements and verified model specifications.',
+    'Water bubblers and drinking fountains for Australian schools, offices, factories, warehouses, gyms, sporting facilities and public spaces. Compare stainless steel and rust-free cabinet options, mains-connected filtered drinking water, bottle-filling features and WaterMark-certified models. Choose the right drinking fountain by cabinet style, site requirements and model specifications.',
 
   'cartridges/specialty-cartridges':
     'Specialty filter cartridges that handle the contaminants standard sediment and carbon stages cannot - alkaline mineralisation, fluoride removal, post-carbon T33 polishing, ultrafiltration membranes, and pleated washable elements that can be cleaned and reused. Each cartridge here is sized for the Australian standard 10" × 2.5" or 20" × 4.5" housings unless noted, with micron ratings, flow rates, and rated lifespan listed on every product. Use this section when you are building a custom multi-stage system or replacing a single problem stage in an existing setup. Most products ship the same business day from our Central Coast NSW warehouse.',
   'pumps-and-tanks/pumps':
-    'Water pumps for every Australian application - 12V pumps for caravans and RVs, RO booster pumps to lift filtered output pressure, pressure pumps for bore and rainwater systems, plus solar and submersible options. Voltage, flow rate (L/min), maximum head, and connection size are listed on every product so you can match the pump to the install without guessing. Use the filter pills above to narrow by pump type. Confirm applicable certification and electrical requirements for the exact product and installation. Most pumps ship the same business day from Central Coast NSW.',
+    'Water pumps for every Australian application - 12V pumps for caravans and RVs, RO booster pumps to lift filtered output pressure, pressure pumps for bore and rainwater systems, plus solar and submersible options. Voltage, flow rate (L/min), maximum head, and connection size are listed on every product so you can match the pump to the install without guessing. Use the filter pills above to narrow by pump type. Most pumps ship the same business day from Central Coast NSW.',
   'plumbing/bathroom-taps':
-    'Bathroom taps that pair cleanly with our water filtration systems - basin mixers, shower mixers, wall-mount sets, and three-way taps for filtered drinking outlets. Check the exact model for verified WaterMark records and current WELS registration before ordering. Finishes available include chrome, matte black, and brushed nickel. Connection sizes match the Australian standard 1/2" and 3/8" inlets unless noted. If you want a tap with a dedicated filtered-water outlet, the RO Filter Taps subcategory has the spring-loaded and tri-flow designs that work with reverse-osmosis systems.',
+    'Bathroom taps that pair cleanly with our water filtration systems - basin mixers, shower mixers, wall-mount sets, and three-way taps for filtered drinking outlets. Finishes available include chrome, matte black, and brushed nickel. Connection sizes match the Australian standard 1/2" and 3/8" inlets unless noted. If you want a tap with a dedicated filtered-water outlet, the RO Filter Taps subcategory has the spring-loaded and tri-flow designs that work with reverse-osmosis systems.',
   'plumbing/ro-filter-taps':
-    'Dedicated filtered-water taps designed to pair with reverse-osmosis and under-sink filtration systems. Spring-loaded designs handle the lower-pressure output from RO membranes; tri-flow models combine cold, hot, and filtered outlets in a single fixture. All taps shown here have a 1/4" inlet to match standard RO output tubing, with optional reducers for 3/8" connections. Do not assume a filtered-water outlet is exempt from WaterMark requirements; check the exact product and application with a licensed plumber. Finishes available include chrome, matte black, and brushed nickel.',
+    'Dedicated filtered-water taps designed to pair with reverse-osmosis and under-sink filtration systems. Spring-loaded designs handle the lower-pressure output from RO membranes; tri-flow models combine cold, hot, and filtered outlets in a single fixture. All taps shown here have a 1/4" inlet to match standard RO output tubing, with optional reducers for 3/8" connections. Finishes available include chrome, matte black, and brushed nickel.',
 };
 
 export function getCategoryIntro(slug: string): string | null {
@@ -49,7 +49,7 @@ export const SUBCATEGORY_META_DESCRIPTIONS: Readonly<Record<string, string>> = {
   'water-filters/under-sink':
     'Under-sink water filters in verified 2-stage and 3-stage configurations. Sediment + carbon, or add alkaline mineralisation. Standard 1/4" tubing; RO is a separate category.',
   'water-filters/whole-house':
-    'Whole-house water filters that treat every tap at the point of entry. Big Blue 20" × 4.5" housings; check model-level documentation and installation requirements.',
+    'Whole-house water filters that treat every tap at the point of entry. Big Blue 20" × 4.5" housings.',
   'water-filters/reverse-osmosis':
     'Residential reverse osmosis systems in verified 5-stage and 6-stage configurations. TFC RO membrane, 12 L tank, standard 1/4" tubing; 6-stage adds alkaline remineralisation.',
   'water-filters/uv-sterilisation':
@@ -57,7 +57,7 @@ export const SUBCATEGORY_META_DESCRIPTIONS: Readonly<Record<string, string>> = {
   'water-filters/bench-top':
     'Bench-top water filters for renters and homeowners without plumbing access. Diverter-fitted, no drilling, 1- to 3-stage carbon and sediment configurations.',
   'water-filters/commercial':
-    'Commercial water filtration for cafes, offices, schools, and hospitality. High-flow housings, manifolds (check model-level certification), scale-control and chlorine reduction.',
+    'Commercial water filtration for cafes, offices, schools, and hospitality. High-flow housings, manifolds, scale-control and chlorine reduction.',
   'cartridges/sediment':
     'Sediment filter cartridges in 1, 5, and 20 micron - PP spun and pleated. Fits standard Australian 10" × 2.5" and 20" × 4.5" Big Blue housings.',
   'cartridges/carbon':
@@ -83,15 +83,15 @@ export const SUBCATEGORY_META_DESCRIPTIONS: Readonly<Record<string, string>> = {
   'pumps-and-tanks/components':
     'Fittings, connectors, valves, and components for water pump, pressure tank, and RO installations. 1/4", 6mm, and BSP sizes in stock for fast dispatch.',
   'plumbing/kitchen-taps':
-    'Kitchen taps that pair with filtration systems - three-way mixers, pull-down sprays, and dedicated filtered outlets. Check current WELS registration and WaterMark records for the exact model.',
+    'Kitchen taps that pair with filtration systems - three-way mixers, pull-down sprays, and dedicated filtered outlets.',
   'plumbing/bathroom-taps':
-    'Bathroom taps for filtered-water installs - basin mixers, shower mixers, and wall-mount sets in chrome, matte black, and brushed nickel. Check current WaterMark and WELS documentation for each model.',
+    'Bathroom taps for filtered-water installs - basin mixers, shower mixers, and wall-mount sets in chrome, matte black, and brushed nickel.',
   'plumbing/ro-filter-taps':
     'Dedicated filtered-water taps for reverse osmosis and under-sink systems. Spring-loaded and tri-flow designs with 1/4" inlets to match standard RO tubing.',
   'plumbing/toilets':
-    'Toilet suites and pans matched to Australian bathroom installs. Check the supplied pan and cistern model, current WELS registration and WaterMark scope.',
+    'Toilet suites and pans matched to Australian bathroom installs.',
   'plumbing/bundles':
-    'Complete bathroom and kitchen plumbing bundles - taps, mixers, and accessories packaged for a single delivery. Finish-matched; verify applicable component certifications and registrations before ordering.',
+    'Complete bathroom and kitchen plumbing bundles - taps, mixers, and accessories packaged for a single delivery. Finish-matched for a coordinated bathroom.',
   'plumbing/parts':
     'Water filter and RO installation parts - quick-connect fittings, valves, tubing, housings, drain clamps, adaptors and service tools in common 1/4", 3/8" and standard housing sizes.',
 };

@@ -19,6 +19,8 @@ test('only confirmed certification is publicly displayed; review statuses are pr
     const projected = applyWatermarkRegister({ [handle]: content }, register.reviewedOn)[handle];
     if (publicClaim) {
       assert.equal(projected.compliance.watermark.status, 'certified', handle);
+      assert(!/valid until|expir|verify|unverified/i.test(projected.compliance.note ?? ''), handle);
+      assert(!projected.fullSpecs.some(row => /valid until|expir/i.test(row.label)), handle);
       assert.equal(projected.compliance.watermark.licenceNumber, verified?.licence ?? null, handle);
       if (record.wels?.status === 'expired') {
         assert.equal(projected.compliance.note, null, handle);

@@ -1,6 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
-import { Info } from 'lucide-react';
 import { CategoryHero } from '@/components/category/CategoryHero';
 import { getProducts } from '@/lib/shopify/queries/getProducts';
 import { CategoryView } from '@/components/category/CategoryView';
@@ -17,7 +15,7 @@ const PAGE_SIZE = 48;
 const PATH = '/watermark-certified';
 const TITLE = 'WaterMark Certified Products';
 const INTRO =
-  'Browse our WaterMark certified products. See each product page for certification details and confirm the applicable installation requirements with your licensed plumber.';
+  'Browse our WaterMark certified water filters, drinking fountains, chillers and taps.';
 
 export const metadata: Metadata = {
   title: `${TITLE} | Australian Mains-Connected Water Filtration`,
@@ -52,27 +50,6 @@ export default async function WatermarkCertifiedPage() {
         />
       </div>
       <CategorySeoCopy title={TITLE} intro={INTRO} />
-      <div className="mx-auto max-w-7xl px-4 pb-12 sm:px-6 lg:px-8">
-          <div
-            role="note"
-            className="mt-6 flex gap-3 rounded-md border border-black/15 bg-black/[0.03] p-4 text-sm text-black/75"
-          >
-            <Info
-              className="h-5 w-5 shrink-0 text-[var(--color-wmk-red)]"
-              aria-hidden="true"
-            />
-            <p>
-              Certification requirements depend on the exact product and installation. Do not infer an exemption from the water source, the product location or the absence of a licence number. Ask a licensed plumber.{' '}
-              <Link
-                href="/help/watermark-certification-explained/"
-                className="font-medium underline underline-offset-4 hover:text-black"
-              >
-                Read our full WaterMark policy
-              </Link>{' '}
-              to understand how to tell them apart.
-            </p>
-          </div>
-      </div>
     </>
   );
 }
